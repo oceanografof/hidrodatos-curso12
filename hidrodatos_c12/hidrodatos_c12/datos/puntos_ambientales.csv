@@ -1,0 +1,33 @@
+punto,nombre_sitio,latitud,longitud,responsable,ultima_visita,parametro
+PM-01,Est. Río Grande Alto,-80.54304,8.33308,L. Castillo,03/09/2026,Caudal
+PM-02,EL EMBALSE,"8°34'36.3""N","80°13'50.1""O",L. Castillo,2026-10-19,Turbidez
+PM-03,Pto. Los Higos,8.56888,-80.46382,A. Pérez,2026-06-30,Turbidez
+PM-04,Est. El Caño,8.47111,-80.56027,L. Castillo,07/09/2026,Turbidez
+PM-05,Estacion Río Indio Bajo ,8.59814,-80.54255,L. Castillo,2026-10-26,pH
+PM-06,LOS HIGOS,8.59379,-80.42059,M. Gómez,2026-06-24,pH
+PM-07,Est. Quebrada Seca,8.57297,-80.36766,A. Pérez,2026-08-10,pH
+PM-08,EL EMBALSE,8.58066,-80.27137,L. Castillo,13/08/2026,Caudal
+PM-09,Estacion La Pintada ,8.44672,-80.35358,A. Pérez,2026-07-13,Turbidez
+PM-10,Est. Quebrada Honda,"8°21'24.7""N","80°27'08.8""O",J. Rodríguez,2026-10-29,Caudal
+PM-11,estacion cerro azul,8.44933,-80.22668,J. Rodríguez,2026-06-07,pH
+PM-12,Est. Río Indio Bajo,8.58053,-80.57527,L. Castillo,20/07/2026,Turbidez
+PM-13,Pto. Río Hondo,8.43060,-80.47152,J. Rodríguez,28/07/2026,Turbidez
+PM-14,Pto. Quebrada Honda,8.45208,-80.22606,J. Rodríguez,25/06/2026,Oxígeno disuelto
+PM-15,Estacion Río Indio Bajo ,"8°35'08.4""N","80°34'44.5""O",M. Gómez,2026-10-21,Oxígeno disuelto
+PM-16,estacion rio hondo,8.48638,-80.46016,L. Castillo,15/06/2026,Oxígeno disuelto
+PM-17,RÍO CHICO,"8°22'01.3""N","80°20'23.7""O",J. Rodríguez,2026-06-15,pH
+PM-18,Est. La Pintada,"8°28'29.3""N","80°20'35.3""O",J. Rodríguez,17/08/2026,pH
+PM-19,Estacion Río Grande Alto ,8.38403,-80.53077,M. Gómez,2026-07-20,Oxígeno disuelto
+PM-20,Est. El Embalse,8.58335,-80.26294,A. Pérez,2026-06-26,Oxígeno disuelto
+PM-21,Pto. Las Lajas,"8°20'40.2""N","80°14'14.3""O",J. Rodríguez,01/07/2026,pH
+PM-22,Est. Río Chico,8.32699,-80.32758,J. Rodríguez,17/09/2026,Turbidez
+PM-23,Pto. Quebrada Honda,8.35342,-80.46198,L. Castillo,21/06/2026,Caudal
+PM-24,Est. Quebrada Seca,8.56599,-80.35270,L. Castillo,07/06/2026,Oxígeno disuelto
+PM-25,estacion rio chico,8.33801,-80.34195,A. Pérez,08/06/2026,pH
+PM-26,estacion rio chico,8.34932,-80.34401,L. Castillo,19/06/2026,Oxígeno disuelto
+PM-27,Toma de agua comunidad El Valle,8.47008,-80.54844,M. Gómez,15/09/2026,Turbidez
+PM-28,Vivero Los Higos,8.57713,-80.46091,M. Gómez,15/09/2026,Turbidez
+PM-29,Puente Río Chico,8.36116,-80.33206,M. Gómez,15/09/2026,Turbidez
+PM-30,Pto. Río Hondo,8.43060,-80.47152,J. Rodríguez,02/10/2026,Turbidez
+PM-31,EL EMBALSE,8.58066,-80.27137,L. Castillo,02/10/2026,Caudal
+PM-32,Est. El Embalse,8.58335,-80.26294,A. Pérez,02/10/2026,Oxígeno disuelto

@@ -1,0 +1,1501 @@
+id_activo,nombre,tipo,ubicacion_id,fecha_instalacion,criticidad,estado,region,x,y
+ACT-0001,Generador diésel La Pintada 3,Generador,EST-031,2007-01-07,Media,Activo,Central,572151.23,936750.08
+ACT-0002,Bomba centrífuga Quebrada Honda 3 C,Bomba,EST-026,2008-12-05,Media,Activo,Central,562545.55,923928.47
+ACT-0003,Bomba dosificadora La Pintada 1 B,Bomba,EST-007,2005-10-18,Media,Activo,Central,571232.26,933565.95
+ACT-0004,Tablero eléctrico de fuerza Río Grande Alto 1,Tablero eléctrico,EST-001,2021-07-20,Baja,Activo,Central,550262.69,921230.97
+ACT-0005,Bomba de achique La Pintada 2 B,Bomba,EST-019,2005-05-27,Baja,Activo,Central,574064.93,931975.45
+ACT-0006,Bomba sumergible Río Grande Alto 4 B,Bomba,EST-037,2021-02-21,Alta,Activo,Central,551672.04,927025.78
+ACT-0007,Compuerta de toma Quebrada Seca 1 E,Compuerta,EST-011,2024-12-05,Baja,Activo,Central,571213.63,946820.16
+ACT-0008,Pluviómetro totalizador Río Grande Alto 2 B,Pluviómetro,EST-013,2013-06-14,Baja,Activo,Central,549083.3,920591.91
+ACT-0009,Válvula de compuerta Río Indio Bajo 3 C,Válvula,EST-033,2022-08-15,Baja,Activo,Central,546268.32,949073.48
+ACT-0010,Bomba dosificadora El Caño 1,Bomba,EST-005,2007-04-25,Media,Activo,Central,548413.98,936461.69
+ACT-0011,Generador principal Las Lajas 3,Generador,EST-028,2012-11-07,Media,Activo,Central,583992.36,922220.03
+ACT-0012,Generador principal Quebrada Seca 1,Generador,EST-011,2013-03-12,Alta,Activo,Central,571040.6,947200.61
+ACT-0013,Compuerta de toma El Caño 3,Compuerta,EST-029,2013-12-05,Alta,Activo,Central,547133.04,938462.64
+ACT-0014,Tablero eléctrico de distribución Río Indio Bajo 3 C,Tablero eléctrico,EST-033,2017-02-07,Media,Activo,Central,546135.86,949240.84
+ACT-0015,Generador de respaldo Río Grande Alto 4,Generador,EST-037,2020-12-14,Media,Activo,Central,551600.65,926445.11
+ACT-0016,Válvula de alivio Quebrada Honda 2,Válvula,EST-014,2006-02-11,Media,Activo,Central,559404.54,923082.46
+ACT-0017,Sensor de nivel radar Quebrada Seca 3 B,Sensor de nivel,EST-035,2005-12-18,Media,Activo,Central,569566.61,947646.08
+ACT-0018,Sensor de nivel ultrasónico Cerro Azul 3,Sensor de nivel,EST-032,2010-02-19,Media,Activo,Central,585023.78,934201.15
+ACT-0019,Compuerta de vertedero Las Lajas 3 B,Compuerta,EST-028,2009-06-21,Media,Activo,Central,584117.0,922390.88
+ACT-0020,Generador portátil El Embalse 3,Generador,EST-036,2022-08-23,Media,Activo,Central,580790.23,948655.63
+ACT-0021,Pluviómetro de balancín Río Grande Alto 1 B,Pluviómetro,EST-001,2012-10-03,Baja,Activo,Central,550152.82,921091.02
+ACT-0022,Generador portátil Río Grande Alto 2,Generador,EST-013,2005-09-13,Alta,Activo,Central,549380.93,920818.01
+ACT-0023,Pluviómetro automático Las Lajas 3 C,Pluviómetro,EST-028,2010-03-25,Media,Activo,Central,584011.85,922750.0
+ACT-0024,Compuerta deslizante Río Hondo 2,Compuerta,EST-018,2005-08-01,Media,Activo,Central,559131.46,937975.54
+ACT-0025,Bomba sumergible Quebrada Honda 1 C,Bomba,EST-002,2015-08-21,Alta,Activo,Central,560363.97,923887.87
+ACT-0026,Bomba de achique Quebrada Honda 1,Bomba,EST-002,2023-03-07,Baja,Activo,Central,560458.25,923578.56
+ACT-0027,Sensor de nivel ultrasónico Cerro Azul 1,Sensor de nivel,EST-008,2020-01-05,Media,Activo,Central,582695.18,938185.28
+ACT-0028,Tubería de drenaje Quebrada Honda 4 B,Tubería,EST-038,2021-06-16,Media,Activo,Central,584985.89,934027.0
+ACT-0029,Compuerta de toma Río Hondo 3 B,Compuerta,EST-030,2010-11-22,Baja,Activo,Central,558109.23,931808.47
+ACT-0030,Sensor de nivel ultrasónico Río Chico 1,Sensor de nivel,EST-003,2007-05-05,Alta,Activo,Central,572811.83,925168.06
+ACT-0031,Tablero eléctrico de distribución Río Hondo 2 C,Tablero eléctrico,EST-018,2023-02-09,Baja,Activo,Central,559359.59,937825.86
+ACT-0032,Pluviómetro automático Río Hondo 3,Pluviómetro,EST-030,2014-11-24,Media,Activo,Central,558135.17,931885.04
+ACT-0033,Compuerta de toma Quebrada Seca 2,Compuerta,EST-023,2012-07-04,Alta,Activo,Central,570626.52,946275.99
+ACT-0034,Bomba de achique El Embalse 3 B,Bomba,EST-036,2011-08-10,Alta,Activo,Central,581445.84,948868.26
+ACT-0035,Bomba sumergible Río Indio Bajo 1,Bomba,EST-009,2011-07-17,Baja,Activo,Central,550412.83,950534.22
+ACT-0036,Bomba centrífuga Los Higos 1,Bomba,EST-010,2011-01-14,Baja,Activo,Central,563643.96,949915.6
+ACT-0037,Generador portátil Quebrada Honda 3,Generador,EST-026,2021-07-05,Alta,Activo,Central,562394.0,923746.47
+ACT-0038,Pluviómetro digital Las Lajas 2,Pluviómetro,EST-016,2015-03-25,Alta,Activo,Central,583838.5,926247.92
+ACT-0039,Sensor de nivel de presión Quebrada Honda 4 D,Sensor de nivel,EST-038,2013-12-03,Media,Activo,Central,585149.26,934143.29
+ACT-0040,Tablero eléctrico de distribución Cerro Azul 2 C,Tablero eléctrico,EST-020,2024-04-20,Media,Activo,Central,580436.08,937892.14
+ACT-0041,Bomba de achique Cerro Azul 1,Bomba,EST-008,2015-10-13,Media,Activo,Central,582636.67,938597.02
+ACT-0042,Compuerta de vertedero Río Grande Alto 1,Compuerta,EST-001,2008-06-05,Media,Activo,Central,550072.4,920992.07
+ACT-0043,Sensor de nivel de boya Quebrada Honda 3 B,Sensor de nivel,EST-026,2014-10-29,Baja,Activo,Central,562999.22,923649.2
+ACT-0044,Tablero eléctrico de fuerza Río Grande Alto 4,Tablero eléctrico,EST-037,2009-06-14,Media,Activo,Central,551901.98,926727.38
+ACT-0045,Generador principal Río Indio Bajo 2 B,Generador,EST-021,2006-10-01,Media,Activo,Central,546826.18,948499.45
+ACT-0046,Bomba dosificadora Río Hondo 3,Bomba,EST-030,2016-06-27,Baja,Activo,Central,557927.08,931876.66
+ACT-0047,Bomba de achique Río Grande Alto 1,Bomba,EST-001,2013-06-22,Alta,Activo,Central,550322.47,921232.53
+ACT-0048,Válvula de compuerta Río Grande Alto 4,Válvula,EST-037,2014-01-08,Media,Activo,Central,551720.02,926587.0
+ACT-0049,Bomba dosificadora El Caño 1 B,Bomba,EST-005,2007-04-07,Baja,Activo,Central,548436.54,936497.47
+ACT-0050,Tablero eléctrico auxiliar Las Lajas 4,Tablero eléctrico,EST-040,2021-01-26,Baja,Activo,Central,579205.95,924971.65
+ACT-0051,Generador diésel Cerro Azul 3,Generador,EST-032,2008-09-06,Baja,Activo,Central,585040.12,933935.73
+ACT-0052,Sensor de nivel de presión Río Grande Alto 1 B,Sensor de nivel,EST-001,2006-01-14,Media,Activo,Central,550184.9,921268.27
+ACT-0053,Sensor de nivel ultrasónico Río Hondo 3 B,Sensor de nivel,EST-030,2009-01-10,Baja,Activo,Central,558286.67,931925.45
+ACT-0054,Válvula de mariposa La Pintada 1 C,Válvula,EST-007,2017-05-31,Media,Activo,Central,570855.65,933933.32
+ACT-0055,Tubería de desvío Cerro Azul 3,Tubería,EST-032,2022-02-24,Media,Activo,Central,585309.24,934223.95
+ACT-0056,Tablero eléctrico de distribución Las Lajas 1 B,Tablero eléctrico,EST-004,2021-09-13,Media,Activo,Central,581255.93,925050.82
+ACT-0057,Tubería de drenaje El Caño 1 B,Tubería,EST-005,2014-08-19,Media,Activo,Central,548436.06,936339.78
+ACT-0058,Tubería de desvío Río Hondo 1,Tubería,EST-006,2011-01-05,Alta,Activo,Central,558073.78,938631.69
+ACT-0059,Sensor de nivel ultrasónico El Caño 1 B,Sensor de nivel,EST-005,2018-10-07,Alta,Activo,Central,548411.44,936632.17
+ACT-0060,Compuerta de toma La Pintada 2,Compuerta,EST-019,2022-08-24,Media,Activo,Central,574203.56,932259.6
+ACT-0061,Pluviómetro totalizador La Pintada 3,Pluviómetro,EST-031,2021-10-10,Media,Activo,Central,572651.94,936928.87
+ACT-0062,Compuerta deslizante El Caño 3,Compuerta,EST-029,2009-04-27,Baja,Activo,Central,547439.15,938626.58
+ACT-0063,Generador de respaldo Río Grande Alto 3 C,Generador,EST-025,2023-04-26,Media,Activo,Central,549144.32,924051.67
+ACT-0064,Compuerta de toma Las Lajas 4 B,Compuerta,EST-040,2024-05-09,Media,Activo,Central,579325.05,925716.62
+ACT-0065,Generador de respaldo Río Hondo 2 B,Generador,EST-018,2024-05-13,Media,Activo,Central,559492.31,938060.65
+ACT-0066,Válvula de mariposa El Caño 3 B,Válvula,EST-029,2016-05-28,Alta,Activo,Central,547315.92,938656.27
+ACT-0067,Sensor de nivel radar Las Lajas 1,Sensor de nivel,EST-004,2010-01-21,Baja,Activo,Central,581287.33,924719.02
+ACT-0068,Sensor de nivel ultrasónico Río Hondo 3,Sensor de nivel,EST-030,2011-05-04,Media,Activo,Central,558321.86,931930.76
+ACT-0069,Válvula de mariposa La Pintada 1 D,Válvula,EST-007,2013-07-08,Baja,Activo,Central,571099.24,933695.71
+ACT-0070,Compuerta de vertedero Río Indio Bajo 3,Compuerta,EST-033,2019-01-25,Baja,Activo,Central,546488.16,948788.86
+ACT-0071,Válvula de mariposa Los Higos 2 B,Válvula,EST-022,2005-12-30,Media,Activo,Central,558286.53,950041.06
+ACT-0072,Tablero eléctrico de distribución Río Hondo 2,Tablero eléctrico,EST-018,2020-12-14,Alta,Activo,Central,559502.11,938085.4
+ACT-0073,Bomba sumergible Río Grande Alto 4 C,Bomba,EST-037,2016-08-16,Baja,Activo,Central,551756.63,927003.65
+ACT-0074,Válvula de mariposa Río Chico 4,Válvula,EST-039,2005-04-17,Media,Activo,Central,574336.75,920761.91
+ACT-0075,Pluviómetro totalizador Las Lajas 1 B,Pluviómetro,EST-004,2021-04-22,Media,Activo,Central,581283.49,924989.64
+ACT-0076,Compuerta de toma Río Grande Alto 2,Compuerta,EST-013,2021-05-05,Baja,Activo,Central,549439.85,920555.56
+ACT-0077,Generador portátil Río Chico 1,Generador,EST-003,2010-05-21,Alta,Activo,Central,572824.56,924979.57
+ACT-0078,Sensor de nivel de boya Quebrada Seca 2 B,Sensor de nivel,EST-023,2005-10-10,Baja,Activo,Central,570761.83,946635.37
+ACT-0079,Pluviómetro automático El Embalse 3,Pluviómetro,EST-036,2014-10-22,Alta,Activo,Central,581090.22,948918.14
+ACT-0080,Generador portátil Quebrada Seca 2,Generador,EST-023,2018-10-15,Baja,Activo,Central,570846.53,946635.13
+ACT-0081,Pluviómetro de balancín El Embalse 1,Pluviómetro,EST-012,2009-08-10,Media,Activo,Central,580403.97,948611.81
+ACT-0082,Tablero eléctrico de control Río Grande Alto 4,Tablero eléctrico,EST-037,2008-07-07,Media,Activo,Central,551753.46,926922.74
+ACT-0083,Bomba sumergible Río Chico 3,Bomba,EST-027,2015-10-28,Alta,Activo,Central,572575.24,921579.08
+ACT-0084,Válvula de compuerta Río Hondo 1 B,Válvula,EST-006,2014-05-10,Media,Activo,Central,557932.68,938501.26
+ACT-0085,Pluviómetro de balancín Cerro Azul 3,Pluviómetro,EST-032,2018-07-26,Media,Activo,Central,585111.24,934000.66
+ACT-0086,Pluviómetro de balancín La Pintada 1,Pluviómetro,EST-007,2016-10-25,Media,Activo,Central,571299.32,933679.27
+ACT-0087,Tubería de desvío Cerro Azul 3 B,Tubería,EST-032,2012-01-11,Baja,Activo,Central,585026.98,934106.77
+ACT-0088,Compuerta radial Río Grande Alto 1,Compuerta,EST-001,2023-01-25,Media,Activo,Central,550421.81,920999.73
+ACT-0089,Generador diésel Quebrada Honda 2,Generador,EST-014,2011-08-28,Media,Activo,Central,558993.89,923338.41
+ACT-0090,Tablero eléctrico auxiliar Cerro Azul 3 B,Tablero eléctrico,EST-032,2007-11-07,Media,Activo,Central,585026.04,934306.74
+ACT-0091,Tubería de aducción Quebrada Honda 3,Tubería,EST-026,2022-01-26,Alta,Activo,Central,562985.1,924039.99
+ACT-0092,Pluviómetro totalizador Río Grande Alto 4,Pluviómetro,EST-037,2009-02-04,Baja,Activo,Central,551559.15,926932.84
+ACT-0093,Compuerta deslizante Quebrada Honda 4,Compuerta,EST-038,2023-10-27,Alta,Activo,Central,585353.17,934228.84
+ACT-0094,Válvula de compuerta Río Indio Bajo 1,Válvula,EST-009,2014-04-02,Media,Activo,Central,550673.75,950441.15
+ACT-0095,Pluviómetro de balancín La Pintada 3 B,Pluviómetro,EST-031,2024-02-09,Media,Activo,Central,572254.11,936863.11
+ACT-0096,Sensor de nivel de presión Quebrada Honda 2 B,Sensor de nivel,EST-014,2014-08-09,Media,Activo,Central,559129.89,923709.52
+ACT-0097,Bomba centrífuga El Embalse 3,Bomba,EST-036,2022-06-12,Media,Activo,Central,581221.33,948856.12
+ACT-0098,Tablero eléctrico de distribución Río Indio Bajo 1 B,Tablero eléctrico,EST-009,2023-02-15,Media,Activo,Central,550285.94,950464.92
+ACT-0099,Tablero eléctrico de distribución Río Indio Bajo 1,Tablero eléctrico,EST-009,2012-01-07,Media,Activo,Central,550431.32,950288.27
+ACT-0100,Tablero eléctrico de control Río Grande Alto 3 B,Tablero eléctrico,EST-025,2006-12-17,Alta,Activo,Central,549157.63,923848.59
+ACT-0101,Tablero eléctrico de fuerza Quebrada Seca 2,Tablero eléctrico,EST-023,2007-04-19,Alta,Activo,Central,570718.32,946335.66
+ACT-0102,Compuerta de toma Los Higos 1 B,Compuerta,EST-010,2014-09-08,Baja,Activo,Central,563887.92,950360.74
+ACT-0103,Bomba sumergible Las Lajas 1,Bomba,EST-004,2014-04-07,Media,Activo,Central,581419.37,924870.78
+ACT-0104,Bomba centrífuga Río Chico 4,Bomba,EST-039,2015-12-17,Alta,Activo,Central,573974.87,920389.66
+ACT-0105,Tablero eléctrico de fuerza La Pintada 3 B,Tablero eléctrico,EST-031,2019-09-27,Baja,Activo,Central,572321.26,936909.67
+ACT-0106,Válvula de retención Cerro Azul 1 B,Válvula,EST-008,2006-04-11,Media,Activo,Central,582458.88,938525.22
+ACT-0107,Tubería de aducción Las Lajas 3 B,Tubería,EST-028,2018-12-12,Media,Activo,Central,583722.87,922625.85
+ACT-0108,Bomba de achique Quebrada Honda 3,Bomba,EST-026,2017-05-12,Alta,Activo,Central,562776.64,923735.01
+ACT-0109,Pluviómetro automático Las Lajas 3 B,Pluviómetro,EST-028,2010-03-06,Alta,Activo,Central,583985.8,922402.2
+ACT-0110,Válvula de alivio El Embalse 1,Válvula,EST-012,2020-05-16,Alta,Activo,Central,580108.04,948408.75
+ACT-0111,Bomba de achique El Caño 1 E,Bomba,EST-005,2020-02-08,Baja,Activo,Central,548483.76,936499.63
+ACT-0112,Válvula de compuerta Río Hondo 3,Válvula,EST-030,2013-04-22,Media,Activo,Central,558299.21,931648.41
+ACT-0113,Tubería de desvío Las Lajas 1 B,Tubería,EST-004,2022-07-12,Alta,Activo,Central,581186.32,924911.27
+ACT-0114,Pluviómetro de balancín Quebrada Honda 2 B,Pluviómetro,EST-014,2011-03-27,Media,Activo,Central,559443.64,923643.84
+ACT-0115,Sensor de nivel de presión Río Hondo 1,Sensor de nivel,EST-006,2009-08-25,Baja,Activo,Central,558336.13,938746.92
+ACT-0116,Compuerta deslizante Quebrada Honda 2,Compuerta,EST-014,2021-02-05,Alta,Activo,Central,559254.39,923358.23
+ACT-0117,Válvula de compuerta Río Indio Bajo 3 B,Válvula,EST-033,2011-07-17,Media,Activo,Central,546225.6,949177.43
+ACT-0118,Compuerta de toma Río Grande Alto 1 C,Compuerta,EST-001,2008-11-16,Alta,Activo,Central,550215.59,920826.05
+ACT-0119,Pluviómetro totalizador Quebrada Seca 3,Pluviómetro,EST-035,2008-09-07,Media,Activo,Central,569664.59,947678.28
+ACT-0120,Sensor de nivel ultrasónico Las Lajas 1,Sensor de nivel,EST-004,2017-06-10,Baja,Activo,Central,581399.68,925031.88
+ACT-0121,Compuerta radial Los Higos 3 B,Compuerta,EST-034,2008-01-01,Media,Activo,Central,559065.15,947364.7
+ACT-0122,Compuerta radial Río Chico 3 B,Compuerta,EST-027,2022-07-16,Media,Activo,Central,572343.77,921881.63
+ACT-0123,Pluviómetro totalizador Las Lajas 4 B,Pluviómetro,EST-040,2018-08-17,Alta,Activo,Central,579385.76,925343.5
+ACT-0124,Generador portátil Quebrada Honda 1,Generador,EST-002,2022-05-13,Alta,Activo,Central,560322.46,923513.52
+ACT-0125,Sensor de nivel ultrasónico Río Grande Alto 4,Sensor de nivel,EST-037,2008-02-25,Baja,Activo,Central,551681.81,926918.92
+ACT-0126,Pluviómetro totalizador Los Higos 1,Pluviómetro,EST-010,2009-05-03,Alta,Activo,Central,563709.47,949736.35
+ACT-0127,Tablero eléctrico de control Río Chico 4 B,Tablero eléctrico,EST-039,2019-01-08,Media,Activo,Central,573913.25,920448.05
+ACT-0128,Compuerta de toma Quebrada Honda 1,Compuerta,EST-002,2007-05-22,Alta,Activo,Central,560306.4,923940.55
+ACT-0129,Pluviómetro de balancín Quebrada Honda 3 B,Pluviómetro,EST-026,2005-09-24,Media,Activo,Central,562635.94,923790.8
+ACT-0130,Tubería de drenaje Las Lajas 1 C,Tubería,EST-004,2023-09-24,Media,Activo,Central,581309.0,924719.05
+ACT-0131,Tablero eléctrico de control Las Lajas 4,Tablero eléctrico,EST-040,2011-06-29,Media,Activo,Central,579268.64,924971.1
+ACT-0132,Válvula de mariposa Quebrada Honda 3 D,Válvula,EST-026,2016-01-29,Baja,Activo,Central,562814.55,923763.69
+ACT-0133,Compuerta de toma El Caño 1,Compuerta,EST-005,2015-04-29,Media,Activo,Central,548360.37,936144.83
+ACT-0134,Tubería de drenaje Los Higos 1,Tubería,EST-010,2024-02-25,Media,Activo,Central,563706.67,950132.76
+ACT-0135,Compuerta deslizante Río Grande Alto 3 C,Compuerta,EST-025,2021-03-02,Baja,Activo,Central,548902.63,923594.14
+ACT-0136,Tablero eléctrico de control La Pintada 3 B,Tablero eléctrico,EST-031,2015-10-21,Media,Activo,Central,572304.04,936819.62
+ACT-0137,Bomba sumergible La Pintada 1,Bomba,EST-007,2019-01-24,Baja,Activo,Central,570907.74,934029.29
+ACT-0138,Tablero eléctrico de control Río Grande Alto 3,Tablero eléctrico,EST-025,2017-05-02,Alta,Activo,Central,549229.36,923916.42
+ACT-0139,Bomba centrífuga Río Hondo 3,Bomba,EST-030,2015-08-31,Media,Activo,Central,558080.06,932006.02
+ACT-0140,Válvula de retención Río Grande Alto 4,Válvula,EST-037,2012-02-14,Alta,Activo,Central,551685.78,927013.02
+ACT-0141,Sensor de nivel de boya Río Chico 3,Sensor de nivel,EST-027,2014-05-15,Alta,Activo,Central,572595.52,922060.31
+ACT-0142,Pluviómetro totalizador Las Lajas 4,Pluviómetro,EST-040,2022-02-13,Media,Activo,Central,579191.08,925466.43
+ACT-0143,Bomba dosificadora Río Chico 4 D,Bomba,EST-039,2012-03-16,Alta,Activo,Central,573986.76,920478.76
+ACT-0144,Válvula de alivio Quebrada Seca 2,Válvula,EST-023,2021-01-15,Baja,Activo,Central,570631.77,946430.27
+ACT-0145,Bomba centrífuga Río Indio Bajo 3,Bomba,EST-033,2022-03-22,Media,Activo,Central,546365.68,949062.03
+ACT-0146,Sensor de nivel de boya El Caño 3 B,Sensor de nivel,EST-029,2015-11-29,Baja,Activo,Central,547208.25,938502.39
+ACT-0147,Pluviómetro totalizador El Caño 3,Pluviómetro,EST-029,2016-03-18,Baja,Activo,Central,547207.35,938430.07
+ACT-0148,Tablero eléctrico de fuerza Río Chico 1,Tablero eléctrico,EST-003,2011-07-21,Media,Activo,Central,572950.81,924869.68
+ACT-0149,Sensor de nivel ultrasónico Las Lajas 2,Sensor de nivel,EST-016,2016-06-02,Baja,Activo,Central,583754.39,926099.76
+ACT-0150,Compuerta de toma Cerro Azul 1 B,Compuerta,EST-008,2022-10-11,Alta,Activo,Central,582326.47,938510.26
+ACT-0151,Generador portátil Río Hondo 1 B,Generador,EST-006,2006-09-24,Alta,Activo,Central,558337.61,938398.74
+ACT-0152,Tubería de desvío Las Lajas 1,Tubería,EST-004,2023-11-11,Baja,Activo,Central,581161.72,924913.31
+ACT-0153,Pluviómetro de balancín Río Grande Alto 2,Pluviómetro,EST-013,2018-01-15,Media,Activo,Central,549412.41,920784.96
+ACT-0154,Sensor de nivel de presión La Pintada 3 C,Sensor de nivel,EST-031,2011-06-21,Media,Activo,Central,572341.36,937091.09
+ACT-0155,Tablero eléctrico auxiliar La Pintada 3,Tablero eléctrico,EST-031,2014-07-28,Baja,Activo,Central,571978.62,936885.33
+ACT-0156,Sensor de nivel de boya Quebrada Honda 2,Sensor de nivel,EST-014,2024-07-13,Baja,Activo,Central,559217.27,923380.52
+ACT-0157,Sensor de nivel ultrasónico El Caño 1,Sensor de nivel,EST-005,2021-08-10,Media,Activo,Central,548335.43,936522.63
+ACT-0158,Compuerta de toma Río Grande Alto 1,Compuerta,EST-001,2009-12-31,Baja,Activo,Central,550570.84,921169.22
+ACT-0159,Tubería de desvío Río Grande Alto 4,Tubería,EST-037,2014-07-21,Alta,Activo,Central,551942.12,926951.73
+ACT-0160,Pluviómetro digital Quebrada Honda 1 B,Pluviómetro,EST-002,2013-06-21,Baja,Activo,Central,560238.14,923636.43
+ACT-0161,Válvula de compuerta El Caño 2 B,Válvula,EST-017,2012-04-27,Media,Activo,Central,551564.42,937316.6
+ACT-0162,Tubería de descarga Quebrada Seca 2,Tubería,EST-023,2021-04-15,Media,Activo,Central,570520.73,946291.52
+ACT-0163,Compuerta de vertedero Cerro Azul 3,Compuerta,EST-032,2018-06-12,Media,Activo,Central,585181.33,934373.84
+ACT-0164,Compuerta de vertedero Quebrada Honda 1,Compuerta,EST-002,2020-10-24,Alta,Activo,Central,560560.92,923888.69
+ACT-0165,Pluviómetro de balancín Las Lajas 1,Pluviómetro,EST-004,2024-08-23,Baja,Activo,Central,581392.31,924838.24
+ACT-0166,Bomba sumergible Río Grande Alto 3,Bomba,EST-025,2015-08-24,Alta,Activo,Central,549080.53,923648.99
+ACT-0167,Generador diésel Los Higos 3,Generador,EST-034,2011-04-21,Media,Activo,Central,559069.22,947379.64
+ACT-0168,Tubería de drenaje El Caño 3 B,Tubería,EST-029,2022-02-07,Baja,Activo,Central,547163.36,938790.41
+ACT-0169,Tubería de desvío El Caño 2 B,Tubería,EST-017,2005-02-02,Media,Activo,Central,551690.98,937367.03
+ACT-0170,Tubería de aducción Quebrada Seca 3 B,Tubería,EST-035,2024-06-20,Media,Activo,Central,569533.4,947507.42
+ACT-0171,Bomba dosificadora El Caño 3,Bomba,EST-029,2009-11-06,Media,Activo,Central,547119.79,938802.5
+ACT-0172,Tablero eléctrico de fuerza Río Chico 1 D,Tablero eléctrico,EST-003,2014-10-09,Media,Activo,Central,572695.43,924701.49
+ACT-0173,Generador principal Río Chico 4 E,Generador,EST-039,2023-07-31,Baja,Activo,Central,573820.07,920455.31
+ACT-0174,Tubería de descarga El Embalse 2,Tubería,EST-024,2017-07-26,Media,Activo,Central,584670.94,948083.03
+ACT-0175,Pluviómetro automático El Embalse 3 C,Pluviómetro,EST-036,2019-11-02,Media,Activo,Central,581037.38,948889.05
+ACT-0176,Pluviómetro de balancín Los Higos 3,Pluviómetro,EST-034,2007-04-27,Media,Activo,Central,559215.93,947255.58
+ACT-0177,Compuerta deslizante El Embalse 1,Compuerta,EST-012,2008-08-15,Media,Activo,Central,580073.16,948248.69
+ACT-0178,Bomba de achique El Embalse 3,Bomba,EST-036,2017-03-26,Alta,Activo,Central,581371.21,948866.95
+ACT-0179,Tubería de desvío El Caño 2,Tubería,EST-017,2008-04-22,Media,Activo,Central,551396.15,937509.32
+ACT-0180,Válvula de alivio Quebrada Honda 1,Válvula,EST-002,2022-12-16,Media,Activo,Central,560336.85,923661.53
+ACT-0181,Sensor de nivel de boya Quebrada Seca 1,Sensor de nivel,EST-011,2018-04-01,Media,Activo,Central,571228.62,947216.5
+ACT-0182,Válvula de alivio Quebrada Seca 3 B,Válvula,EST-035,2009-11-23,Media,Activo,Central,569875.67,947903.85
+ACT-0183,Pluviómetro de balancín Quebrada Seca 3,Pluviómetro,EST-035,2014-04-11,Media,Activo,Central,569930.32,947886.96
+ACT-0184,Bomba centrífuga Cerro Azul 2,Bomba,EST-020,2009-05-01,Baja,Activo,Central,580708.82,937965.92
+ACT-0185,Pluviómetro totalizador Las Lajas 4 D,Pluviómetro,EST-040,2007-06-21,Alta,Activo,Central,579575.63,925358.52
+ACT-0186,Sensor de nivel de presión Cerro Azul 3,Sensor de nivel,EST-032,2005-04-19,Media,Activo,Central,585175.12,934385.26
+ACT-0187,Compuerta deslizante El Embalse 3 B,Compuerta,EST-036,2006-02-27,Baja,Activo,Central,581229.57,948827.58
+ACT-0188,Tubería de aducción Los Higos 1,Tubería,EST-010,2006-07-03,Media,Activo,Central,564035.99,949734.89
+ACT-0189,Compuerta de vertedero Las Lajas 1,Compuerta,EST-004,2017-06-19,Baja,Activo,Central,581341.43,924791.27
+ACT-0190,Compuerta de vertedero Cerro Azul 2,Compuerta,EST-020,2019-11-17,Alta,Activo,Central,580628.37,937986.08
+ACT-0191,Generador de respaldo El Caño 1 B,Generador,EST-005,2014-09-12,Baja,Activo,Central,548684.47,936593.8
+ACT-0192,Compuerta radial Quebrada Honda 4 B,Compuerta,EST-038,2006-09-03,Media,Activo,Central,585078.5,934677.17
+ACT-0193,Sensor de nivel radar La Pintada 1,Sensor de nivel,EST-007,2019-12-21,Baja,Activo,Central,571232.07,933664.28
+ACT-0194,Pluviómetro digital Río Indio Bajo 2,Pluviómetro,EST-021,2019-04-16,Baja,Activo,Central,546468.99,948440.15
+ACT-0195,Válvula de mariposa Río Grande Alto 2,Válvula,EST-013,2010-05-21,Media,Activo,Central,549362.11,920318.6
+ACT-0196,Válvula de alivio Las Lajas 2,Válvula,EST-016,2011-12-23,Media,Activo,Central,583886.05,925971.41
+ACT-0197,Válvula de mariposa Los Higos 1,Válvula,EST-010,2012-10-23,Media,Activo,Central,563755.51,949647.97
+ACT-0198,Pluviómetro automático Las Lajas 3,Pluviómetro,EST-028,2018-07-10,Media,Activo,Central,584293.27,922695.93
+ACT-0199,Generador principal Río Hondo 1 B,Generador,EST-006,2007-07-02,Baja,Activo,Central,558271.58,938684.52
+ACT-0200,Pluviómetro de balancín La Pintada 1 B,Pluviómetro,EST-007,2022-09-22,Baja,Activo,Central,571299.9,933740.12
+ACT-0201,Válvula de compuerta Río Chico 4 B,Válvula,EST-039,2009-08-26,Baja,Activo,Central,574061.36,920454.61
+ACT-0202,Generador diésel La Pintada 2,Generador,EST-019,2022-10-13,Media,Activo,Central,574086.96,931875.84
+ACT-0203,Tubería de aducción Las Lajas 3,Tubería,EST-028,2017-08-23,Media,Activo,Central,584243.49,922665.45
+ACT-0204,Tubería de aducción El Caño 1,Tubería,EST-005,2015-03-23,Media,Activo,Central,548666.1,936336.34
+ACT-0205,Tablero eléctrico de fuerza Cerro Azul 3,Tablero eléctrico,EST-032,2013-05-15,Baja,Activo,Central,585163.65,933673.58
+ACT-0206,Tubería de drenaje El Caño 1,Tubería,EST-005,2020-01-06,Alta,Activo,Central,548399.68,936409.36
+ACT-0207,Bomba de achique El Embalse 3 C,Bomba,EST-036,2014-09-13,Media,Activo,Central,581188.43,949021.15
+ACT-0208,Tablero eléctrico auxiliar El Embalse 3 B,Tablero eléctrico,EST-036,2020-07-29,Baja,Activo,Central,580996.29,948851.61
+ACT-0209,Válvula de mariposa Río Chico 4 B,Válvula,EST-039,2018-12-03,Media,Activo,Central,574057.02,920609.64
+ACT-0210,Generador diésel Río Grande Alto 4 B,Generador,EST-037,2011-12-22,Media,Activo,Central,551640.84,927178.91
+ACT-0211,Válvula de compuerta Río Indio Bajo 3,Válvula,EST-033,2011-06-09,Media,Activo,Central,546504.02,949195.43
+ACT-0212,Tablero eléctrico auxiliar Las Lajas 1,Tablero eléctrico,EST-004,2021-10-09,Media,Activo,Central,581598.06,924878.16
+ACT-0213,Pluviómetro automático Río Indio Bajo 3,Pluviómetro,EST-033,2007-03-13,Media,Activo,Central,546303.54,948850.69
+ACT-0214,Tubería de drenaje Río Grande Alto 4 B,Tubería,EST-037,2014-11-21,Media,Activo,Central,551801.05,926977.87
+ACT-0215,Válvula de mariposa La Pintada 3,Válvula,EST-031,2015-05-07,Media,Activo,Central,572324.29,936880.73
+ACT-0216,Generador principal Quebrada Honda 4 D,Generador,EST-038,2019-01-13,Alta,Activo,Central,585234.88,934310.33
+ACT-0217,Generador diésel El Embalse 2,Generador,EST-024,2011-12-06,Alta,Activo,Central,584519.43,947910.02
+ACT-0218,Tubería de desvío El Caño 3,Tubería,EST-029,2022-04-28,Media,Activo,Central,547025.87,938757.3
+ACT-0219,Válvula de alivio Los Higos 2,Válvula,EST-022,2017-01-23,Alta,Activo,Central,558250.4,950314.37
+ACT-0220,Sensor de nivel ultrasónico El Embalse 3 B,Sensor de nivel,EST-036,2012-09-22,Media,Activo,Central,581156.33,948869.21
+ACT-0221,Generador diésel Quebrada Seca 2,Generador,EST-023,2007-12-25,Media,Activo,Central,570831.5,946209.93
+ACT-0222,Sensor de nivel ultrasónico El Embalse 3 C,Sensor de nivel,EST-036,2018-03-24,Alta,Activo,Central,581211.86,949022.62
+ACT-0223,Generador principal Río Hondo 3 B,Generador,EST-030,2022-07-18,Media,Activo,Central,558162.96,931762.91
+ACT-0224,Pluviómetro automático Río Hondo 2,Pluviómetro,EST-018,2008-06-06,Baja,Activo,Central,559416.77,938052.42
+ACT-0225,Pluviómetro totalizador Cerro Azul 1 B,Pluviómetro,EST-008,2015-02-05,Baja,Activo,Central,582595.9,938397.78
+ACT-0226,Bomba de achique Quebrada Honda 3 B,Bomba,EST-026,2015-08-18,Media,Activo,Central,562762.24,924045.68
+ACT-0227,Generador principal Río Chico 2 C,Generador,EST-015,2014-01-19,Baja,Activo,Central,572592.58,923068.29
+ACT-0228,Bomba centrífuga Río Grande Alto 1,Bomba,EST-001,2013-01-03,Alta,Activo,Central,550461.22,920806.24
+ACT-0229,Válvula de compuerta Quebrada Seca 2 C,Válvula,EST-023,2024-04-03,Media,Activo,Central,570673.59,946014.55
+ACT-0230,Tablero eléctrico auxiliar Los Higos 3 B,Tablero eléctrico,EST-034,2007-11-22,Media,Activo,Central,558860.87,947368.26
+ACT-0231,Generador portátil Río Grande Alto 1,Generador,EST-001,2009-12-17,Media,Activo,Central,549972.66,921123.22
+ACT-0232,Bomba dosificadora Cerro Azul 3,Bomba,EST-032,2021-10-17,Baja,Activo,Central,584979.84,933917.37
+ACT-0233,Sensor de nivel radar Río Grande Alto 3 B,Sensor de nivel,EST-025,2015-12-14,Media,Activo,Central,549130.62,923857.22
+ACT-0234,Válvula de compuerta La Pintada 1 C,Válvula,EST-007,2014-01-01,Media,Activo,Central,571412.73,933714.61
+ACT-0235,Válvula de alivio La Pintada 2,Válvula,EST-019,2017-04-24,Media,Activo,Central,574471.89,931954.71
+ACT-0236,Tubería de descarga Los Higos 3,Tubería,EST-034,2024-08-07,Media,Activo,Central,559156.97,947215.28
+ACT-0237,Sensor de nivel ultrasónico Río Indio Bajo 1,Sensor de nivel,EST-009,2007-04-03,Baja,Activo,Central,550398.08,950658.47
+ACT-0238,Generador portátil Quebrada Seca 1,Generador,EST-011,2010-01-23,Baja,Activo,Central,571241.36,946964.17
+ACT-0239,Bomba de achique La Pintada 1 B,Bomba,EST-007,2022-02-12,Baja,Activo,Central,571414.49,933601.91
+ACT-0240,Compuerta de toma Quebrada Honda 2,Compuerta,EST-014,2006-03-08,Media,Activo,Central,559446.77,923513.45
+ACT-0241,Bomba centrífuga Río Grande Alto 2 B,Bomba,EST-013,2023-05-25,Media,Activo,Central,549336.42,920538.45
+ACT-0242,Válvula de alivio El Embalse 3,Válvula,EST-036,2015-12-25,Baja,Activo,Central,581246.0,948669.26
+ACT-0243,Válvula de mariposa Río Indio Bajo 3,Válvula,EST-033,2017-06-22,Baja,Activo,Central,546452.95,949312.73
+ACT-0244,Tubería de aducción Cerro Azul 1 B,Tubería,EST-008,2022-04-29,Baja,Activo,Central,582572.11,938696.83
+ACT-0245,Pluviómetro digital Los Higos 3 B,Pluviómetro,EST-034,2016-08-02,Baja,Activo,Central,558644.71,947233.52
+ACT-0246,Generador de respaldo Quebrada Honda 3,Generador,EST-026,2008-12-19,Baja,Activo,Central,562779.11,923848.95
+ACT-0247,Sensor de nivel radar El Caño 2 C,Sensor de nivel,EST-017,2019-12-21,Baja,Activo,Central,551680.75,937706.02
+ACT-0248,Tablero eléctrico de control Quebrada Seca 1 B,Tablero eléctrico,EST-011,2016-12-17,Media,Activo,Central,571556.06,947117.37
+ACT-0249,Compuerta de vertedero Río Grande Alto 4 B,Compuerta,EST-037,2014-11-30,Media,Activo,Central,551834.72,926489.37
+ACT-0250,Tablero eléctrico auxiliar Los Higos 1,Tablero eléctrico,EST-010,2020-02-01,Baja,Activo,Central,563801.72,949993.87
+ACT-0251,Compuerta de vertedero Quebrada Honda 1 B,Compuerta,EST-002,2006-07-02,Alta,Activo,Central,560060.57,923737.47
+ACT-0252,Compuerta radial Cerro Azul 2,Compuerta,EST-020,2017-05-28,Baja,Activo,Central,580855.81,937986.52
+ACT-0253,Generador portátil Los Higos 2 B,Generador,EST-022,2024-11-02,Baja,Activo,Central,558535.01,950335.64
+ACT-0254,Sensor de nivel ultrasónico Quebrada Honda 2,Sensor de nivel,EST-014,2016-07-31,Baja,Activo,Central,559136.07,923717.4
+ACT-0255,Pluviómetro digital Río Indio Bajo 2 B,Pluviómetro,EST-021,2016-09-03,Media,Activo,Central,546777.75,948454.34
+ACT-0256,Tubería de aducción Río Chico 2,Tubería,EST-015,2024-02-08,Alta,Activo,Central,572256.24,923384.88
+ACT-0257,Tubería de drenaje Las Lajas 1,Tubería,EST-004,2011-08-19,Media,Activo,Central,581253.5,924542.39
+ACT-0258,Válvula de compuerta Río Grande Alto 3,Válvula,EST-025,2020-10-26,Baja,Activo,Central,549438.24,923933.3
+ACT-0259,Compuerta de toma Quebrada Seca 3,Compuerta,EST-035,2006-08-01,Baja,Activo,Central,569744.59,947929.57
+ACT-0260,Sensor de nivel de presión Río Chico 1,Sensor de nivel,EST-003,2012-03-25,Baja,Activo,Central,572641.03,924936.13
+ACT-0261,Tablero eléctrico de fuerza El Embalse 3,Tablero eléctrico,EST-036,2018-11-09,Alta,Activo,Central,581198.95,948606.99
+ACT-0262,Compuerta de vertedero Río Chico 4,Compuerta,EST-039,2021-08-24,Media,Activo,Central,574291.04,920542.67
+ACT-0263,Tablero eléctrico auxiliar El Caño 1,Tablero eléctrico,EST-005,2005-01-25,Media,Activo,Central,548126.03,936382.46
+ACT-0264,Pluviómetro totalizador Las Lajas 2 D,Pluviómetro,EST-016,2017-02-10,Media,Activo,Central,583606.18,926353.21
+ACT-0265,Generador principal Río Chico 2,Generador,EST-015,2010-07-29,Media,Activo,Central,572127.77,923243.46
+ACT-0266,Sensor de nivel de presión Río Grande Alto 3,Sensor de nivel,EST-025,2021-01-23,Alta,Activo,Central,548943.87,923638.49
+ACT-0267,Tablero eléctrico de control Quebrada Honda 3,Tablero eléctrico,EST-026,2005-09-06,Baja,Activo,Central,562488.79,923846.53
+ACT-0268,Compuerta radial Los Higos 3,Compuerta,EST-034,2009-01-20,Media,Activo,Central,559176.09,946978.69
+ACT-0269,Tablero eléctrico auxiliar Los Higos 3,Tablero eléctrico,EST-034,2016-11-25,Baja,Activo,Central,559292.65,947424.22
+ACT-0270,Tablero eléctrico auxiliar Quebrada Honda 1,Tablero eléctrico,EST-002,2016-05-28,Baja,Activo,Central,560398.43,923808.97
+ACT-0271,Válvula de retención El Embalse 1,Válvula,EST-012,2023-12-31,Alta,Activo,Central,580415.47,948581.32
+ACT-0272,Tablero eléctrico de distribución Los Higos 2 B,Tablero eléctrico,EST-022,2013-02-06,Media,Activo,Central,558503.67,950371.22
+ACT-0273,Tubería de aducción Río Hondo 2,Tubería,EST-018,2020-12-26,Baja,Activo,Central,559690.17,938116.54
+ACT-0274,Bomba centrífuga Quebrada Honda 3 B,Bomba,EST-026,2017-06-05,Media,Activo,Central,562908.95,923438.46
+ACT-0275,Tablero eléctrico de distribución Río Indio Bajo 3,Tablero eléctrico,EST-033,2015-12-01,Baja,Activo,Central,546185.04,948793.88
+ACT-0276,Sensor de nivel radar Los Higos 1,Sensor de nivel,EST-010,2009-05-23,Baja,Activo,Central,563540.95,950170.23
+ACT-0277,Sensor de nivel de presión Río Grande Alto 1 C,Sensor de nivel,EST-001,2013-04-05,Baja,Activo,Central,550496.48,920797.55
+ACT-0278,Pluviómetro automático Cerro Azul 2,Pluviómetro,EST-020,2017-04-10,Alta,Activo,Central,580891.52,937690.84
+ACT-0279,Tubería de descarga El Embalse 3,Tubería,EST-036,2013-07-26,Baja,Activo,Central,581278.94,949190.49
+ACT-0280,Tablero eléctrico auxiliar Río Grande Alto 4 C,Tablero eléctrico,EST-037,2011-10-21,Baja,Activo,Central,551633.1,926511.19
+ACT-0281,Compuerta de toma La Pintada 3 D,Compuerta,EST-031,2020-07-25,Media,Activo,Central,572306.63,936632.91
+ACT-0282,Pluviómetro automático El Embalse 2,Pluviómetro,EST-024,2007-08-30,Baja,Activo,Central,584576.44,948237.32
+ACT-0283,Sensor de nivel de presión Quebrada Honda 4,Sensor de nivel,EST-038,2005-11-26,Baja,Activo,Central,585166.2,934351.5
+ACT-0284,Válvula de mariposa Río Grande Alto 3 D,Válvula,EST-025,2006-05-05,Baja,Activo,Central,549306.95,924186.75
+ACT-0285,Generador diésel El Caño 2,Generador,EST-017,2023-05-01,Media,Activo,Central,551723.42,937299.4
+ACT-0286,Tubería de drenaje Río Chico 3,Tubería,EST-027,2011-08-21,Alta,Activo,Central,572707.77,921758.61
+ACT-0287,Bomba sumergible Las Lajas 4,Bomba,EST-040,2014-07-24,Alta,Activo,Central,579554.97,925354.89
+ACT-0288,Generador diésel Río Grande Alto 1,Generador,EST-001,2006-06-04,Baja,Activo,Central,550389.88,921136.26
+ACT-0289,Compuerta radial El Embalse 2 B,Compuerta,EST-024,2010-12-11,Alta,Activo,Central,584545.56,947922.88
+ACT-0290,Tablero eléctrico auxiliar Quebrada Honda 2,Tablero eléctrico,EST-014,2008-11-04,Media,Activo,Central,559366.54,923739.62
+ACT-0291,Generador de respaldo Quebrada Seca 2 B,Generador,EST-023,2018-11-05,Media,Activo,Central,570700.06,946297.8
+ACT-0292,Tablero eléctrico de fuerza Río Grande Alto 4 C,Tablero eléctrico,EST-037,2009-07-03,Alta,Activo,Central,551738.89,927157.62
+ACT-0293,Válvula de mariposa La Pintada 1 E,Válvula,EST-007,2013-12-04,Baja,Activo,Central,571436.98,933908.5
+ACT-0294,Sensor de nivel ultrasónico Cerro Azul 2,Sensor de nivel,EST-020,2020-05-23,Baja,Activo,Central,580938.76,937738.85
+ACT-0295,Válvula de mariposa Cerro Azul 1,Válvula,EST-008,2008-02-12,Baja,Activo,Central,582617.03,938725.2
+ACT-0296,Tubería de descarga Río Grande Alto 4,Tubería,EST-037,2023-04-18,Media,Activo,Central,551674.35,926931.77
+ACT-0297,Generador portátil El Caño 3,Generador,EST-029,2007-02-12,Media,Activo,Central,547060.77,938420.76
+ACT-0298,Bomba dosificadora Río Indio Bajo 2,Bomba,EST-021,2005-09-20,Media,Activo,Central,546567.48,948485.44
+ACT-0299,Válvula de mariposa Río Indio Bajo 2,Válvula,EST-021,2009-10-21,Media,Activo,Central,546609.65,948583.76
+ACT-0300,Compuerta de toma Los Higos 2,Compuerta,EST-022,2013-12-02,Media,Activo,Central,558459.0,950226.1
+ACT-0301,Válvula de alivio Cerro Azul 1 B,Válvula,EST-008,2018-04-18,Media,Activo,Central,582567.46,938510.65
+ACT-0302,Bomba centrífuga La Pintada 1,Bomba,EST-007,2014-04-10,Media,Activo,Central,570958.05,933617.75
+ACT-0303,Generador portátil Río Grande Alto 4,Generador,EST-037,2012-09-17,Alta,Activo,Central,551947.89,926593.74
+ACT-0304,Compuerta de toma Las Lajas 2,Compuerta,EST-016,2012-01-09,Media,Activo,Central,584047.65,926026.74
+ACT-0305,Tablero eléctrico auxiliar Quebrada Seca 3,Tablero eléctrico,EST-035,2015-11-30,Media,Activo,Central,569455.58,947771.34
+ACT-0306,Sensor de nivel de boya Río Chico 1 B,Sensor de nivel,EST-003,2024-02-13,Media,Activo,Central,572844.98,925042.06
+ACT-0307,Válvula de compuerta Las Lajas 2,Válvula,EST-016,2015-01-23,Media,Activo,Central,584081.51,926153.98
+ACT-0308,Válvula de retención La Pintada 3,Válvula,EST-031,2015-10-23,Baja,Activo,Central,572371.99,936658.26
+ACT-0309,Pluviómetro totalizador Las Lajas 2 C,Pluviómetro,EST-016,2015-09-16,Media,Activo,Central,584000.86,926154.54
+ACT-0310,Compuerta de vertedero Río Indio Bajo 1,Compuerta,EST-009,2009-12-16,Baja,Activo,Central,550086.21,950388.94
+ACT-0311,Tubería de drenaje Río Hondo 3,Tubería,EST-030,2007-07-12,Baja,Activo,Central,558342.2,931755.75
+ACT-0312,Válvula de retención Río Grande Alto 2,Válvula,EST-013,2022-06-07,Media,Activo,Central,549251.88,920595.5
+ACT-0313,Generador principal Río Chico 4 D,Generador,EST-039,2017-11-02,Media,Activo,Central,574042.35,920469.81
+ACT-0314,Válvula de retención Quebrada Seca 1,Válvula,EST-011,2011-02-20,Media,Activo,Central,570908.82,947115.65
+ACT-0315,Compuerta deslizante El Caño 2,Compuerta,EST-017,2007-09-03,Media,Activo,Central,551843.56,937390.94
+ACT-0316,Tubería de drenaje Quebrada Honda 4,Tubería,EST-038,2021-03-28,Alta,Activo,Central,585113.48,934162.59
+ACT-0317,Generador diésel Río Grande Alto 3,Generador,EST-025,2008-06-21,Media,Activo,Central,549217.52,923876.51
+ACT-0318,Tablero eléctrico auxiliar Las Lajas 3,Tablero eléctrico,EST-028,2010-08-18,Alta,Activo,Central,583967.92,922269.36
+ACT-0319,Válvula de retención El Caño 3,Válvula,EST-029,2021-05-30,Media,Activo,Central,546962.59,938682.35
+ACT-0320,Compuerta radial Río Grande Alto 3,Compuerta,EST-025,2009-01-09,Alta,Activo,Central,548821.23,924001.62
+ACT-0321,Pluviómetro digital El Embalse 3,Pluviómetro,EST-036,2016-05-24,Alta,Activo,Central,580965.96,948619.06
+ACT-0322,Tubería de drenaje Río Chico 1 B,Tubería,EST-003,2005-09-23,Media,Activo,Central,573049.97,924876.29
+ACT-0323,Generador de respaldo Los Higos 1 B,Generador,EST-010,2023-11-24,Media,Activo,Central,563987.35,949791.69
+ACT-0324,Bomba centrífuga Las Lajas 4,Bomba,EST-040,2015-06-16,Media,Activo,Central,579299.89,925549.06
+ACT-0325,Bomba de achique Río Indio Bajo 2,Bomba,EST-021,2017-04-03,Media,Activo,Central,546470.07,948780.63
+ACT-0326,Tablero eléctrico auxiliar Río Grande Alto 4,Tablero eléctrico,EST-037,2023-10-08,Media,Activo,Central,551489.37,927091.26
+ACT-0327,Tubería de drenaje Río Hondo 3 B,Tubería,EST-030,2008-09-16,Alta,Activo,Central,558177.8,932122.56
+ACT-0328,Tubería de aducción Los Higos 2 B,Tubería,EST-022,2020-09-17,Alta,Activo,Central,558331.87,950615.55
+ACT-0329,Generador diésel Río Indio Bajo 1,Generador,EST-009,2006-09-03,Baja,Activo,Central,550366.73,950427.1
+ACT-0330,Generador portátil Río Indio Bajo 3,Generador,EST-033,2015-07-25,Media,Activo,Central,546347.93,949126.08
+ACT-0331,Bomba sumergible Las Lajas 1 B,Bomba,EST-004,2012-12-19,Media,Activo,Central,581390.1,924877.57
+ACT-0332,Sensor de nivel radar Las Lajas 4 C,Sensor de nivel,EST-040,2007-06-27,Media,Activo,Central,579496.26,925428.64
+ACT-0333,Sensor de nivel de boya La Pintada 3 B,Sensor de nivel,EST-031,2011-02-26,Alta,Activo,Central,572306.39,936992.01
+ACT-0334,Sensor de nivel de presión Río Indio Bajo 1,Sensor de nivel,EST-009,2009-08-12,Baja,Activo,Central,550048.6,950616.73
+ACT-0335,Válvula de retención Río Hondo 2 B,Válvula,EST-018,2014-06-18,Baja,Activo,Central,559514.42,938177.85
+ACT-0336,Tablero eléctrico de fuerza Las Lajas 3,Tablero eléctrico,EST-028,2005-11-03,Media,Activo,Central,584151.14,922522.57
+ACT-0337,Tablero eléctrico de fuerza Quebrada Seca 1 C,Tablero eléctrico,EST-011,2010-12-09,Media,Activo,Central,571140.66,947303.25
+ACT-0338,Generador principal Río Hondo 1,Generador,EST-006,2018-01-23,Alta,Activo,Central,558022.24,938787.06
+ACT-0339,Válvula de alivio Río Grande Alto 1 B,Válvula,EST-001,2011-08-09,Media,Activo,Central,550167.38,921321.34
+ACT-0340,Bomba de achique El Caño 2,Bomba,EST-017,2023-10-28,Media,Activo,Central,551623.5,937213.74
+ACT-0341,Válvula de alivio Río Indio Bajo 1,Válvula,EST-009,2005-10-04,Media,Activo,Central,550415.97,950571.11
+ACT-0342,Válvula de compuerta Las Lajas 1,Válvula,EST-004,2009-02-10,Baja,Activo,Central,581191.67,924572.43
+ACT-0343,Tablero eléctrico auxiliar El Caño 3 B,Tablero eléctrico,EST-029,2018-11-03,Media,Activo,Central,547347.62,938470.82
+ACT-0344,Compuerta de toma Quebrada Honda 4 B,Compuerta,EST-038,2020-10-22,Media,Activo,Central,585253.83,934298.95
+ACT-0345,Válvula de alivio Cerro Azul 1,Válvula,EST-008,2021-02-21,Baja,Activo,Central,582891.38,938675.28
+ACT-0346,Compuerta radial Quebrada Honda 4,Compuerta,EST-038,2008-11-03,Media,Activo,Central,585092.31,934485.77
+ACT-0347,Tubería de aducción Río Chico 3,Tubería,EST-027,2005-12-08,Media,Activo,Central,572383.19,921765.58
+ACT-0348,Generador portátil El Embalse 1 B,Generador,EST-012,2015-03-06,Media,Activo,Central,579924.45,948377.11
+ACT-0349,Pluviómetro digital La Pintada 1,Pluviómetro,EST-007,2009-07-21,Media,Activo,Central,570906.16,933730.59
+ACT-0350,Válvula de alivio La Pintada 1,Válvula,EST-007,2022-03-26,Baja,Activo,Central,571063.13,933991.87
+ACT-0351,Tablero eléctrico de control Cerro Azul 2,Tablero eléctrico,EST-020,2015-01-18,Media,Activo,Central,580298.15,937847.73
+ACT-0352,Válvula de retención La Pintada 3 B,Válvula,EST-031,2018-05-17,Media,Activo,Central,571956.97,936847.88
+ACT-0353,Generador diésel El Caño 1,Generador,EST-005,2024-02-28,Media,Activo,Central,548739.73,936304.82
+ACT-0354,Pluviómetro de balancín Quebrada Honda 2,Pluviómetro,EST-014,2013-04-14,Media,Activo,Central,559301.71,923435.6
+ACT-0355,Pluviómetro digital Río Chico 1 B,Pluviómetro,EST-003,2020-11-24,Media,Activo,Central,572609.05,925013.23
+ACT-0356,Compuerta radial El Embalse 1 B,Compuerta,EST-012,2021-06-23,Alta,Activo,Central,580419.88,948632.12
+ACT-0357,Generador diésel Quebrada Honda 1 C,Generador,EST-002,2018-03-25,Baja,Activo,Central,560446.82,923917.2
+ACT-0358,Pluviómetro totalizador La Pintada 1,Pluviómetro,EST-007,2022-12-21,Media,Activo,Central,570902.8,933648.97
+ACT-0359,Compuerta deslizante La Pintada 2,Compuerta,EST-019,2022-02-20,Media,Activo,Central,574344.24,931957.87
+ACT-0360,Válvula de alivio Quebrada Seca 1 B,Válvula,EST-011,2018-07-31,Baja,Activo,Central,571017.64,947125.77
+ACT-0361,Sensor de nivel ultrasónico Quebrada Honda 3,Sensor de nivel,EST-026,2014-05-16,Alta,Activo,Central,563044.3,923777.49
+ACT-0362,Tubería de descarga Río Hondo 1,Tubería,EST-006,2019-10-31,Alta,Activo,Central,558050.47,938612.92
+ACT-0363,Generador de respaldo Río Chico 1,Generador,EST-003,2017-09-04,Baja,Activo,Central,572743.54,925116.92
+ACT-0364,Sensor de nivel radar Las Lajas 1 B,Sensor de nivel,EST-004,2016-02-17,Alta,Activo,Central,581209.61,924992.38
+ACT-0365,Pluviómetro digital Quebrada Honda 3,Pluviómetro,EST-026,2013-02-10,Media,Activo,Central,562748.38,923781.58
+ACT-0366,Pluviómetro digital Quebrada Honda 1,Pluviómetro,EST-002,2016-05-07,Baja,Activo,Central,560194.47,923712.32
+ACT-0367,Generador principal Quebrada Seca 3,Generador,EST-035,2005-09-01,Baja,Activo,Central,569365.9,947901.38
+ACT-0368,Compuerta deslizante Río Grande Alto 2,Compuerta,EST-013,2024-12-04,Baja,Activo,Central,549143.31,921014.66
+ACT-0369,Pluviómetro automático Río Chico 1,Pluviómetro,EST-003,2008-01-26,Media,Activo,Central,572744.03,924677.4
+ACT-0370,Generador portátil Las Lajas 3,Generador,EST-028,2021-12-23,Media,Activo,Central,584107.09,922670.44
+ACT-0371,Válvula de compuerta Río Chico 2 C,Válvula,EST-015,2005-06-24,Media,Activo,Central,572279.91,923143.6
+ACT-0372,Tablero eléctrico auxiliar Las Lajas 2,Tablero eléctrico,EST-016,2007-11-26,Alta,Activo,Central,583878.09,926343.97
+ACT-0373,Sensor de nivel de boya Quebrada Seca 3,Sensor de nivel,EST-035,2012-06-09,Alta,Activo,Central,569345.58,947454.7
+ACT-0374,Sensor de nivel radar Las Lajas 1 D,Sensor de nivel,EST-004,2010-08-02,Media,Activo,Central,581278.8,924862.17
+ACT-0375,Bomba sumergible El Embalse 1,Bomba,EST-012,2022-11-20,Alta,Activo,Central,580277.36,948502.44
+ACT-0376,Tubería de drenaje El Embalse 3,Tubería,EST-036,2012-02-04,Media,Activo,Central,581322.05,948515.04
+ACT-0377,Válvula de mariposa Quebrada Honda 3,Válvula,EST-026,2007-11-03,Baja,Activo,Central,562842.88,923487.22
+ACT-0378,Compuerta deslizante El Caño 2 B,Compuerta,EST-017,2024-01-07,Baja,Activo,Central,551583.93,937259.51
+ACT-0379,Compuerta de toma Río Indio Bajo 3,Compuerta,EST-033,2009-07-09,Baja,Activo,Central,546012.96,948964.59
+ACT-0380,Bomba dosificadora Río Chico 4,Bomba,EST-039,2021-08-26,Baja,Activo,Central,573860.35,920542.95
+ACT-0381,Pluviómetro digital Quebrada Seca 3,Pluviómetro,EST-035,2018-04-11,Media,Activo,Central,569705.95,947721.58
+ACT-0382,Compuerta de toma Quebrada Honda 1 B,Compuerta,EST-002,2021-07-18,Baja,Activo,Central,560031.59,923762.6
+ACT-0383,Bomba de achique El Caño 3,Bomba,EST-029,2023-08-17,Alta,Activo,Central,547468.91,938502.77
+ACT-0384,Tablero eléctrico de control Río Chico 4 C,Tablero eléctrico,EST-039,2010-06-10,Media,Activo,Central,574186.14,920527.51
+ACT-0385,Pluviómetro automático Quebrada Seca 3,Pluviómetro,EST-035,2012-08-29,Media,Activo,Central,569238.12,947677.95
+ACT-0386,Tubería de descarga Río Grande Alto 2,Tubería,EST-013,2018-06-29,Baja,Activo,Central,549167.53,920901.89
+ACT-0387,Sensor de nivel de presión El Caño 3,Sensor de nivel,EST-029,2017-06-13,Baja,Activo,Central,547197.1,938832.2
+ACT-0388,Sensor de nivel radar Los Higos 3,Sensor de nivel,EST-034,2018-02-10,Media,Activo,Central,558903.79,947238.57
+ACT-0389,Tablero eléctrico de control Cerro Azul 2 B,Tablero eléctrico,EST-020,2012-01-28,Alta,Activo,Central,580519.25,937928.95
+ACT-0390,Generador portátil Río Indio Bajo 1,Generador,EST-009,2023-11-02,Media,Activo,Central,550162.01,950164.48
+ACT-0391,Bomba centrífuga Río Grande Alto 2,Bomba,EST-013,2016-11-16,Media,Activo,Central,549266.33,920486.6
+ACT-0392,Generador diésel Río Indio Bajo 2 B,Generador,EST-021,2012-08-23,Alta,Activo,Central,546425.39,948623.17
+ACT-0393,Válvula de alivio Río Grande Alto 3,Válvula,EST-025,2007-11-13,Baja,Activo,Central,548967.08,923768.82
+ACT-0394,Válvula de alivio Río Chico 1 B,Válvula,EST-003,2022-07-11,Media,Activo,Central,572708.98,924964.16
+ACT-0395,Sensor de nivel radar Quebrada Seca 1,Sensor de nivel,EST-011,2011-07-12,Alta,Activo,Central,571046.53,947028.86
+ACT-0396,Válvula de compuerta Río Hondo 1,Válvula,EST-006,2010-09-15,Media,Activo,Central,558163.75,938480.27
+ACT-0397,Generador portátil Cerro Azul 1,Generador,EST-008,2014-02-03,Media,Activo,Central,582766.08,938435.35
+ACT-0398,Tubería de desvío Quebrada Seca 3,Tubería,EST-035,2007-08-25,Media,Activo,Central,569537.85,947733.91
+ACT-0399,Sensor de nivel radar Quebrada Honda 4,Sensor de nivel,EST-038,2008-04-17,Baja,Activo,Central,585199.81,934449.93
+ACT-0400,Pluviómetro digital La Pintada 3 B,Pluviómetro,EST-031,2019-02-16,Media,Activo,Central,572266.72,936743.29
+ACT-0401,Pluviómetro de balancín La Pintada 2,Pluviómetro,EST-019,2016-11-04,Media,Activo,Central,574400.34,931851.15
+ACT-0402,Bomba centrífuga Quebrada Seca 3 D,Bomba,EST-035,2009-07-27,Alta,Activo,Central,569676.86,947826.62
+ACT-0403,Tablero eléctrico de fuerza Quebrada Honda 4,Tablero eléctrico,EST-038,2014-08-27,Media,Activo,Central,585168.75,934327.49
+ACT-0404,Pluviómetro de balancín Los Higos 1,Pluviómetro,EST-010,2020-08-27,Baja,Activo,Central,563763.46,949944.05
+ACT-0405,Sensor de nivel radar Las Lajas 4 D,Sensor de nivel,EST-040,2006-12-26,Media,Activo,Central,579207.06,925582.23
+ACT-0406,Sensor de nivel de presión Quebrada Honda 1 B,Sensor de nivel,EST-002,2017-02-02,Media,Activo,Central,560162.08,923770.49
+ACT-0407,Pluviómetro automático El Embalse 2 C,Pluviómetro,EST-024,2006-02-01,Baja,Activo,Central,584289.43,948218.57
+ACT-0408,Sensor de nivel radar Río Indio Bajo 1,Sensor de nivel,EST-009,2022-03-03,Baja,Activo,Central,550522.86,950706.36
+ACT-0409,Tubería de descarga El Caño 2,Tubería,EST-017,2011-03-13,Media,Activo,Central,551636.43,937494.38
+ACT-0410,Tablero eléctrico de control Las Lajas 2,Tablero eléctrico,EST-016,2019-12-12,Alta,Activo,Central,583813.59,926142.23
+ACT-0411,Sensor de nivel de boya El Embalse 3 B,Sensor de nivel,EST-036,2023-03-19,Baja,Activo,Central,581313.51,948879.3
+ACT-0412,Válvula de alivio Río Chico 3,Válvula,EST-027,2006-10-10,Media,Activo,Central,572603.91,922064.93
+ACT-0413,Sensor de nivel de boya Las Lajas 3 B,Sensor de nivel,EST-028,2006-06-06,Media,Activo,Central,583931.55,922542.9
+ACT-0414,Compuerta de vertedero Río Hondo 2,Compuerta,EST-018,2005-01-28,Media,Activo,Central,559490.31,938121.5
+ACT-0415,Compuerta de toma El Embalse 3,Compuerta,EST-036,2020-07-15,Media,Activo,Central,581185.74,948693.95
+ACT-0416,Generador de respaldo El Caño 1,Generador,EST-005,2009-05-29,Baja,Activo,Central,548071.34,936476.28
+ACT-0417,Generador portátil El Caño 3 B,Generador,EST-029,2019-11-15,Baja,Activo,Central,547234.72,938608.69
+ACT-0418,Tablero eléctrico de distribución El Embalse 1,Tablero eléctrico,EST-012,2020-01-18,Alta,Activo,Central,580230.04,948581.21
+ACT-0419,Generador de respaldo Río Grande Alto 3,Generador,EST-025,2005-07-05,Baja,Activo,Central,549233.93,923947.21
+ACT-0420,Pluviómetro totalizador Río Indio Bajo 2 B,Pluviómetro,EST-021,2013-02-03,Baja,Activo,Central,546590.45,948714.64
+ACT-0421,Sensor de nivel radar Río Grande Alto 4,Sensor de nivel,EST-037,2013-04-13,Media,Activo,Central,551590.28,926537.33
+ACT-0422,Sensor de nivel de boya Los Higos 2,Sensor de nivel,EST-022,2005-04-04,Media,Activo,Central,558661.18,950131.64
+ACT-0423,Bomba centrífuga Las Lajas 3,Bomba,EST-028,2016-10-23,Alta,Activo,Central,584003.98,922618.45
+ACT-0424,Tubería de aducción Cerro Azul 1 C,Tubería,EST-008,2011-08-11,Media,Activo,Central,582468.54,938823.44
+ACT-0425,Sensor de nivel de presión Río Chico 3 B,Sensor de nivel,EST-027,2012-06-27,Alta,Activo,Central,572773.73,921891.55
+ACT-0426,Bomba de achique Los Higos 3,Bomba,EST-034,2016-04-25,Alta,Activo,Central,559007.14,947156.1
+ACT-0427,Generador principal Río Chico 2 B,Generador,EST-015,2007-09-14,Alta,Activo,Central,572205.92,923283.57
+ACT-0428,Pluviómetro automático La Pintada 3,Pluviómetro,EST-031,2014-10-31,Baja,Activo,Central,572295.81,936826.6
+ACT-0429,Compuerta radial Río Hondo 3,Compuerta,EST-030,2013-06-17,Media,Activo,Central,558177.82,932069.81
+ACT-0430,Válvula de retención Quebrada Honda 3 B,Válvula,EST-026,2006-02-11,Media,Activo,Central,562804.54,923888.76
+ACT-0431,Tablero eléctrico de fuerza Río Indio Bajo 3 B,Tablero eléctrico,EST-033,2006-07-31,Media,Activo,Central,546353.19,949222.39
+ACT-0432,Pluviómetro de balancín Quebrada Honda 4,Pluviómetro,EST-038,2013-11-05,Media,Activo,Central,585431.86,934127.98
+ACT-0433,Bomba sumergible Río Grande Alto 2 B,Bomba,EST-013,2012-10-15,Media,Activo,Central,549011.31,920430.75
+ACT-0434,Tablero eléctrico de distribución Quebrada Seca 1,Tablero eléctrico,EST-011,2005-03-12,Media,Activo,Central,571090.8,946744.52
+ACT-0435,Tubería de desvío Río Chico 4,Tubería,EST-039,2018-04-20,Alta,Activo,Central,574344.68,920247.68
+ACT-0436,Compuerta de vertedero Quebrada Seca 3,Compuerta,EST-035,2012-11-03,Media,Activo,Central,569431.77,947630.5
+ACT-0437,Sensor de nivel radar Río Hondo 3,Sensor de nivel,EST-030,2020-05-18,Media,Activo,Central,558137.66,931631.15
+ACT-0438,Generador de respaldo Río Chico 4,Generador,EST-039,2022-12-18,Alta,Activo,Central,574063.03,920599.99
+ACT-0439,Válvula de alivio Quebrada Honda 1 B,Válvula,EST-002,2013-07-08,Media,Activo,Central,560076.07,923942.82
+ACT-0440,Generador de respaldo Cerro Azul 1 B,Generador,EST-008,2015-10-13,Media,Activo,Central,582334.49,938631.86
+ACT-0441,Sensor de nivel radar Cerro Azul 1,Sensor de nivel,EST-008,2020-06-03,Baja,Activo,Central,582376.91,938451.65
+ACT-0442,Tubería de descarga Río Chico 1,Tubería,EST-003,2011-12-08,Media,Activo,Central,572813.92,924989.73
+ACT-0443,Compuerta radial Río Chico 2 B,Compuerta,EST-015,2017-02-03,Media,Activo,Central,572028.2,922868.13
+ACT-0444,Válvula de mariposa Río Grande Alto 3,Válvula,EST-025,2011-05-01,Media,Activo,Central,549070.35,924022.25
+ACT-0445,Pluviómetro de balancín El Caño 3,Pluviómetro,EST-029,2020-06-02,Media,Activo,Central,547492.48,938620.9
+ACT-0446,Pluviómetro automático Río Chico 1 C,Pluviómetro,EST-003,2009-02-10,Media,Activo,Central,572674.4,925104.97
+ACT-0447,Válvula de compuerta Cerro Azul 1,Válvula,EST-008,2018-04-30,Media,Activo,Central,582939.21,938568.4
+ACT-0448,Generador de respaldo El Caño 2,Generador,EST-017,2022-01-21,Baja,Activo,Central,551763.0,936998.3
+ACT-0449,Válvula de alivio Río Chico 1,Válvula,EST-003,2006-04-27,Media,Activo,Central,572600.11,925215.92
+ACT-0450,Tubería de desvío Las Lajas 1 D,Tubería,EST-004,2014-11-03,Alta,Activo,Central,581197.62,924457.18
+ACT-0451,Compuerta de toma Río Grande Alto 4,Compuerta,EST-037,2012-06-13,Baja,Activo,Central,551615.79,926828.48
+ACT-0452,Compuerta de toma La Pintada 3,Compuerta,EST-031,2013-10-04,Media,Activo,Central,572493.73,936930.37
+ACT-0453,Sensor de nivel radar Las Lajas 3 B,Sensor de nivel,EST-028,2015-10-16,Media,Activo,Central,584068.57,922356.38
+ACT-0454,Bomba de achique El Caño 1,Bomba,EST-005,2005-03-03,Media,Activo,Central,548479.26,936410.61
+ACT-0455,Tablero eléctrico de control Río Chico 3,Tablero eléctrico,EST-027,2014-11-09,Media,Activo,Central,572492.41,921686.46
+ACT-0456,Pluviómetro de balancín Río Grande Alto 3,Pluviómetro,EST-025,2014-05-07,Baja,Activo,Central,549409.15,923712.59
+ACT-0457,Tubería de descarga Río Indio Bajo 1,Tubería,EST-009,2006-04-02,Media,Activo,Central,550386.09,950512.48
+ACT-0458,Tablero eléctrico de control El Embalse 3,Tablero eléctrico,EST-036,2024-04-09,Media,Activo,Central,581072.73,948828.27
+ACT-0459,Válvula de alivio Quebrada Honda 3,Válvula,EST-026,2018-06-12,Media,Activo,Central,562882.73,923575.46
+ACT-0460,Tubería de drenaje Río Indio Bajo 2,Tubería,EST-021,2020-08-01,Media,Activo,Central,546558.37,948392.44
+ACT-0461,Pluviómetro totalizador Las Lajas 2 E,Pluviómetro,EST-016,2020-04-02,Media,Activo,Central,583773.54,926129.26
+ACT-0462,Compuerta deslizante El Embalse 1 B,Compuerta,EST-012,2017-04-20,Media,Activo,Central,579942.32,948744.29
+ACT-0463,Sensor de nivel radar El Caño 3 B,Sensor de nivel,EST-029,2005-02-11,Media,Activo,Central,546984.43,938438.94
+ACT-0464,Bomba sumergible Río Chico 1 C,Bomba,EST-003,2005-08-21,Media,Activo,Central,573018.83,924903.42
+ACT-0465,Bomba dosificadora Las Lajas 2,Bomba,EST-016,2024-01-24,Media,Activo,Central,583711.01,925950.73
+ACT-0466,Sensor de nivel de boya Las Lajas 1,Sensor de nivel,EST-004,2012-12-19,Media,Activo,Central,581029.22,924648.05
+ACT-0467,Válvula de retención Río Grande Alto 2 B,Válvula,EST-013,2007-03-02,Media,Activo,Central,549057.82,920451.33
+ACT-0468,Tubería de aducción Quebrada Honda 2 B,Tubería,EST-014,2017-06-25,Alta,Activo,Central,559187.94,923308.58
+ACT-0469,Pluviómetro digital Quebrada Seca 2,Pluviómetro,EST-023,2013-08-23,Alta,Activo,Central,570574.12,946319.45
+ACT-0470,Pluviómetro automático La Pintada 3 B,Pluviómetro,EST-031,2019-04-10,Media,Activo,Central,572331.65,936512.92
+ACT-0471,Bomba centrífuga Río Grande Alto 3 B,Bomba,EST-025,2015-08-30,Media,Activo,Central,549012.4,923740.36
+ACT-0472,Válvula de compuerta Las Lajas 1 B,Válvula,EST-004,2009-07-22,Media,Activo,Central,581299.29,925045.17
+ACT-0473,Tablero eléctrico de fuerza Cerro Azul 2,Tablero eléctrico,EST-020,2021-03-30,Media,Activo,Central,580610.71,937988.08
+ACT-0474,Válvula de retención El Caño 2 C,Válvula,EST-017,2023-08-07,Media,Activo,Central,551667.89,937391.5
+ACT-0475,Compuerta deslizante El Caño 1,Compuerta,EST-005,2012-05-09,Baja,Activo,Central,548398.57,936066.76
+ACT-0476,Bomba sumergible Río Grande Alto 4,Bomba,EST-037,2013-07-24,Media,Activo,Central,551487.59,926463.68
+ACT-0477,Tablero eléctrico auxiliar Las Lajas 4 C,Tablero eléctrico,EST-040,2021-09-08,Alta,Activo,Central,579169.18,925217.53
+ACT-0478,Pluviómetro de balancín El Embalse 3,Pluviómetro,EST-036,2022-11-20,Alta,Activo,Central,581247.23,948662.18
+ACT-0479,Pluviómetro de balancín Río Indio Bajo 3 D,Pluviómetro,EST-033,2016-11-09,Media,Activo,Central,546012.46,948883.56
+ACT-0480,Tablero eléctrico de fuerza La Pintada 3,Tablero eléctrico,EST-031,2016-05-29,Baja,Activo,Central,572199.85,936622.12
+ACT-0481,Tubería de drenaje Las Lajas 1 B,Tubería,EST-004,2018-07-29,Media,Activo,Central,581093.37,925070.89
+ACT-0482,Bomba dosificadora Quebrada Honda 3 B,Bomba,EST-026,2011-02-20,Media,Activo,Central,562860.73,923585.02
+ACT-0483,Generador diésel El Caño 2 D,Generador,EST-017,2020-03-06,Media,Activo,Central,551587.27,937289.08
+ACT-0484,Válvula de retención El Caño 2 D,Válvula,EST-017,2012-01-29,Media,Activo,Central,551739.14,937258.23
+ACT-0485,Válvula de retención Quebrada Honda 1,Válvula,EST-002,2024-03-17,Media,Activo,Central,560469.82,923943.13
+ACT-0486,Válvula de compuerta La Pintada 1 B,Válvula,EST-007,2018-06-29,Alta,Activo,Central,571498.94,933860.61
+ACT-0487,Generador principal Las Lajas 1,Generador,EST-004,2012-11-04,Alta,Activo,Central,581323.02,924853.42
+ACT-0488,Tubería de drenaje Quebrada Seca 1 C,Tubería,EST-011,2021-09-23,Media,Activo,Central,571121.76,946654.48
+ACT-0489,Compuerta radial La Pintada 3,Compuerta,EST-031,2006-03-27,Media,Activo,Central,572658.51,936742.06
+ACT-0490,Pluviómetro de balancín Río Chico 2,Pluviómetro,EST-015,2023-10-24,Media,Activo,Central,572492.91,922903.47
+ACT-0491,Generador principal Quebrada Honda 2,Generador,EST-014,2013-02-27,Alta,Activo,Central,559594.0,923382.96
+ACT-0492,Generador principal El Caño 3,Generador,EST-029,2013-08-28,Media,Activo,Central,547347.61,938555.86
+ACT-0493,Válvula de mariposa El Embalse 1,Válvula,EST-012,2021-11-04,Media,Activo,Central,580507.69,948677.65
+ACT-0494,Compuerta radial Las Lajas 2,Compuerta,EST-016,2012-10-19,Baja,Activo,Central,583911.98,925878.24
+ACT-0495,Tubería de drenaje Los Higos 2,Tubería,EST-022,2005-02-15,Media,Activo,Central,558397.85,950301.39
+ACT-0496,Compuerta de vertedero El Embalse 2 B,Compuerta,EST-024,2022-10-01,Baja,Activo,Central,584515.43,947995.55
+ACT-0497,Compuerta radial Río Hondo 2 C,Compuerta,EST-018,2011-12-22,Media,Activo,Central,559296.35,937985.21
+ACT-0498,Pluviómetro digital Cerro Azul 2,Pluviómetro,EST-020,2006-12-24,Alta,Activo,Central,580546.76,937697.33
+ACT-0499,Tubería de descarga El Caño 1 B,Tubería,EST-005,2005-06-23,Media,Activo,Central,548536.04,936508.38
+ACT-0500,Sensor de nivel de boya Los Higos 1,Sensor de nivel,EST-010,2018-11-20,Media,Activo,Central,563820.37,949955.24
+ACT-0501,Pluviómetro automático Río Chico 1 B,Pluviómetro,EST-003,2023-05-23,Media,Activo,Central,572463.87,925144.5
+ACT-0502,Compuerta de vertedero Río Grande Alto 4,Compuerta,EST-037,2011-02-23,Baja,Activo,Central,551307.8,926764.52
+ACT-0503,Tubería de drenaje Río Chico 1,Tubería,EST-003,2017-04-16,Media,Activo,Central,572693.84,925204.54
+ACT-0504,Bomba sumergible Río Hondo 3 B,Bomba,EST-030,2013-02-17,Alta,Activo,Central,558270.19,931965.04
+ACT-0505,Generador principal Río Indio Bajo 1,Generador,EST-009,2022-10-29,Media,Activo,Central,550122.21,950386.5
+ACT-0506,Pluviómetro digital Río Chico 2 C,Pluviómetro,EST-015,2016-07-23,Alta,Activo,Central,572233.18,922874.97
+ACT-0507,Válvula de mariposa Quebrada Seca 2 B,Válvula,EST-023,2013-08-21,Media,Activo,Central,570678.64,946109.49
+ACT-0508,Bomba de achique La Pintada 2,Bomba,EST-019,2012-03-26,Media,Activo,Central,574344.58,932000.41
+ACT-0509,Tablero eléctrico de distribución Quebrada Seca 2,Tablero eléctrico,EST-023,2018-10-16,Media,Activo,Central,570662.05,946274.52
+ACT-0510,Sensor de nivel radar Río Indio Bajo 2,Sensor de nivel,EST-021,2006-12-12,Media,Activo,Central,546650.59,948394.93
+ACT-0511,Pluviómetro digital Quebrada Seca 2 B,Pluviómetro,EST-023,2019-11-14,Media,Activo,Central,570489.87,946511.63
+ACT-0512,Tubería de drenaje La Pintada 2 C,Tubería,EST-019,2022-10-26,Media,Activo,Central,574407.55,931979.16
+ACT-0513,Generador de respaldo Las Lajas 2 C,Generador,EST-016,2014-05-11,Media,Activo,Central,583803.67,925987.83
+ACT-0514,Bomba centrífuga El Embalse 3 B,Bomba,EST-036,2019-07-27,Media,Activo,Central,581336.19,948591.1
+ACT-0515,Sensor de nivel de boya Río Indio Bajo 2 B,Sensor de nivel,EST-021,2015-03-22,Media,Activo,Central,546788.99,948447.89
+ACT-0516,Pluviómetro totalizador Las Lajas 4 C,Pluviómetro,EST-040,2021-12-18,Media,Activo,Central,579168.44,925608.83
+ACT-0517,Generador de respaldo Río Grande Alto 1,Generador,EST-001,2018-03-12,Media,Activo,Central,550347.9,921225.86
+ACT-0518,Pluviómetro totalizador Cerro Azul 1 C,Pluviómetro,EST-008,2006-06-26,Baja,Activo,Central,582742.11,938464.4
+ACT-0519,Válvula de alivio Los Higos 3 B,Válvula,EST-034,2009-07-21,Alta,Activo,Central,558977.77,947249.97
+ACT-0520,Bomba sumergible Los Higos 2,Bomba,EST-022,2008-07-01,Media,Activo,Central,558844.26,950320.39
+ACT-0521,Tablero eléctrico de distribución Cerro Azul 2 B,Tablero eléctrico,EST-020,2020-03-23,Baja,Activo,Central,580570.7,938021.93
+ACT-0522,Sensor de nivel de presión La Pintada 3,Sensor de nivel,EST-031,2008-07-05,Media,Activo,Central,572160.61,936881.74
+ACT-0523,Válvula de retención Las Lajas 4 B,Válvula,EST-040,2011-03-03,Media,Activo,Central,579194.38,925353.99
+ACT-0524,Generador portátil Río Indio Bajo 3 B,Generador,EST-033,2018-07-16,Baja,Activo,Central,546156.89,949073.95
+ACT-0525,Tubería de descarga Los Higos 2,Tubería,EST-022,2014-10-12,Baja,Activo,Central,558577.66,950065.22
+ACT-0526,Válvula de compuerta Río Chico 2,Válvula,EST-015,2007-01-08,Media,Activo,Central,572317.34,922965.87
+ACT-0527,Sensor de nivel de boya Quebrada Honda 3,Sensor de nivel,EST-026,2021-08-22,Media,Activo,Central,562926.82,923431.72
+ACT-0528,Bomba de achique Río Indio Bajo 2 B,Bomba,EST-021,2017-06-20,Media,Activo,Central,546890.78,948769.4
+ACT-0529,Sensor de nivel radar Quebrada Honda 3 C,Sensor de nivel,EST-026,2014-10-13,Media,Activo,Central,562860.86,923593.44
+ACT-0530,Bomba sumergible Río Chico 1 D,Bomba,EST-003,2009-12-01,Media,Activo,Central,572545.27,924617.85
+ACT-0531,Tubería de aducción Río Indio Bajo 2 B,Tubería,EST-021,2007-01-29,Alta,Activo,Central,546541.37,948657.51
+ACT-0532,Tubería de desvío Río Indio Bajo 2,Tubería,EST-021,2012-10-04,Media,Activo,Central,546868.7,948726.36
+ACT-0533,Tubería de descarga Quebrada Seca 3 B,Tubería,EST-035,2024-03-06,Baja,Activo,Central,569522.06,947725.67
+ACT-0534,Sensor de nivel radar Río Chico 3,Sensor de nivel,EST-027,2017-08-02,Media,Activo,Central,572612.36,921689.1
+ACT-0535,Pluviómetro automático El Caño 1,Pluviómetro,EST-005,2023-01-20,Media,Activo,Central,548463.5,936518.34
+ACT-0536,Tablero eléctrico de fuerza Río Grande Alto 2,Tablero eléctrico,EST-013,2008-05-07,Baja,Activo,Central,549452.5,920549.69
+ACT-0537,Tubería de drenaje Río Chico 4,Tubería,EST-039,2017-03-21,Media,Activo,Central,573765.61,920422.69
+ACT-0538,Sensor de nivel radar Cerro Azul 1 B,Sensor de nivel,EST-008,2005-08-03,Media,Activo,Central,582801.1,938463.31
+ACT-0539,Tubería de desvío Los Higos 1,Tubería,EST-010,2015-08-12,Media,Activo,Central,564114.74,949835.47
+ACT-0540,Sensor de nivel ultrasónico El Embalse 1,Sensor de nivel,EST-012,2007-12-14,Baja,Activo,Central,580063.83,948486.1
+ACT-0541,Válvula de alivio Río Hondo 3,Válvula,EST-030,2010-04-03,Baja,Activo,Central,557993.01,931747.23
+ACT-0542,Tablero eléctrico de control Río Grande Alto 1,Tablero eléctrico,EST-001,2019-06-01,Baja,Activo,Central,550348.82,921051.75
+ACT-0543,Pluviómetro de balancín Río Hondo 2,Pluviómetro,EST-018,2007-04-29,Media,Activo,Central,559359.42,938090.32
+ACT-0544,Válvula de mariposa Quebrada Seca 3,Válvula,EST-035,2014-02-28,Baja,Activo,Central,569311.29,947474.85
+ACT-0545,Pluviómetro digital Las Lajas 1,Pluviómetro,EST-004,2011-06-06,Media,Activo,Central,581517.05,924589.65
+ACT-0546,Compuerta de vertedero Los Higos 3,Compuerta,EST-034,2012-06-15,Alta,Activo,Central,559049.37,947639.35
+ACT-0547,Generador principal Río Chico 4 C,Generador,EST-039,2015-06-29,Alta,Activo,Central,574009.53,920333.19
+ACT-0548,Bomba de achique El Embalse 2 B,Bomba,EST-024,2019-08-28,Baja,Activo,Central,584794.36,947942.48
+ACT-0549,Sensor de nivel radar Río Indio Bajo 1 C,Sensor de nivel,EST-009,2024-08-13,Alta,Activo,Central,550214.56,950549.15
+ACT-0550,Generador portátil Río Indio Bajo 2 B,Generador,EST-021,2012-01-21,Media,Activo,Central,546897.4,948381.96
+ACT-0551,Bomba de achique Cerro Azul 2,Bomba,EST-020,2009-12-30,Media,Activo,Central,580605.42,938093.65
+ACT-0552,Bomba dosificadora El Embalse 1,Bomba,EST-012,2005-08-08,Baja,Activo,Central,580376.55,948594.64
+ACT-0553,Bomba centrífuga Río Chico 1,Bomba,EST-003,2023-07-02,Baja,Activo,Central,572571.73,924949.37
+ACT-0554,Tablero eléctrico de distribución El Caño 3,Tablero eléctrico,EST-029,2010-03-10,Baja,Activo,Central,547383.76,938592.87
+ACT-0555,Tubería de drenaje La Pintada 2 D,Tubería,EST-019,2008-11-15,Baja,Activo,Central,574294.02,931909.21
+ACT-0556,Válvula de mariposa Cerro Azul 3,Válvula,EST-032,2018-08-20,Media,Activo,Central,585292.79,934225.25
+ACT-0557,Generador de respaldo Quebrada Honda 1 B,Generador,EST-002,2024-05-09,Baja,Activo,Central,560438.96,924000.5
+ACT-0558,Tablero eléctrico de control Río Grande Alto 4 B,Tablero eléctrico,EST-037,2011-12-18,Media,Activo,Central,551686.75,926407.78
+ACT-0559,Tablero eléctrico de distribución La Pintada 1 D,Tablero eléctrico,EST-007,2018-01-19,Media,Activo,Central,571389.53,934020.41
+ACT-0560,Bomba sumergible Cerro Azul 2,Bomba,EST-020,2023-05-08,Baja,Activo,Central,580446.18,938246.61
+ACT-0561,Válvula de mariposa El Caño 1,Válvula,EST-005,2023-12-14,Baja,Activo,Central,548096.48,936371.86
+ACT-0562,Tablero eléctrico de fuerza Río Grande Alto 4 D,Tablero eléctrico,EST-037,2008-01-24,Alta,Activo,Central,551581.07,926905.67
+ACT-0563,Bomba de achique Quebrada Seca 2,Bomba,EST-023,2015-12-21,Alta,Activo,Central,570622.69,946254.75
+ACT-0564,Compuerta de toma Quebrada Honda 4,Compuerta,EST-038,2019-12-21,Baja,Activo,Central,585424.26,934617.95
+ACT-0565,Tubería de desvío Río Indio Bajo 1 B,Tubería,EST-009,2015-10-31,Baja,Activo,Central,550476.51,950565.43
+ACT-0566,Bomba de achique El Embalse 2,Bomba,EST-024,2022-06-18,Media,Activo,Central,584645.25,948137.22
+ACT-0567,Válvula de compuerta Río Hondo 3 B,Válvula,EST-030,2012-10-21,Media,Activo,Central,557947.61,931843.81
+ACT-0568,Válvula de retención Cerro Azul 2,Válvula,EST-020,2015-12-11,Alta,Activo,Central,580610.0,937801.41
+ACT-0569,Compuerta de vertedero La Pintada 1 B,Compuerta,EST-007,2011-06-25,Media,Activo,Central,571282.63,933536.57
+ACT-0570,Bomba sumergible El Embalse 3,Bomba,EST-036,2018-12-11,Media,Activo,Central,580798.81,948780.24
+ACT-0571,Pluviómetro de balancín Los Higos 1 C,Pluviómetro,EST-010,2007-01-21,Media,Activo,Central,563513.57,950051.98
+ACT-0572,Tubería de desvío Quebrada Seca 1,Tubería,EST-011,2009-07-11,Baja,Activo,Central,571408.86,946987.02
+ACT-0573,Tubería de descarga Río Hondo 1 B,Tubería,EST-006,2010-06-19,Media,Activo,Central,558128.13,938556.43
+ACT-0574,Generador principal Río Hondo 1 C,Generador,EST-006,2015-06-17,Media,Activo,Central,558042.08,938912.3
+ACT-0575,Sensor de nivel radar Las Lajas 4,Sensor de nivel,EST-040,2014-11-18,Baja,Activo,Central,579294.43,925317.04
+ACT-0576,Tubería de aducción El Embalse 1,Tubería,EST-012,2021-12-17,Alta,Activo,Central,580169.38,948529.35
+ACT-0577,Tubería de aducción Río Chico 1 B,Tubería,EST-003,2010-01-26,Baja,Activo,Central,572636.57,924903.34
+ACT-0578,Pluviómetro totalizador Río Chico 2,Pluviómetro,EST-015,2023-04-17,Alta,Activo,Central,571850.15,922993.32
+ACT-0579,Válvula de mariposa Los Higos 2,Válvula,EST-022,2020-10-29,Media,Activo,Central,558445.45,950549.69
+ACT-0580,Sensor de nivel de presión Río Grande Alto 3 B,Sensor de nivel,EST-025,2022-03-06,Media,Activo,Central,549033.21,924021.39
+ACT-0581,Pluviómetro digital Río Chico 2 B,Pluviómetro,EST-015,2008-03-12,Baja,Activo,Central,572142.92,923213.26
+ACT-0582,Bomba sumergible Los Higos 1,Bomba,EST-010,2018-07-28,Media,Activo,Central,563869.77,949627.39
+ACT-0583,Compuerta radial Río Indio Bajo 3 B,Compuerta,EST-033,2012-10-01,Media,Activo,Central,546279.56,949053.25
+ACT-0584,Compuerta de toma El Caño 2,Compuerta,EST-017,2013-03-10,Baja,Activo,Central,551962.19,937293.67
+ACT-0585,Pluviómetro automático Quebrada Seca 1,Pluviómetro,EST-011,2024-02-07,Media,Activo,Central,571455.48,947079.63
+ACT-0586,Compuerta de vertedero Las Lajas 4,Compuerta,EST-040,2021-08-15,Alta,Activo,Central,579418.98,925227.34
+ACT-0587,Tablero eléctrico de distribución La Pintada 2,Tablero eléctrico,EST-019,2018-11-22,Alta,Activo,Central,574243.43,932065.57
+ACT-0588,Tubería de drenaje Río Indio Bajo 2 B,Tubería,EST-021,2017-04-30,Media,Activo,Central,546555.32,948834.72
+ACT-0589,Tablero eléctrico de control Las Lajas 3,Tablero eléctrico,EST-028,2007-05-31,Media,Activo,Central,583821.1,922434.98
+ACT-0590,Pluviómetro totalizador Las Lajas 2,Pluviómetro,EST-016,2015-02-26,Media,Activo,Central,583532.48,926332.18
+ACT-0591,Sensor de nivel radar Quebrada Seca 3,Sensor de nivel,EST-035,2019-10-08,Media,Activo,Central,569466.64,947724.4
+ACT-0592,Pluviómetro automático Las Lajas 4,Pluviómetro,EST-040,2024-03-05,Baja,Activo,Central,579366.13,925494.85
+ACT-0593,Válvula de compuerta Quebrada Honda 1,Válvula,EST-002,2020-04-12,Alta,Activo,Central,560332.42,924125.56
+ACT-0594,Compuerta deslizante Río Grande Alto 3,Compuerta,EST-025,2008-04-28,Media,Activo,Central,548958.53,923667.43
+ACT-0595,Sensor de nivel de boya Río Indio Bajo 2,Sensor de nivel,EST-021,2017-04-16,Alta,Activo,Central,546642.16,948569.32
+ACT-0596,Tablero eléctrico de distribución Río Chico 2,Tablero eléctrico,EST-015,2006-03-05,Media,Activo,Central,572066.35,923330.73
+ACT-0597,Pluviómetro digital Los Higos 3 C,Pluviómetro,EST-034,2018-07-18,Baja,Activo,Central,559131.53,947255.61
+ACT-0598,Generador portátil Quebrada Honda 2,Generador,EST-014,2020-10-26,Baja,Activo,Central,559405.07,923392.88
+ACT-0599,Compuerta de vertedero La Pintada 2,Compuerta,EST-019,2013-11-09,Alta,Activo,Central,574252.89,932077.06
+ACT-0600,Generador portátil Las Lajas 3 C,Generador,EST-028,2019-07-02,Alta,Activo,Central,584203.65,922316.37
+ACT-0601,Compuerta de vertedero Cerro Azul 3 D,Compuerta,EST-032,2022-01-19,Media,Activo,Central,585216.26,934061.72
+ACT-0602,Sensor de nivel radar La Pintada 2,Sensor de nivel,EST-019,2014-03-01,Media,Activo,Central,574117.94,931755.82
+ACT-0603,Generador de respaldo El Embalse 1,Generador,EST-012,2007-08-19,Media,Activo,Central,579953.52,948649.92
+ACT-0604,Bomba de achique Las Lajas 1 B,Bomba,EST-004,2005-04-22,Media,Activo,Central,581223.82,924942.08
+ACT-0605,Pluviómetro digital Río Chico 4,Pluviómetro,EST-039,2014-02-11,Media,Activo,Central,574034.81,920189.4
+ACT-0606,Compuerta de toma Quebrada Seca 1,Compuerta,EST-011,2014-10-17,Media,Activo,Central,571149.43,946604.18
+ACT-0607,Pluviómetro totalizador Río Indio Bajo 1,Pluviómetro,EST-009,2017-04-06,Baja,Activo,Central,550114.89,950648.6
+ACT-0608,Compuerta radial Quebrada Honda 1,Compuerta,EST-002,2013-06-05,Alta,Activo,Central,560502.58,923916.35
+ACT-0609,Generador de respaldo Las Lajas 2 B,Generador,EST-016,2006-09-14,Baja,Activo,Central,584139.38,926127.06
+ACT-0610,Tubería de drenaje El Embalse 2,Tubería,EST-024,2024-02-06,Baja,Activo,Central,584653.17,948122.33
+ACT-0611,Tubería de drenaje La Pintada 3,Tubería,EST-031,2009-09-25,Media,Activo,Central,572290.68,936924.26
+ACT-0612,Tubería de descarga Río Hondo 3,Tubería,EST-030,2007-08-15,Baja,Activo,Central,558264.32,932314.21
+ACT-0613,Bomba de achique Río Chico 3,Bomba,EST-027,2016-02-24,Baja,Activo,Central,572421.02,921827.21
+ACT-0614,Sensor de nivel ultrasónico Río Grande Alto 3 C,Sensor de nivel,EST-025,2022-09-30,Baja,Activo,Central,548980.59,923662.25
+ACT-0615,Pluviómetro automático Río Indio Bajo 3 B,Pluviómetro,EST-033,2014-08-19,Alta,Activo,Central,546188.51,949327.64
+ACT-0616,Bomba de achique Río Chico 1,Bomba,EST-003,2008-07-19,Media,Activo,Central,572619.75,924887.84
+ACT-0617,Compuerta radial Cerro Azul 2 B,Compuerta,EST-020,2016-07-31,Baja,Activo,Central,580448.69,938071.41
+ACT-0618,Válvula de mariposa Cerro Azul 1 B,Válvula,EST-008,2017-11-08,Alta,Activo,Central,582607.41,938697.34
+ACT-0619,Pluviómetro de balancín La Pintada 3,Pluviómetro,EST-031,2011-03-22,Alta,Activo,Central,572086.28,936549.8
+ACT-0620,Tablero eléctrico de fuerza El Embalse 2,Tablero eléctrico,EST-024,2016-09-11,Media,Activo,Central,584653.44,947846.95
+ACT-0621,Compuerta deslizante Las Lajas 4,Compuerta,EST-040,2010-10-29,Baja,Activo,Central,579399.4,925217.55
+ACT-0622,Generador principal Cerro Azul 2,Generador,EST-020,2023-01-31,Baja,Activo,Central,580892.84,938013.15
+ACT-0623,Pluviómetro digital Cerro Azul 1,Pluviómetro,EST-008,2006-02-20,Media,Activo,Central,582732.04,938930.58
+ACT-0624,Tablero eléctrico de distribución Río Hondo 1,Tablero eléctrico,EST-006,2019-11-12,Alta,Activo,Central,558260.63,938508.34
+ACT-0625,Válvula de mariposa El Caño 3 C,Válvula,EST-029,2022-03-30,Media,Activo,Central,547040.15,938288.51
+ACT-0626,Tubería de desvío Quebrada Seca 3 B,Tubería,EST-035,2019-10-03,Baja,Activo,Central,569208.34,947634.03
+ACT-0627,Tablero eléctrico de fuerza Río Grande Alto 4 B,Tablero eléctrico,EST-037,2013-02-11,Media,Activo,Central,551760.07,926433.66
+ACT-0628,Tubería de descarga La Pintada 1 C,Tubería,EST-007,2023-01-20,Alta,Activo,Central,571087.55,933772.86
+ACT-0629,Sensor de nivel radar Las Lajas 2,Sensor de nivel,EST-016,2017-02-08,Media,Activo,Central,583757.96,926147.99
+ACT-0630,Válvula de alivio Cerro Azul 3 B,Válvula,EST-032,2007-09-30,Alta,Activo,Central,585105.82,933900.31
+ACT-0631,Tablero eléctrico de control Río Hondo 3,Tablero eléctrico,EST-030,2006-09-13,Baja,Activo,Central,557844.95,932146.03
+ACT-0632,Generador diésel Río Hondo 2,Generador,EST-018,2021-08-23,Media,Activo,Central,559259.78,938169.59
+ACT-0633,Bomba sumergible Cerro Azul 3,Bomba,EST-032,2009-08-22,Media,Activo,Central,584836.02,934080.28
+ACT-0634,Pluviómetro automático Río Hondo 1,Pluviómetro,EST-006,2022-12-27,Baja,Activo,Central,558325.23,938951.42
+ACT-0635,Pluviómetro automático Río Chico 4,Pluviómetro,EST-039,2016-07-30,Baja,Activo,Central,574230.46,920498.2
+ACT-0636,Bomba centrífuga Río Chico 3,Bomba,EST-027,2023-04-11,Baja,Activo,Central,572316.0,921840.68
+ACT-0637,Tubería de descarga Río Indio Bajo 2 B,Tubería,EST-021,2013-08-16,Baja,Activo,Central,546900.04,948771.79
+ACT-0638,Compuerta de vertedero Las Lajas 3,Compuerta,EST-028,2008-05-18,Baja,Activo,Central,583842.32,922478.84
+ACT-0639,Compuerta radial El Caño 2,Compuerta,EST-017,2019-11-05,Media,Activo,Central,551503.48,937309.34
+ACT-0640,Válvula de compuerta Quebrada Seca 2,Válvula,EST-023,2010-12-17,Alta,Activo,Central,570617.34,946491.19
+ACT-0641,Generador portátil Quebrada Honda 2 B,Generador,EST-014,2015-06-24,Media,Activo,Central,559210.14,923359.19
+ACT-0642,Generador diésel Quebrada Honda 1,Generador,EST-002,2022-10-28,Baja,Activo,Central,560135.85,923766.29
+ACT-0643,Pluviómetro totalizador Las Lajas 3,Pluviómetro,EST-028,2020-07-09,Alta,Activo,Central,583918.92,922396.76
+ACT-0644,Generador de respaldo Río Indio Bajo 3,Generador,EST-033,2014-07-15,Baja,Activo,Central,546520.56,948768.12
+ACT-0645,Compuerta deslizante Las Lajas 1,Compuerta,EST-004,2020-09-21,Media,Activo,Central,581261.01,924850.98
+ACT-0646,Sensor de nivel radar La Pintada 3 B,Sensor de nivel,EST-031,2011-01-17,Media,Activo,Central,572015.38,936811.51
+ACT-0647,Tubería de desvío El Caño 2 C,Tubería,EST-017,2005-09-05,Baja,Activo,Central,551719.2,937712.9
+ACT-0648,Bomba de achique Los Higos 2,Bomba,EST-022,2018-03-09,Media,Activo,Central,558476.51,950376.57
+ACT-0649,Tubería de drenaje Quebrada Seca 1 B,Tubería,EST-011,2012-09-21,Alta,Activo,Central,571073.4,947053.21
+ACT-0650,Bomba centrífuga Cerro Azul 1,Bomba,EST-008,2008-12-07,Media,Activo,Central,582480.24,938576.64
+ACT-0651,Generador de respaldo La Pintada 1,Generador,EST-007,2006-07-26,Baja,Activo,Central,571219.81,933550.0
+ACT-0652,Sensor de nivel de boya Río Chico 4,Sensor de nivel,EST-039,2015-12-04,Media,Activo,Central,574127.75,920118.2
+ACT-0653,Tubería de drenaje Quebrada Honda 3,Tubería,EST-026,2023-05-27,Baja,Activo,Central,562611.79,923755.4
+ACT-0654,Sensor de nivel de presión El Caño 1,Sensor de nivel,EST-005,2013-12-09,Baja,Activo,Central,548425.11,936434.37
+ACT-0655,Tablero eléctrico auxiliar La Pintada 1,Tablero eléctrico,EST-007,2020-10-18,Media,Activo,Central,571196.3,933438.13
+ACT-0656,Pluviómetro de balancín Río Indio Bajo 3 B,Pluviómetro,EST-033,2022-05-26,Media,Activo,Central,546624.37,949164.99
+ACT-0657,Válvula de retención El Caño 2 B,Válvula,EST-017,2013-12-15,Media,Activo,Central,551942.87,937029.99
+ACT-0658,Tablero eléctrico de distribución El Embalse 3,Tablero eléctrico,EST-036,2021-10-03,Alta,Activo,Central,581344.23,948984.64
+ACT-0659,Sensor de nivel de presión Cerro Azul 1,Sensor de nivel,EST-008,2009-07-21,Baja,Activo,Central,582597.32,938238.08
+ACT-0660,Tablero eléctrico de fuerza Quebrada Seca 1 D,Tablero eléctrico,EST-011,2010-08-11,Baja,Activo,Central,571193.9,946912.6
+ACT-0661,Tablero eléctrico auxiliar Río Chico 2,Tablero eléctrico,EST-015,2009-12-01,Baja,Activo,Central,572574.65,922873.22
+ACT-0662,Tablero eléctrico auxiliar Río Indio Bajo 1,Tablero eléctrico,EST-009,2018-11-18,Media,Activo,Central,550204.35,950477.64
+ACT-0663,Válvula de alivio El Embalse 3 B,Válvula,EST-036,2007-04-09,Baja,Activo,Central,581189.25,948479.1
+ACT-0664,Compuerta de vertedero Los Higos 1,Compuerta,EST-010,2009-02-10,Media,Activo,Central,564067.9,950053.49
+ACT-0665,Válvula de compuerta El Embalse 1 B,Válvula,EST-012,2023-12-12,Media,Activo,Central,580253.52,948210.87
+ACT-0666,Compuerta radial Los Higos 2,Compuerta,EST-022,2011-09-16,Media,Activo,Central,558363.0,950405.77
+ACT-0667,Tablero eléctrico de distribución El Caño 1,Tablero eléctrico,EST-005,2013-10-02,Baja,Activo,Central,548279.73,936501.27
+ACT-0668,Tablero eléctrico de control El Caño 3 C,Tablero eléctrico,EST-029,2017-07-17,Alta,Activo,Central,546903.27,938569.36
+ACT-0669,Sensor de nivel de presión Río Hondo 2,Sensor de nivel,EST-018,2018-04-20,Alta,Activo,Central,559463.08,938086.35
+ACT-0670,Válvula de compuerta La Pintada 1,Válvula,EST-007,2015-10-20,Media,Activo,Central,571168.21,933843.92
+ACT-0671,Tubería de desvío El Caño 1,Tubería,EST-005,2012-10-12,Baja,Activo,Central,548437.96,936442.48
+ACT-0672,Compuerta deslizante El Caño 2 C,Compuerta,EST-017,2023-02-20,Media,Activo,Central,551577.51,937596.09
+ACT-0673,Tablero eléctrico de distribución La Pintada 3,Tablero eléctrico,EST-031,2023-02-13,Media,Activo,Central,572355.27,936896.63
+ACT-0674,Tablero eléctrico auxiliar El Caño 3,Tablero eléctrico,EST-029,2018-10-18,Baja,Activo,Central,547125.63,938350.28
+ACT-0675,Tablero eléctrico de control Río Hondo 3 B,Tablero eléctrico,EST-030,2023-09-28,Media,Activo,Central,558193.02,931978.78
+ACT-0676,Tablero eléctrico de control Río Hondo 1 B,Tablero eléctrico,EST-006,2008-01-17,Media,Activo,Central,557853.24,938982.83
+ACT-0677,Tablero eléctrico de fuerza Río Hondo 3,Tablero eléctrico,EST-030,2013-05-21,Alta,Activo,Central,558252.1,932082.35
+ACT-0678,Generador portátil Río Hondo 2,Generador,EST-018,2005-01-08,Media,Activo,Central,559560.62,937859.34
+ACT-0679,Generador de respaldo El Embalse 3,Generador,EST-036,2005-06-05,Alta,Activo,Central,581231.33,948658.48
+ACT-0680,Pluviómetro digital Río Indio Bajo 1,Pluviómetro,EST-009,2021-04-05,Baja,Activo,Central,550560.01,950391.08
+ACT-0681,Tablero eléctrico auxiliar Río Grande Alto 2,Tablero eléctrico,EST-013,2014-03-19,Media,Activo,Central,549256.4,920810.18
+ACT-0682,Sensor de nivel radar El Caño 3,Sensor de nivel,EST-029,2007-07-22,Media,Activo,Central,547437.22,938529.55
+ACT-0683,Sensor de nivel ultrasónico Río Chico 4,Sensor de nivel,EST-039,2009-09-23,Media,Activo,Central,574364.79,920562.81
+ACT-0684,Compuerta deslizante Quebrada Honda 2 B,Compuerta,EST-014,2009-06-16,Media,Activo,Central,559325.05,923430.79
+ACT-0685,Válvula de alivio Río Hondo 3 D,Válvula,EST-030,2023-12-13,Baja,Activo,Central,558165.9,932106.71
+ACT-0686,Pluviómetro automático Quebrada Honda 4 B,Pluviómetro,EST-038,2021-06-07,Baja,Activo,Central,585180.09,934319.36
+ACT-0687,Tubería de descarga Quebrada Seca 1,Tubería,EST-011,2022-04-01,Baja,Activo,Central,571337.83,946921.95
+ACT-0688,Sensor de nivel de boya Río Chico 1,Sensor de nivel,EST-003,2009-05-19,Media,Activo,Central,572828.97,924869.63
+ACT-0689,Pluviómetro automático Cerro Azul 1,Pluviómetro,EST-008,2005-11-07,Baja,Activo,Central,582657.02,938397.82
+ACT-0690,Compuerta de vertedero La Pintada 1,Compuerta,EST-007,2020-04-10,Media,Activo,Central,571023.85,933668.1
+ACT-0691,Sensor de nivel de presión El Embalse 3,Sensor de nivel,EST-036,2005-09-13,Media,Activo,Central,581064.84,948977.39
+ACT-0692,Pluviómetro digital Río Chico 3 C,Pluviómetro,EST-027,2011-02-02,Alta,Activo,Central,572080.4,921715.04
+ACT-0693,Compuerta radial Quebrada Seca 1 C,Compuerta,EST-011,2011-05-24,Media,Activo,Central,571168.87,947078.57
+ACT-0694,Sensor de nivel ultrasónico La Pintada 2 B,Sensor de nivel,EST-019,2017-05-03,Baja,Activo,Central,574468.71,931604.68
+ACT-0695,Sensor de nivel ultrasónico El Embalse 3,Sensor de nivel,EST-036,2021-07-30,Alta,Activo,Central,581351.93,948987.51
+ACT-0696,Tablero eléctrico auxiliar El Caño 2,Tablero eléctrico,EST-017,2008-10-17,Media,Activo,Central,551398.36,937491.57
+ACT-0697,Tablero eléctrico de control Las Lajas 1,Tablero eléctrico,EST-004,2011-09-29,Media,Activo,Central,581378.86,924547.92
+ACT-0698,Generador principal Río Chico 3,Generador,EST-027,2016-06-22,Media,Activo,Central,572456.64,921755.64
+ACT-0699,Válvula de mariposa El Caño 1 B,Válvula,EST-005,2024-06-22,Alta,Activo,Central,548319.45,936358.41
+ACT-0700,Tubería de aducción Río Grande Alto 3 B,Tubería,EST-025,2023-02-01,Media,Activo,Central,549103.26,923632.03
+ACT-0701,Bomba centrífuga El Embalse 1,Bomba,EST-012,2013-04-13,Baja,Activo,Central,580193.24,948508.49
+ACT-0702,Pluviómetro de balancín Los Higos 2 B,Pluviómetro,EST-022,2024-02-02,Baja,Activo,Central,558115.17,950326.71
+ACT-0703,Tablero eléctrico de distribución Las Lajas 1 C,Tablero eléctrico,EST-004,2016-04-22,Baja,Activo,Central,581486.52,924846.52
+ACT-0704,Pluviómetro digital El Embalse 3 B,Pluviómetro,EST-036,2019-04-09,Baja,Activo,Central,581121.36,948955.31
+ACT-0705,Válvula de compuerta Río Grande Alto 1,Válvula,EST-001,2016-12-02,Baja,Activo,Central,550094.6,921375.47
+ACT-0706,Sensor de nivel ultrasónico Río Grande Alto 1 C,Sensor de nivel,EST-001,2011-10-01,Media,Activo,Central,550318.14,921341.96
+ACT-0707,Pluviómetro de balancín Los Higos 3 B,Pluviómetro,EST-034,2018-09-28,Alta,Activo,Central,559171.77,947276.32
+ACT-0708,Tubería de drenaje El Embalse 1 B,Tubería,EST-012,2014-11-14,Media,Activo,Central,580071.95,948609.79
+ACT-0709,Tubería de drenaje El Caño 2,Tubería,EST-017,2017-03-11,Baja,Activo,Central,551426.92,937591.54
+ACT-0710,Tubería de desvío El Caño 1 C,Tubería,EST-005,2021-02-07,Baja,Activo,Central,548632.58,936414.12
+ACT-0711,Pluviómetro digital El Embalse 2 B,Pluviómetro,EST-024,2013-07-19,Media,Activo,Central,584663.45,948213.96
+ACT-0712,Pluviómetro automático Río Grande Alto 1,Pluviómetro,EST-001,2014-10-04,Media,Activo,Central,550284.74,920947.12
+ACT-0713,Válvula de compuerta Río Hondo 3 C,Válvula,EST-030,2018-12-11,Alta,Activo,Central,557813.66,931983.65
+ACT-0714,Tablero eléctrico de control El Caño 3,Tablero eléctrico,EST-029,2015-12-17,Baja,Activo,Central,547126.36,938623.96
+ACT-0715,Tubería de aducción Quebrada Seca 1 B,Tubería,EST-011,2011-09-28,Media,Activo,Central,571237.46,947329.57
+ACT-0716,Tablero eléctrico de distribución Río Grande Alto 2,Tablero eléctrico,EST-013,2013-06-11,Media,Activo,Central,549042.91,920578.7
+ACT-0717,Válvula de retención Los Higos 3 B,Válvula,EST-034,2018-03-11,Alta,Activo,Central,559022.41,947057.56
+ACT-0718,Generador principal Las Lajas 4,Generador,EST-040,2022-09-25,Alta,Activo,Central,579185.95,925275.34
+ACT-0719,Compuerta radial Las Lajas 1,Compuerta,EST-004,2012-05-12,Media,Activo,Central,581247.27,924445.2
+ACT-0720,Compuerta de toma Los Higos 3,Compuerta,EST-034,2023-09-01,Baja,Activo,Central,558979.87,947358.16
+ACT-0721,Sensor de nivel de boya Río Hondo 3,Sensor de nivel,EST-030,2017-12-21,Baja,Activo,Central,558218.52,931829.54
+ACT-0722,Generador portátil Las Lajas 1 B,Generador,EST-004,2006-04-18,Baja,Activo,Central,581208.2,924707.44
+ACT-0723,Válvula de mariposa El Caño 3,Válvula,EST-029,2024-05-26,Media,Activo,Central,547333.66,938972.72
+ACT-0724,Compuerta de toma La Pintada 3 B,Compuerta,EST-031,2006-02-24,Alta,Activo,Central,572215.99,936776.1
+ACT-0725,Compuerta de vertedero Río Hondo 2 C,Compuerta,EST-018,2005-10-24,Baja,Activo,Central,559301.15,938150.72
+ACT-0726,Sensor de nivel de presión Río Chico 4,Sensor de nivel,EST-039,2019-08-22,Media,Activo,Central,573830.34,920685.74
+ACT-0727,Válvula de retención Río Grande Alto 1,Válvula,EST-001,2009-10-07,Media,Activo,Central,550690.89,921003.21
+ACT-0728,Tubería de drenaje Río Grande Alto 2 B,Tubería,EST-013,2018-05-31,Alta,Activo,Central,548928.1,920517.51
+ACT-0729,Tubería de desvío Cerro Azul 3 C,Tubería,EST-032,2013-01-20,Media,Activo,Central,584953.97,933793.25
+ACT-0730,Válvula de compuerta Río Indio Bajo 1 B,Válvula,EST-009,2007-01-07,Baja,Activo,Central,550318.36,950820.31
+ACT-0731,Tubería de drenaje Río Grande Alto 2 C,Tubería,EST-013,2014-10-25,Baja,Activo,Central,549247.95,920658.63
+ACT-0732,Tablero eléctrico de distribución El Embalse 1 B,Tablero eléctrico,EST-012,2010-04-24,Media,Activo,Central,580010.83,948301.15
+ACT-0733,Compuerta deslizante Río Indio Bajo 1,Compuerta,EST-009,2019-10-30,Alta,Activo,Central,550501.08,950586.73
+ACT-0734,Generador principal Río Grande Alto 1 B,Generador,EST-001,2021-12-11,Media,Activo,Central,550646.96,920903.64
+ACT-0735,Tablero eléctrico de fuerza Cerro Azul 1,Tablero eléctrico,EST-008,2006-05-21,Media,Activo,Central,582423.93,938697.76
+ACT-0736,Compuerta radial Río Chico 2,Compuerta,EST-015,2012-08-22,Media,Activo,Central,572237.72,923267.98
+ACT-0737,Tablero eléctrico de control Cerro Azul 3 B,Tablero eléctrico,EST-032,2023-11-10,Media,Activo,Central,585098.23,934139.53
+ACT-0738,Compuerta de toma El Caño 1 B,Compuerta,EST-005,2014-06-10,Media,Activo,Central,548474.35,936390.01
+ACT-0739,Pluviómetro digital Cerro Azul 3,Pluviómetro,EST-032,2012-07-11,Media,Activo,Central,585367.27,933865.2
+ACT-0740,Tablero eléctrico de fuerza Río Chico 1 C,Tablero eléctrico,EST-003,2023-10-10,Media,Activo,Central,572730.7,924623.17
+ACT-0741,Generador de respaldo El Caño 2 C,Generador,EST-017,2009-04-05,Alta,Activo,Central,551728.22,937601.26
+ACT-0742,Válvula de compuerta El Caño 1,Válvula,EST-005,2006-10-26,Baja,Activo,Central,548598.87,936427.92
+ACT-0743,Tablero eléctrico de fuerza Las Lajas 1,Tablero eléctrico,EST-004,2005-05-02,Media,Activo,Central,581349.91,924688.01
+ACT-0744,Generador de respaldo Cerro Azul 3,Generador,EST-032,2017-07-17,Media,Activo,Central,585007.98,933957.85
+ACT-0745,Compuerta de toma Quebrada Seca 1 D,Compuerta,EST-011,2023-08-22,Media,Activo,Central,571159.66,946576.95
+ACT-0746,Compuerta de toma El Caño 1 C,Compuerta,EST-005,2005-09-01,Media,Activo,Central,548494.82,936236.02
+ACT-0747,Generador principal Río Grande Alto 3 B,Generador,EST-025,2019-11-24,Baja,Activo,Central,549236.12,923868.51
+ACT-0748,Tubería de aducción Río Chico 1,Tubería,EST-003,2009-06-10,Media,Activo,Central,572629.95,925068.74
+ACT-0749,Bomba de achique Los Higos 1 B,Bomba,EST-010,2014-01-15,Media,Activo,Central,563724.33,949763.83
+ACT-0750,Tubería de descarga Río Chico 2,Tubería,EST-015,2007-05-12,Baja,Activo,Central,572326.49,922896.22
+ACT-0751,Tubería de descarga Cerro Azul 2,Tubería,EST-020,2023-08-18,Alta,Activo,Central,580647.46,937964.18
+ACT-0752,Generador principal Cerro Azul 1,Generador,EST-008,2010-02-18,Baja,Activo,Central,582613.2,938317.26
+ACT-0753,Bomba de achique La Pintada 1,Bomba,EST-007,2010-11-18,Baja,Activo,Central,571179.23,933701.48
+ACT-0754,Compuerta deslizante Las Lajas 2,Compuerta,EST-016,2007-05-03,Media,Activo,Central,583512.67,925730.65
+ACT-0755,Bomba sumergible Quebrada Honda 2,Bomba,EST-014,2007-09-01,Baja,Activo,Central,559171.5,923627.37
+ACT-0756,Compuerta radial Río Indio Bajo 3,Compuerta,EST-033,2019-12-21,Baja,Activo,Central,546350.43,948837.71
+ACT-0757,Tubería de desvío Quebrada Honda 1,Tubería,EST-002,2014-01-11,Media,Activo,Central,560213.79,923714.55
+ACT-0758,Tablero eléctrico de distribución La Pintada 1 B,Tablero eléctrico,EST-007,2009-02-16,Media,Activo,Central,570974.51,933471.75
+ACT-0759,Tubería de aducción Río Indio Bajo 2,Tubería,EST-021,2006-07-17,Media,Activo,Central,546500.51,948811.45
+ACT-0760,Generador diésel Cerro Azul 1 B,Generador,EST-008,2019-01-25,Alta,Activo,Central,582541.89,938499.52
+ACT-0761,Válvula de alivio Río Grande Alto 4,Válvula,EST-037,2012-07-20,Alta,Activo,Central,551947.78,926932.65
+ACT-0762,Válvula de mariposa La Pintada 2,Válvula,EST-019,2008-12-05,Alta,Activo,Central,574213.58,931906.0
+ACT-0763,Válvula de mariposa Quebrada Honda 3 B,Válvula,EST-026,2008-06-27,Alta,Activo,Central,562760.79,923486.71
+ACT-0764,Bomba sumergible Río Hondo 3 C,Bomba,EST-030,2007-04-06,Media,Activo,Central,558111.21,931935.36
+ACT-0765,Generador diésel Río Grande Alto 2,Generador,EST-013,2012-11-20,Baja,Activo,Central,549277.08,920596.09
+ACT-0766,Bomba dosificadora Río Chico 1,Bomba,EST-003,2024-08-08,Alta,Activo,Central,572560.35,924992.78
+ACT-0767,Tubería de descarga Río Chico 3,Tubería,EST-027,2006-01-10,Media,Activo,Central,572822.55,921827.02
+ACT-0768,Generador diésel Quebrada Seca 3,Generador,EST-035,2017-01-23,Media,Activo,Central,569625.68,947351.61
+ACT-0769,Pluviómetro digital Los Higos 3,Pluviómetro,EST-034,2006-04-12,Alta,Activo,Central,559213.56,947532.22
+ACT-0770,Sensor de nivel de boya Río Grande Alto 4,Sensor de nivel,EST-037,2023-01-08,Media,Activo,Central,551624.62,926758.88
+ACT-0771,Tubería de aducción Río Chico 2 B,Tubería,EST-015,2015-12-27,Media,Activo,Central,572188.82,922801.17
+ACT-0772,Válvula de mariposa El Caño 2,Válvula,EST-017,2019-10-26,Media,Activo,Central,551415.81,937508.55
+ACT-0773,Compuerta deslizante Río Indio Bajo 1 B,Compuerta,EST-009,2012-03-21,Media,Activo,Central,550509.06,950546.43
+ACT-0774,Tablero eléctrico de control Quebrada Honda 4,Tablero eléctrico,EST-038,2009-12-21,Alta,Activo,Central,585165.46,934574.26
+ACT-0775,Válvula de compuerta Los Higos 3,Válvula,EST-034,2013-02-20,Alta,Activo,Central,559250.94,947348.0
+ACT-0776,Sensor de nivel radar Quebrada Honda 3,Sensor de nivel,EST-026,2018-02-16,Media,Activo,Central,562533.7,924031.64
+ACT-0777,Sensor de nivel radar Los Higos 2,Sensor de nivel,EST-022,2023-07-18,Media,Activo,Central,558554.06,950575.51
+ACT-0778,Generador portátil Río Hondo 3,Generador,EST-030,2011-09-30,Media,Activo,Central,558035.4,932194.46
+ACT-0779,Tubería de descarga El Embalse 3 B,Tubería,EST-036,2009-09-19,Baja,Activo,Central,581084.41,948940.47
+ACT-0780,Sensor de nivel de presión El Caño 1 B,Sensor de nivel,EST-005,2022-02-23,Baja,Activo,Central,548190.5,936369.97
+ACT-0781,Tablero eléctrico de fuerza El Caño 2 B,Tablero eléctrico,EST-017,2010-10-07,Alta,Activo,Central,551869.31,937112.43
+ACT-0782,Compuerta de vertedero Quebrada Honda 1 C,Compuerta,EST-002,2024-11-06,Media,Activo,Central,559971.78,923579.27
+ACT-0783,Compuerta de toma Quebrada Honda 3,Compuerta,EST-026,2022-02-07,Media,Activo,Central,562632.5,923772.52
+ACT-0784,Tubería de drenaje Quebrada Seca 1,Tubería,EST-011,2020-04-16,Media,Activo,Central,571024.17,947272.74
+ACT-0785,Tablero eléctrico de fuerza El Embalse 3 C,Tablero eléctrico,EST-036,2021-09-11,Alta,Activo,Central,581181.01,948878.08
+ACT-0786,Generador principal Río Hondo 3,Generador,EST-030,2012-03-30,Alta,Activo,Central,558101.02,932067.9
+ACT-0787,Válvula de compuerta Las Lajas 3,Válvula,EST-028,2005-06-08,Media,Activo,Central,584319.66,922506.3
+ACT-0788,Válvula de retención Quebrada Honda 3,Válvula,EST-026,2023-10-06,Media,Activo,Central,562951.86,923762.99
+ACT-0789,Sensor de nivel ultrasónico Cerro Azul 3 B,Sensor de nivel,EST-032,2022-03-23,Media,Activo,Central,584958.5,934243.61
+ACT-0790,Tubería de desvío El Embalse 2,Tubería,EST-024,2012-01-23,Media,Activo,Central,584758.7,948184.13
+ACT-0791,Tubería de aducción El Embalse 1 B,Tubería,EST-012,2008-03-09,Alta,Activo,Central,580462.91,948728.72
+ACT-0792,Compuerta radial Río Hondo 2,Compuerta,EST-018,2018-09-22,Media,Activo,Central,559334.89,938252.33
+ACT-0793,Tablero eléctrico auxiliar Cerro Azul 3,Tablero eléctrico,EST-032,2015-11-22,Baja,Activo,Central,585207.59,933932.01
+ACT-0794,Compuerta de vertedero Río Hondo 2 D,Compuerta,EST-018,2016-04-23,Media,Activo,Central,559306.32,938171.64
+ACT-0795,Generador principal Río Hondo 2 C,Generador,EST-018,2019-02-28,Media,Activo,Central,559456.11,937985.24
+ACT-0796,Compuerta radial Los Higos 1,Compuerta,EST-010,2013-06-12,Media,Activo,Central,564026.44,949979.26
+ACT-0797,Pluviómetro de balancín Las Lajas 1 B,Pluviómetro,EST-004,2009-05-21,Media,Activo,Central,581059.57,925126.25
+ACT-0798,Pluviómetro automático El Caño 1 B,Pluviómetro,EST-005,2005-11-27,Baja,Activo,Central,548354.39,936363.05
+ACT-0799,Compuerta de vertedero Río Grande Alto 3,Compuerta,EST-025,2022-10-30,Media,Activo,Central,549319.08,924010.65
+ACT-0800,Tablero eléctrico de fuerza Río Chico 4,Tablero eléctrico,EST-039,2022-07-11,Media,Activo,Central,574074.34,920436.5
+ACT-0801,Bomba dosificadora Quebrada Seca 3,Bomba,EST-035,2011-10-01,Media,Activo,Central,569791.26,947803.33
+ACT-0802,Válvula de alivio Las Lajas 4,Válvula,EST-040,2011-09-26,Baja,Activo,Central,579018.01,925155.23
+ACT-0803,Pluviómetro digital Río Chico 1 C,Pluviómetro,EST-003,2023-05-16,Alta,Activo,Central,572643.13,924803.44
+ACT-0804,Bomba sumergible Río Grande Alto 2,Bomba,EST-013,2018-11-10,Media,Activo,Central,548923.43,920532.72
+ACT-0805,Generador principal Río Indio Bajo 2 C,Generador,EST-021,2010-03-28,Media,Activo,Central,546778.68,948150.42
+ACT-0806,Generador principal Quebrada Seca 3 B,Generador,EST-035,2023-08-10,Baja,Activo,Central,569787.78,947975.23
+ACT-0807,Tablero eléctrico de distribución La Pintada 2 B,Tablero eléctrico,EST-019,2011-05-31,Alta,Activo,Central,574579.71,932113.09
+ACT-0808,Pluviómetro totalizador Río Indio Bajo 1 B,Pluviómetro,EST-009,2015-05-08,Media,Activo,Central,550361.17,950633.31
+ACT-0809,Tablero eléctrico de fuerza Río Chico 3,Tablero eléctrico,EST-027,2013-06-17,Media,Activo,Central,572486.78,922000.72
+ACT-0810,Compuerta de toma Río Indio Bajo 1,Compuerta,EST-009,2018-05-05,Media,Activo,Central,550352.24,950830.8
+ACT-0811,Compuerta radial Río Hondo 2 B,Compuerta,EST-018,2006-03-05,Baja,Activo,Central,559352.72,937992.17
+ACT-0812,Bomba centrífuga Los Higos 3,Bomba,EST-034,2008-08-27,Baja,Activo,Central,558876.46,947488.97
+ACT-0813,Pluviómetro digital Río Chico 2,Pluviómetro,EST-015,2012-02-08,Baja,Activo,Central,572187.46,922973.2
+ACT-0814,Compuerta de toma La Pintada 3 C,Compuerta,EST-031,2012-04-28,Media,Activo,Central,572029.53,936810.59
+ACT-0815,Bomba dosificadora El Caño 2,Bomba,EST-017,2024-06-23,Alta,Activo,Central,551868.91,936987.97
+ACT-0816,Bomba dosificadora Quebrada Honda 4,Bomba,EST-038,2016-06-04,Alta,Activo,Central,585524.06,934192.16
+ACT-0817,Tablero eléctrico auxiliar Río Chico 1,Tablero eléctrico,EST-003,2006-08-01,Media,Activo,Central,572555.92,924779.53
+ACT-0818,Sensor de nivel radar Las Lajas 4 B,Sensor de nivel,EST-040,2021-08-21,Baja,Activo,Central,578942.35,925525.55
+ACT-0819,Bomba dosificadora Río Chico 4 E,Bomba,EST-039,2018-12-07,Alta,Activo,Central,573942.54,920599.58
+ACT-0820,Tablero eléctrico de distribución La Pintada 1,Tablero eléctrico,EST-007,2022-09-20,Alta,Activo,Central,571223.07,933504.71
+ACT-0821,Generador portátil Los Higos 3,Generador,EST-034,2012-01-30,Baja,Activo,Central,558826.07,946999.42
+ACT-0822,Pluviómetro automático Río Grande Alto 3,Pluviómetro,EST-025,2020-02-16,Alta,Activo,Central,549033.04,923582.42
+ACT-0823,Válvula de compuerta Río Grande Alto 1 B,Válvula,EST-001,2014-07-20,Media,Activo,Central,550317.59,921088.63
+ACT-0824,Generador de respaldo El Caño 3,Generador,EST-029,2005-07-26,Media,Activo,Central,547335.95,938274.68
+ACT-0825,Compuerta radial Río Chico 3,Compuerta,EST-027,2017-01-25,Media,Activo,Central,572696.41,921986.29
+ACT-0826,Compuerta radial Cerro Azul 1,Compuerta,EST-008,2014-08-02,Baja,Activo,Central,582724.87,938335.47
+ACT-0827,Tablero eléctrico auxiliar Las Lajas 1 B,Tablero eléctrico,EST-004,2013-12-12,Alta,Activo,Central,581316.14,924561.83
+ACT-0828,Bomba sumergible La Pintada 3,Bomba,EST-031,2016-07-03,Alta,Activo,Central,572363.68,936656.12
+ACT-0829,Sensor de nivel de boya El Caño 3,Sensor de nivel,EST-029,2011-04-12,Media,Activo,Central,546932.07,938724.3
+ACT-0830,Bomba dosificadora La Pintada 1,Bomba,EST-007,2022-12-05,Media,Activo,Central,571022.0,933883.06
+ACT-0831,Tubería de desvío Cerro Azul 2,Tubería,EST-020,2010-11-20,Media,Activo,Central,580638.86,937688.06
+ACT-0832,Tablero eléctrico de control Los Higos 3 C,Tablero eléctrico,EST-034,2020-02-17,Baja,Activo,Central,558893.28,947434.88
+ACT-0833,Generador diésel La Pintada 1 B,Generador,EST-007,2019-05-30,Baja,Activo,Central,570803.57,933908.3
+ACT-0834,Tablero eléctrico de fuerza Río Chico 4 B,Tablero eléctrico,EST-039,2007-08-17,Media,Activo,Central,573999.34,920674.97
+ACT-0835,Compuerta de vertedero Cerro Azul 3 B,Compuerta,EST-032,2019-07-08,Media,Activo,Central,585104.51,934339.57
+ACT-0836,Generador principal Río Chico 4 F,Generador,EST-039,2023-06-09,Media,Activo,Central,573983.54,920476.83
+ACT-0837,Tubería de desvío Las Lajas 4 B,Tubería,EST-040,2020-04-18,Media,Activo,Central,579317.41,925354.74
+ACT-0838,Sensor de nivel de presión La Pintada 3 B,Sensor de nivel,EST-031,2016-08-10,Media,Activo,Central,572443.42,936945.21
+ACT-0839,Pluviómetro automático Quebrada Seca 1 B,Pluviómetro,EST-011,2014-05-15,Media,Activo,Central,571356.04,946960.67
+ACT-0840,Generador principal Los Higos 1,Generador,EST-010,2016-04-28,Alta,Activo,Central,563676.56,949742.8
+ACT-0841,Generador diésel Río Chico 4 B,Generador,EST-039,2011-05-31,Baja,Activo,Central,574216.72,920232.89
+ACT-0842,Válvula de compuerta El Caño 2,Válvula,EST-017,2022-04-01,Media,Activo,Central,551546.26,937572.56
+ACT-0843,Sensor de nivel ultrasónico Los Higos 2,Sensor de nivel,EST-022,2020-01-30,Alta,Activo,Central,558583.92,950005.82
+ACT-0844,Tablero eléctrico de control El Embalse 2,Tablero eléctrico,EST-024,2011-10-04,Baja,Activo,Central,584705.21,948088.87
+ACT-0845,Compuerta de toma Río Chico 2,Compuerta,EST-015,2024-05-13,Alta,Activo,Central,571944.08,922910.75
+ACT-0846,Bomba dosificadora Río Hondo 2 B,Bomba,EST-018,2019-03-21,Media,Activo,Central,559539.44,938009.15
+ACT-0847,Pluviómetro digital Los Higos 1 B,Pluviómetro,EST-010,2007-08-06,Media,Activo,Central,563782.29,949888.31
+ACT-0848,Válvula de alivio Las Lajas 4 D,Válvula,EST-040,2014-01-22,Media,Activo,Central,579485.73,925506.52
+ACT-0849,Compuerta de toma Río Indio Bajo 3 B,Compuerta,EST-033,2023-12-16,Baja,Activo,Central,546357.0,949206.05
+ACT-0850,Tubería de aducción Los Higos 3,Tubería,EST-034,2005-11-17,Alta,Activo,Central,559007.88,947317.64
+ACT-0851,Bomba sumergible Quebrada Honda 1 D,Bomba,EST-002,2016-03-17,Media,Activo,Central,560490.0,923585.33
+ACT-0852,Sensor de nivel de boya Río Chico 1 C,Sensor de nivel,EST-003,2020-02-27,Media,Activo,Central,572492.98,925026.06
+ACT-0853,Válvula de mariposa Río Grande Alto 3 B,Válvula,EST-025,2019-04-22,Media,Activo,Central,549370.97,923837.78
+ACT-0854,Compuerta radial El Embalse 2,Compuerta,EST-024,2013-12-13,Alta,Activo,Central,584652.75,948288.58
+ACT-0855,Pluviómetro totalizador Río Chico 2 B,Pluviómetro,EST-015,2022-08-21,Baja,Activo,Central,572556.99,922869.04
+ACT-0856,Compuerta radial Río Indio Bajo 2,Compuerta,EST-021,2016-02-14,Baja,Activo,Central,546721.0,948203.25
+ACT-0857,Pluviómetro de balancín Los Higos 2,Pluviómetro,EST-022,2024-11-02,Baja,Activo,Central,558546.49,950152.33
+ACT-0858,Pluviómetro totalizador El Embalse 1,Pluviómetro,EST-012,2023-09-26,Baja,Activo,Central,580499.33,948656.24
+ACT-0859,Tablero eléctrico de control Quebrada Seca 2,Tablero eléctrico,EST-023,2020-06-08,Baja,Activo,Central,570848.76,946311.36
+ACT-0860,Válvula de alivio Los Higos 1,Válvula,EST-010,2006-04-25,Media,Activo,Central,563674.71,949972.09
+ACT-0861,Pluviómetro digital Río Chico 3,Pluviómetro,EST-027,2016-10-25,Media,Activo,Central,572817.18,921664.17
+ACT-0862,Tubería de aducción Los Higos 2,Tubería,EST-022,2010-05-06,Media,Activo,Central,558432.45,950030.42
+ACT-0863,Tubería de desvío El Embalse 2 B,Tubería,EST-024,2017-12-16,Media,Activo,Central,584862.82,948411.39
+ACT-0864,Bomba sumergible La Pintada 2,Bomba,EST-019,2016-08-11,Media,Activo,Central,574287.22,931726.87
+ACT-0865,Válvula de alivio El Caño 2,Válvula,EST-017,2018-12-26,Media,Activo,Central,551812.52,937556.91
+ACT-0866,Válvula de mariposa Río Chico 2 B,Válvula,EST-015,2022-01-31,Media,Activo,Central,572146.77,922915.39
+ACT-0867,Tubería de descarga Quebrada Honda 1,Tubería,EST-002,2018-05-22,Media,Activo,Central,560265.6,923831.18
+ACT-0868,Generador diésel Las Lajas 3,Generador,EST-028,2016-10-13,Media,Activo,Central,583870.97,922398.25
+ACT-0869,Tablero eléctrico auxiliar Río Hondo 3,Tablero eléctrico,EST-030,2006-04-28,Media,Activo,Central,557985.96,932124.23
+ACT-0870,Tubería de aducción Río Indio Bajo 1,Tubería,EST-009,2013-10-14,Baja,Activo,Central,550649.41,950649.48
+ACT-0871,Compuerta de vertedero El Embalse 3,Compuerta,EST-036,2017-10-12,Media,Activo,Central,581349.53,948919.3
+ACT-0872,Bomba dosificadora Río Chico 4 B,Bomba,EST-039,2007-09-10,Media,Activo,Central,574236.87,920444.84
+ACT-0873,Sensor de nivel de boya Quebrada Honda 3 C,Sensor de nivel,EST-026,2016-12-09,Media,Activo,Central,562383.13,923572.92
+ACT-0874,Compuerta de toma Los Higos 3 B,Compuerta,EST-034,2007-02-12,Media,Activo,Central,559253.25,947394.34
+ACT-0875,Tubería de descarga Quebrada Seca 2 B,Tubería,EST-023,2016-02-06,Media,Activo,Central,570542.33,946199.09
+ACT-0876,Tubería de descarga El Caño 3,Tubería,EST-029,2016-09-18,Baja,Activo,Central,547172.21,938557.0
+ACT-0877,Válvula de compuerta Los Higos 1 B,Válvula,EST-010,2015-01-17,Media,Activo,Central,563735.27,950101.64
+ACT-0878,Pluviómetro totalizador El Embalse 1 B,Pluviómetro,EST-012,2023-02-27,Media,Activo,Central,580062.66,948585.77
+ACT-0879,Bomba sumergible Río Hondo 3,Bomba,EST-030,2022-06-09,Media,Activo,Central,558092.88,931609.93
+ACT-0880,Bomba dosificadora Río Chico 4 C,Bomba,EST-039,2024-05-26,Alta,Activo,Central,574197.54,920385.96
+ACT-0881,Pluviómetro de balancín Río Chico 3 B,Pluviómetro,EST-027,2016-12-28,Media,Activo,Central,572459.07,921883.98
+ACT-0882,Sensor de nivel ultrasónico Quebrada Seca 1,Sensor de nivel,EST-011,2011-09-11,Baja,Activo,Central,571423.37,946757.48
+ACT-0883,Válvula de alivio Río Grande Alto 1,Válvula,EST-001,2012-08-01,Baja,Activo,Central,550190.21,921250.95
+ACT-0884,Generador principal Quebrada Honda 4 E,Generador,EST-038,2013-10-20,Media,Activo,Central,585180.06,934511.1
+ACT-0885,Bomba sumergible Quebrada Honda 1 B,Bomba,EST-002,2022-08-06,Media,Activo,Central,560205.51,923792.74
+ACT-0886,Sensor de nivel radar Los Higos 3 B,Sensor de nivel,EST-034,2007-07-02,Baja,Activo,Central,559107.13,947197.76
+ACT-0887,Tablero eléctrico de control Quebrada Honda 3 B,Tablero eléctrico,EST-026,2008-06-17,Baja,Activo,Central,562832.47,923876.71
+ACT-0888,Tablero eléctrico auxiliar Río Indio Bajo 1 B,Tablero eléctrico,EST-009,2009-10-29,Media,Activo,Central,550284.4,950287.02
+ACT-0889,Generador principal Quebrada Honda 4 C,Generador,EST-038,2024-06-28,Baja,Activo,Central,585129.27,934240.51
+ACT-0890,Tablero eléctrico de distribución Quebrada Honda 3,Tablero eléctrico,EST-026,2023-01-04,Baja,Activo,Central,562721.36,923714.46
+ACT-0891,Generador principal Río Chico 4,Generador,EST-039,2016-07-21,Media,Activo,Central,574183.25,920558.59
+ACT-0892,Pluviómetro digital Las Lajas 4,Pluviómetro,EST-040,2019-12-16,Alta,Activo,Central,579176.79,925556.38
+ACT-0893,Tablero eléctrico de distribución Río Grande Alto 3,Tablero eléctrico,EST-025,2008-08-01,Alta,Activo,Central,549272.56,924090.48
+ACT-0894,Pluviómetro digital Los Higos 2,Pluviómetro,EST-022,2016-02-06,Media,Activo,Central,558460.46,950385.79
+ACT-0895,Tablero eléctrico auxiliar Río Chico 4,Tablero eléctrico,EST-039,2015-10-30,Media,Activo,Central,573929.71,920456.49
+ACT-0896,Bomba sumergible Quebrada Honda 4,Bomba,EST-038,2020-02-29,Baja,Activo,Central,585383.34,934405.01
+ACT-0897,Pluviómetro totalizador El Embalse 3,Pluviómetro,EST-036,2017-11-29,Alta,Activo,Central,581037.08,948594.67
+ACT-0898,Tubería de descarga La Pintada 1,Tubería,EST-007,2012-06-08,Baja,Activo,Central,570828.93,933784.26
+ACT-0899,Sensor de nivel ultrasónico Río Hondo 2,Sensor de nivel,EST-018,2008-10-05,Baja,Activo,Central,559531.89,938119.8
+ACT-0900,Tablero eléctrico auxiliar Cerro Azul 2,Tablero eléctrico,EST-020,2022-06-01,Media,Activo,Central,580730.55,937879.38
+ACT-0901,Pluviómetro automático Río Hondo 3 B,Pluviómetro,EST-030,2010-04-08,Baja,Activo,Central,558414.37,931908.43
+ACT-0902,Pluviómetro automático Las Lajas 1,Pluviómetro,EST-004,2015-01-24,Media,Activo,Central,581382.15,924857.08
+ACT-0903,Válvula de mariposa Río Grande Alto 3 C,Válvula,EST-025,2019-05-14,Media,Activo,Central,549095.23,923678.46
+ACT-0904,Sensor de nivel radar Río Grande Alto 3,Sensor de nivel,EST-025,2023-01-25,Media,Activo,Central,549166.54,924214.07
+ACT-0905,Tubería de drenaje Río Grande Alto 1,Tubería,EST-001,2017-01-13,Media,Activo,Central,550189.1,921094.39
+ACT-0906,Pluviómetro totalizador Río Hondo 1,Pluviómetro,EST-006,2005-10-08,Baja,Activo,Central,557991.68,938803.98
+ACT-0907,Bomba dosificadora Los Higos 1,Bomba,EST-010,2005-09-27,Media,Activo,Central,563379.25,949947.63
+ACT-0908,Sensor de nivel radar Río Chico 4,Sensor de nivel,EST-039,2009-10-04,Media,Activo,Central,573979.17,920825.32
+ACT-0909,Compuerta de toma El Caño 3 B,Compuerta,EST-029,2010-02-02,Baja,Activo,Central,547090.06,938478.72
+ACT-0910,Tablero eléctrico de fuerza Los Higos 2,Tablero eléctrico,EST-022,2021-10-31,Media,Activo,Central,558422.09,950550.5
+ACT-0911,Válvula de compuerta Río Chico 4,Válvula,EST-039,2021-04-25,Alta,Activo,Central,573790.24,920530.26
+ACT-0912,Válvula de retención El Caño 2 E,Válvula,EST-017,2017-12-17,Media,Activo,Central,551699.59,936968.18
+ACT-0913,Sensor de nivel de presión Río Chico 3,Sensor de nivel,EST-027,2016-09-18,Media,Activo,Central,572681.16,921792.87
+ACT-0914,Tubería de desvío Río Hondo 3,Tubería,EST-030,2020-11-27,Alta,Activo,Central,558115.19,931973.34
+ACT-0915,Generador portátil Río Grande Alto 4 C,Generador,EST-037,2023-08-08,Baja,Activo,Central,551740.5,926846.97
+ACT-0916,Pluviómetro totalizador Río Chico 3,Pluviómetro,EST-027,2013-03-17,Media,Activo,Central,572505.27,921675.45
+ACT-0917,Válvula de compuerta Río Grande Alto 2,Válvula,EST-013,2006-02-17,Media,Activo,Central,548934.22,920452.72
+ACT-0918,Sensor de nivel de boya Los Higos 3,Sensor de nivel,EST-034,2022-06-21,Media,Activo,Central,558897.15,947231.62
+ACT-0919,Sensor de nivel ultrasónico El Caño 2,Sensor de nivel,EST-017,2019-11-10,Media,Activo,Central,551590.61,937358.07
+ACT-0920,Bomba sumergible Río Grande Alto 1,Bomba,EST-001,2023-08-08,Alta,Activo,Central,550380.41,921098.87
+ACT-0921,Generador principal Río Chico 1,Generador,EST-003,2007-06-27,Alta,Activo,Central,572565.1,925278.23
+ACT-0922,Generador de respaldo Quebrada Seca 1,Generador,EST-011,2022-10-17,Alta,Activo,Central,571064.98,946962.8
+ACT-0923,Tubería de desvío Los Higos 3,Tubería,EST-034,2011-01-16,Media,Activo,Central,559076.76,947376.7
+ACT-0924,Generador portátil Río Indio Bajo 2,Generador,EST-021,2008-07-23,Alta,Activo,Central,546974.38,948219.05
+ACT-0925,Tubería de aducción Las Lajas 1,Tubería,EST-004,2012-03-07,Media,Activo,Central,580914.99,924926.7
+ACT-0926,Generador de respaldo Río Hondo 3,Generador,EST-030,2019-04-02,Media,Activo,Central,558245.23,931882.82
+ACT-0927,Tablero eléctrico auxiliar El Embalse 1,Tablero eléctrico,EST-012,2010-05-30,Baja,Activo,Central,580190.62,948602.15
+ACT-0928,Pluviómetro automático La Pintada 1,Pluviómetro,EST-007,2006-05-20,Media,Activo,Central,570989.73,933872.77
+ACT-0929,Tablero eléctrico auxiliar Las Lajas 4 B,Tablero eléctrico,EST-040,2005-08-09,Media,Activo,Central,579610.8,925162.32
+ACT-0930,Tablero eléctrico de distribución El Embalse 2,Tablero eléctrico,EST-024,2019-04-12,Media,Activo,Central,584355.27,948208.93
+ACT-0931,Pluviómetro de balancín El Embalse 2,Pluviómetro,EST-024,2022-08-11,Media,Activo,Central,584728.83,948159.79
+ACT-0932,Válvula de mariposa Las Lajas 2,Válvula,EST-016,2013-05-10,Media,Activo,Central,584074.5,926180.34
+ACT-0933,Compuerta de toma Río Indio Bajo 3 C,Compuerta,EST-033,2024-01-17,Baja,Activo,Central,546288.8,949113.48
+ACT-0934,Tubería de drenaje El Caño 3,Tubería,EST-029,2016-12-30,Media,Activo,Central,547492.95,938498.07
+ACT-0935,Sensor de nivel de boya Cerro Azul 2,Sensor de nivel,EST-020,2016-11-28,Media,Activo,Central,580664.77,938227.59
+ACT-0936,Tablero eléctrico de distribución Río Grande Alto 4,Tablero eléctrico,EST-037,2005-12-01,Baja,Activo,Central,551801.41,926687.54
+ACT-0937,Tubería de desvío El Caño 3 B,Tubería,EST-029,2022-04-29,Alta,Activo,Central,547347.7,938562.98
+ACT-0938,Sensor de nivel de presión Río Indio Bajo 2 B,Sensor de nivel,EST-021,2020-07-25,Baja,Activo,Central,546474.92,948751.13
+ACT-0939,Bomba sumergible Río Indio Bajo 2,Bomba,EST-021,2006-05-19,Alta,Activo,Central,546929.1,948399.57
+ACT-0940,Tablero eléctrico auxiliar Quebrada Seca 3 B,Tablero eléctrico,EST-035,2016-07-15,Media,Activo,Central,569658.33,947644.62
+ACT-0941,Compuerta deslizante Río Indio Bajo 1 C,Compuerta,EST-009,2009-09-03,Media,Activo,Central,550349.17,950392.42
+ACT-0942,Sensor de nivel de boya Río Grande Alto 1 B,Sensor de nivel,EST-001,2016-01-04,Alta,Activo,Central,550561.15,921354.78
+ACT-0943,Generador de respaldo Quebrada Honda 2,Generador,EST-014,2013-09-26,Media,Activo,Central,559448.06,923646.45
+ACT-0944,Bomba sumergible Las Lajas 3,Bomba,EST-028,2013-11-07,Baja,Activo,Central,583908.97,922453.46
+ACT-0945,Bomba centrífuga La Pintada 1 B,Bomba,EST-007,2018-06-08,Baja,Activo,Central,571004.28,933457.62
+ACT-0946,Sensor de nivel de boya Río Chico 3 B,Sensor de nivel,EST-027,2007-09-22,Media,Activo,Central,572319.09,921870.36
+ACT-0947,Bomba centrífuga Los Higos 2,Bomba,EST-022,2009-06-17,Alta,Activo,Central,558571.73,950224.56
+ACT-0948,Sensor de nivel de presión Río Indio Bajo 2,Sensor de nivel,EST-021,2021-11-07,Baja,Activo,Central,546618.64,948871.91
+ACT-0949,Tablero eléctrico de control Los Higos 3,Tablero eléctrico,EST-034,2017-05-20,Baja,Activo,Central,558851.95,947458.29
+ACT-0950,Sensor de nivel de boya Río Grande Alto 4 B,Sensor de nivel,EST-037,2015-11-11,Media,Activo,Central,551707.68,926846.44
+ACT-0951,Pluviómetro de balancín Río Indio Bajo 2,Pluviómetro,EST-021,2010-04-12,Baja,Activo,Central,546657.47,948690.05
+ACT-0952,Sensor de nivel radar Las Lajas 3,Sensor de nivel,EST-028,2018-06-19,Media,Activo,Central,584136.42,922327.01
+ACT-0953,Generador portátil El Caño 1,Generador,EST-005,2007-09-27,Baja,Activo,Central,548297.43,936149.79
+ACT-0954,Válvula de alivio Las Lajas 3,Válvula,EST-028,2014-06-20,Alta,Activo,Central,584139.24,922569.75
+ACT-0955,Tubería de desvío Río Grande Alto 1,Tubería,EST-001,2019-02-19,Baja,Activo,Central,550701.62,921262.17
+ACT-0956,Sensor de nivel de presión Los Higos 1,Sensor de nivel,EST-010,2018-03-31,Baja,Activo,Central,563530.74,949793.42
+ACT-0957,Pluviómetro automático Río Chico 2 B,Pluviómetro,EST-015,2012-08-28,Media,Activo,Central,572045.64,922953.79
+ACT-0958,Generador portátil La Pintada 3,Generador,EST-031,2023-03-30,Media,Activo,Central,572319.99,936900.72
+ACT-0959,Compuerta radial Quebrada Seca 1,Compuerta,EST-011,2020-11-07,Media,Activo,Central,571370.39,946873.37
+ACT-0960,Generador de respaldo Río Hondo 2,Generador,EST-018,2019-05-28,Media,Activo,Central,559447.33,938082.08
+ACT-0961,Pluviómetro digital El Embalse 2 C,Pluviómetro,EST-024,2005-05-05,Media,Activo,Central,584635.72,948124.4
+ACT-0962,Bomba de achique Río Hondo 2,Bomba,EST-018,2016-04-15,Media,Activo,Central,559535.68,938057.15
+ACT-0963,Generador diésel Cerro Azul 3 B,Generador,EST-032,2012-03-05,Media,Activo,Central,584915.99,934314.28
+ACT-0964,Tablero eléctrico de fuerza Quebrada Seca 1,Tablero eléctrico,EST-011,2007-02-13,Media,Activo,Central,570864.15,946815.03
+ACT-0965,Tubería de aducción Río Chico 4 B,Tubería,EST-039,2014-11-11,Media,Activo,Central,573865.68,920527.23
+ACT-0966,Sensor de nivel de boya Quebrada Honda 1,Sensor de nivel,EST-002,2011-03-14,Media,Activo,Central,560055.5,923955.17
+ACT-0967,Sensor de nivel de presión Quebrada Honda 4 B,Sensor de nivel,EST-038,2016-01-18,Baja,Activo,Central,584973.79,934116.94
+ACT-0968,Tablero eléctrico de fuerza La Pintada 3 C,Tablero eléctrico,EST-031,2017-07-07,Baja,Activo,Central,572294.14,936708.13
+ACT-0969,Pluviómetro automático Río Hondo 2 C,Pluviómetro,EST-018,2016-02-11,Baja,Activo,Central,559431.47,938243.91
+ACT-0970,Bomba dosificadora El Embalse 2,Bomba,EST-024,2006-11-10,Baja,Activo,Central,584808.77,947928.22
+ACT-0971,Pluviómetro de balancín El Caño 3 B,Pluviómetro,EST-029,2011-10-04,Baja,Activo,Central,547166.3,938257.6
+ACT-0972,Válvula de mariposa Quebrada Honda 3 C,Válvula,EST-026,2023-10-20,Media,Activo,Central,562927.82,923827.24
+ACT-0973,Válvula de alivio Río Hondo 2,Válvula,EST-018,2009-05-06,Baja,Activo,Central,559378.23,938099.41
+ACT-0974,Pluviómetro de balancín Río Indio Bajo 3,Pluviómetro,EST-033,2022-05-11,Media,Activo,Central,546081.02,949210.49
+ACT-0975,Válvula de compuerta El Embalse 1,Válvula,EST-012,2011-06-18,Media,Activo,Central,580406.5,948588.45
+ACT-0976,Sensor de nivel radar Río Chico 3 B,Sensor de nivel,EST-027,2009-11-22,Media,Activo,Central,572665.88,921810.93
+ACT-0977,Generador de respaldo Río Grande Alto 2,Generador,EST-013,2020-03-29,Alta,Activo,Central,549584.29,920574.46
+ACT-0978,Compuerta deslizante Río Grande Alto 3 B,Compuerta,EST-025,2020-09-05,Baja,Activo,Central,549320.76,923593.81
+ACT-0979,Pluviómetro digital Quebrada Honda 4,Pluviómetro,EST-038,2022-10-18,Media,Activo,Central,585082.98,934413.21
+ACT-0980,Generador de respaldo Río Chico 4 B,Generador,EST-039,2013-01-04,Media,Activo,Central,573690.96,920516.33
+ACT-0981,Generador de respaldo Los Higos 1 C,Generador,EST-010,2009-12-13,Media,Activo,Central,563895.71,949764.87
+ACT-0982,Sensor de nivel de presión Los Higos 3,Sensor de nivel,EST-034,2017-01-06,Media,Activo,Central,558765.1,947103.09
+ACT-0983,Sensor de nivel de presión Cerro Azul 1 B,Sensor de nivel,EST-008,2010-03-24,Media,Activo,Central,582465.33,938260.42
+ACT-0984,Sensor de nivel ultrasónico La Pintada 1,Sensor de nivel,EST-007,2017-04-24,Baja,Activo,Central,571428.89,933760.66
+ACT-0985,Válvula de retención Los Higos 3,Válvula,EST-034,2008-02-20,Media,Activo,Central,559168.29,947216.8
+ACT-0986,Tablero eléctrico de fuerza Río Grande Alto 3 B,Tablero eléctrico,EST-025,2011-10-25,Media,Activo,Central,549039.25,923946.77
+ACT-0987,Pluviómetro digital Quebrada Seca 3 B,Pluviómetro,EST-035,2005-08-28,Media,Activo,Central,569630.05,947756.26
+ACT-0988,Bomba de achique El Embalse 1,Bomba,EST-012,2022-01-11,Media,Activo,Central,580073.91,948587.99
+ACT-0989,Bomba de achique Las Lajas 4 B,Bomba,EST-040,2015-05-23,Media,Activo,Central,579261.29,925307.3
+ACT-0990,Bomba sumergible Río Chico 1 B,Bomba,EST-003,2017-07-02,Media,Activo,Central,572890.62,925174.35
+ACT-0991,Tablero eléctrico auxiliar Río Chico 2 B,Tablero eléctrico,EST-015,2010-01-15,Alta,Activo,Central,572219.39,923262.69
+ACT-0992,Tablero eléctrico de distribución La Pintada 3 B,Tablero eléctrico,EST-031,2023-10-23,Alta,Activo,Central,572304.96,936808.75
+ACT-0993,Tablero eléctrico de control Quebrada Seca 3,Tablero eléctrico,EST-035,2007-08-01,Baja,Activo,Central,569379.94,947864.22
+ACT-0994,Válvula de mariposa Quebrada Seca 2,Válvula,EST-023,2010-01-20,Media,Activo,Central,570906.81,946103.0
+ACT-0995,Bomba de achique El Caño 1 D,Bomba,EST-005,2008-02-14,Media,Activo,Central,548568.21,936605.89
+ACT-0996,Tubería de aducción Río Grande Alto 4,Tubería,EST-037,2021-06-01,Baja,Activo,Central,551589.13,926878.63
+ACT-0997,Pluviómetro automático La Pintada 2 B,Pluviómetro,EST-019,2021-08-17,Media,Activo,Central,574216.09,931678.6
+ACT-0998,Tubería de drenaje Las Lajas 2,Tubería,EST-016,2020-02-29,Baja,Activo,Central,583874.02,926123.08
+ACT-0999,Tablero eléctrico auxiliar Río Grande Alto 1,Tablero eléctrico,EST-001,2012-02-27,Baja,Activo,Central,550421.73,920877.42
+ACT-1000,Sensor de nivel radar El Caño 2 B,Sensor de nivel,EST-017,2017-08-31,Baja,Activo,Central,551911.08,937224.9
+ACT-1001,Generador portátil Río Chico 3 D,Generador,EST-027,2021-06-12,Media,Activo,Central,572527.62,922079.57
+ACT-1002,Generador portátil El Embalse 2,Generador,EST-024,2007-01-04,Alta,Activo,Central,584683.1,948100.52
+ACT-1003,Tubería de aducción La Pintada 3,Tubería,EST-031,2014-06-30,Media,Activo,Central,572159.64,937221.97
+ACT-1004,Generador principal Río Hondo 2 B,Generador,EST-018,2019-03-27,Media,Activo,Central,559440.23,938238.75
+ACT-1005,Pluviómetro digital El Caño 3 B,Pluviómetro,EST-029,2020-02-22,Baja,Activo,Central,547065.59,938355.27
+ACT-1006,Sensor de nivel de boya El Caño 2,Sensor de nivel,EST-017,2022-09-07,Media,Activo,Central,551710.56,937295.09
+ACT-1007,Compuerta radial Las Lajas 4 B,Compuerta,EST-040,2018-12-23,Media,Activo,Central,579313.49,925277.56
+ACT-1008,Generador de respaldo El Caño 2 B,Generador,EST-017,2015-07-05,Media,Activo,Central,551555.95,937086.88
+ACT-1009,Tablero eléctrico de control El Caño 3 B,Tablero eléctrico,EST-029,2020-07-28,Media,Activo,Central,547198.77,938562.84
+ACT-1010,Generador de respaldo Quebrada Seca 1 B,Generador,EST-011,2017-07-16,Media,Activo,Central,570880.81,947134.55
+ACT-1011,Sensor de nivel radar Los Higos 1 B,Sensor de nivel,EST-010,2006-08-08,Baja,Activo,Central,563667.43,950035.7
+ACT-1012,Bomba dosificadora Los Higos 3,Bomba,EST-034,2014-10-20,Media,Activo,Central,558844.55,947272.78
+ACT-1013,Pluviómetro de balancín Las Lajas 1 C,Pluviómetro,EST-004,2023-01-11,Media,Activo,Central,581419.85,924945.65
+ACT-1014,Compuerta de toma Río Indio Bajo 2,Compuerta,EST-021,2021-05-03,Alta,Activo,Central,546910.14,948708.08
+ACT-1015,Tablero eléctrico de control Río Grande Alto 2,Tablero eléctrico,EST-013,2014-07-05,Media,Activo,Central,549356.53,920594.74
+ACT-1016,Generador de respaldo Los Higos 2,Generador,EST-022,2017-11-30,Alta,Activo,Central,558508.83,950109.36
+ACT-1017,Generador diésel Quebrada Honda 2 B,Generador,EST-014,2008-05-25,Alta,Activo,Central,559046.53,923375.41
+ACT-1018,Pluviómetro de balancín Río Grande Alto 1,Pluviómetro,EST-001,2011-02-01,Baja,Activo,Central,550618.11,921094.33
+ACT-1019,Sensor de nivel ultrasónico Quebrada Seca 3 B,Sensor de nivel,EST-035,2009-08-25,Baja,Activo,Central,569442.67,947877.52
+ACT-1020,Pluviómetro digital Río Hondo 1,Pluviómetro,EST-006,2019-06-27,Baja,Activo,Central,557965.78,938582.24
+ACT-1021,Compuerta de toma Cerro Azul 1,Compuerta,EST-008,2012-04-08,Alta,Activo,Central,582331.67,938628.94
+ACT-1022,Sensor de nivel radar Río Indio Bajo 1 B,Sensor de nivel,EST-009,2015-10-02,Baja,Activo,Central,550238.44,950264.47
+ACT-1023,Válvula de mariposa Las Lajas 3,Válvula,EST-028,2005-04-21,Baja,Activo,Central,584102.51,922689.14
+ACT-1024,Válvula de retención La Pintada 1 B,Válvula,EST-007,2021-10-12,Baja,Activo,Central,571196.06,933842.69
+ACT-1025,Pluviómetro automático La Pintada 2,Pluviómetro,EST-019,2014-02-05,Media,Activo,Central,574570.32,931763.07
+ACT-1026,Pluviómetro automático Río Grande Alto 4,Pluviómetro,EST-037,2005-10-22,Baja,Activo,Central,551797.53,926556.5
+ACT-1027,Generador de respaldo Quebrada Honda 4,Generador,EST-038,2009-06-01,Baja,Activo,Central,585567.69,934293.19
+ACT-1028,Pluviómetro de balancín El Caño 2,Pluviómetro,EST-017,2022-12-19,Baja,Activo,Central,551872.95,937441.98
+ACT-1029,Válvula de alivio Las Lajas 4 C,Válvula,EST-040,2013-11-25,Media,Activo,Central,579324.63,925419.27
+ACT-1030,Sensor de nivel radar El Embalse 3,Sensor de nivel,EST-036,2016-08-13,Baja,Activo,Central,581153.91,948905.56
+ACT-1031,Válvula de mariposa Río Hondo 1,Válvula,EST-006,2013-07-09,Alta,Activo,Central,558147.03,938564.74
+ACT-1032,Generador diésel Río Indio Bajo 2 C,Generador,EST-021,2012-02-06,Media,Activo,Central,546923.27,948767.95
+ACT-1033,Tablero eléctrico de distribución Las Lajas 3,Tablero eléctrico,EST-028,2008-11-12,Alta,Activo,Central,583969.44,922382.8
+ACT-1034,Compuerta de toma Los Higos 1,Compuerta,EST-010,2016-03-18,Media,Activo,Central,563506.17,950279.19
+ACT-1035,Tubería de aducción Río Hondo 3,Tubería,EST-030,2012-01-05,Media,Activo,Central,558197.03,931821.81
+ACT-1036,Válvula de alivio Quebrada Seca 3,Válvula,EST-035,2022-06-11,Alta,Activo,Central,569305.02,947837.25
+ACT-1037,Sensor de nivel radar Quebrada Honda 3 B,Sensor de nivel,EST-026,2006-06-23,Media,Activo,Central,562898.75,923871.4
+ACT-1038,Compuerta deslizante Río Indio Bajo 2,Compuerta,EST-021,2012-02-04,Baja,Activo,Central,546333.76,948463.07
+ACT-1039,Tablero eléctrico de control La Pintada 3,Tablero eléctrico,EST-031,2014-01-13,Media,Activo,Central,572576.49,936718.24
+ACT-1040,Bomba centrífuga Quebrada Seca 3 C,Bomba,EST-035,2023-02-05,Baja,Activo,Central,569836.91,947597.72
+ACT-1041,Sensor de nivel de boya La Pintada 3,Sensor de nivel,EST-031,2010-10-15,Media,Activo,Central,572324.14,936723.45
+ACT-1042,Compuerta de toma El Caño 1 D,Compuerta,EST-005,2017-10-13,Alta,Activo,Central,548358.57,936519.22
+ACT-1043,Compuerta de toma Río Hondo 3,Compuerta,EST-030,2021-09-30,Baja,Activo,Central,558099.46,931783.77
+ACT-1044,Compuerta de vertedero El Embalse 2,Compuerta,EST-024,2017-07-13,Media,Activo,Central,584635.62,948137.31
+ACT-1045,Bomba sumergible El Embalse 1 B,Bomba,EST-012,2009-11-17,Baja,Activo,Central,580253.47,948624.24
+ACT-1046,Tubería de descarga La Pintada 1 B,Tubería,EST-007,2013-06-08,Baja,Activo,Central,571077.53,933657.21
+ACT-1047,Bomba centrífuga Las Lajas 3 C,Bomba,EST-028,2015-05-28,Media,Activo,Central,583914.54,922589.3
+ACT-1048,Bomba dosificadora Río Grande Alto 4,Bomba,EST-037,2017-09-07,Alta,Activo,Central,551671.63,926808.13
+ACT-1049,Pluviómetro totalizador Los Higos 3,Pluviómetro,EST-034,2018-07-10,Media,Activo,Central,559252.99,947028.98
+ACT-1050,Compuerta de vertedero Río Indio Bajo 2 B,Compuerta,EST-021,2007-03-25,Baja,Activo,Central,546932.66,948783.29
+ACT-1051,Bomba dosificadora Río Grande Alto 4 B,Bomba,EST-037,2009-11-25,Baja,Activo,Central,551488.69,926874.58
+ACT-1052,Pluviómetro totalizador Las Lajas 1,Pluviómetro,EST-004,2018-06-03,Media,Activo,Central,581452.44,924849.13
+ACT-1053,Tubería de aducción Quebrada Honda 2 C,Tubería,EST-014,2019-11-23,Alta,Activo,Central,559435.0,923510.66
+ACT-1054,Tablero eléctrico de fuerza Río Chico 1 B,Tablero eléctrico,EST-003,2021-09-12,Baja,Activo,Central,572803.83,924622.64
+ACT-1055,Pluviómetro digital Río Hondo 2,Pluviómetro,EST-018,2020-07-21,Baja,Activo,Central,559301.09,938064.29
+ACT-1056,Compuerta de toma Río Chico 2 C,Compuerta,EST-015,2021-07-30,Baja,Activo,Central,572208.5,923237.88
+ACT-1057,Bomba centrífuga Río Chico 2,Bomba,EST-015,2015-02-12,Baja,Activo,Central,572238.84,923379.85
+ACT-1058,Válvula de retención Río Hondo 3,Válvula,EST-030,2019-03-13,Media,Activo,Central,558211.63,931820.79
+ACT-1059,Generador diésel Río Indio Bajo 2,Generador,EST-021,2011-11-13,Media,Activo,Central,546980.3,948758.05
+ACT-1060,Válvula de mariposa Las Lajas 2 B,Válvula,EST-016,2017-07-10,Media,Activo,Central,583757.79,925950.6
+ACT-1061,Compuerta deslizante Río Hondo 3 B,Compuerta,EST-030,2019-09-11,Baja,Activo,Central,558285.35,931928.71
+ACT-1062,Válvula de alivio Quebrada Honda 4,Válvula,EST-038,2024-12-03,Media,Activo,Central,584922.47,934434.26
+ACT-1063,Tablero eléctrico de distribución Río Indio Bajo 1 D,Tablero eléctrico,EST-009,2022-11-24,Media,Activo,Central,550615.66,950598.32
+ACT-1064,Tubería de drenaje Río Indio Bajo 1,Tubería,EST-009,2010-07-28,Baja,Activo,Central,550273.71,950451.46
+ACT-1065,Bomba dosificadora El Embalse 1 B,Bomba,EST-012,2024-09-07,Baja,Activo,Central,580193.77,948475.6
+ACT-1066,Bomba de achique Río Grande Alto 4,Bomba,EST-037,2010-09-18,Baja,Activo,Central,551713.72,926866.32
+ACT-1067,Compuerta deslizante Las Lajas 3,Compuerta,EST-028,2023-09-25,Media,Activo,Central,583990.21,922382.34
+ACT-1068,Bomba sumergible Quebrada Honda 1,Bomba,EST-002,2010-09-30,Media,Activo,Central,560253.53,923703.76
+ACT-1069,Bomba centrífuga El Embalse 2,Bomba,EST-024,2017-05-20,Alta,Activo,Central,584639.03,948075.0
+ACT-1070,Generador diésel Río Indio Bajo 3,Generador,EST-033,2015-05-20,Media,Activo,Central,546360.65,949346.02
+ACT-1071,Válvula de retención El Caño 1 B,Válvula,EST-005,2021-05-05,Media,Activo,Central,548511.93,936600.64
+ACT-1072,Pluviómetro de balancín Río Hondo 3,Pluviómetro,EST-030,2015-01-09,Media,Activo,Central,558219.31,931610.85
+ACT-1073,Compuerta de vertedero Cerro Azul 1,Compuerta,EST-008,2020-08-31,Media,Activo,Central,582649.4,938592.02
+ACT-1074,Sensor de nivel radar El Caño 1,Sensor de nivel,EST-005,2009-03-31,Media,Activo,Central,548304.42,936363.98
+ACT-1075,Bomba centrífuga Los Higos 1 B,Bomba,EST-010,2006-07-24,Baja,Activo,Central,563656.37,949680.18
+ACT-1076,Bomba centrífuga Río Hondo 2,Bomba,EST-018,2007-06-16,Media,Activo,Central,559312.93,938347.84
+ACT-1077,Pluviómetro de balancín Quebrada Seca 3 B,Pluviómetro,EST-035,2011-03-02,Media,Activo,Central,569322.63,947768.66
+ACT-1078,Tubería de drenaje Río Grande Alto 2,Tubería,EST-013,2014-08-09,Media,Activo,Central,549508.75,920574.75
+ACT-1079,Tubería de aducción Quebrada Seca 2,Tubería,EST-023,2015-09-03,Baja,Activo,Central,570830.48,945999.08
+ACT-1080,Bomba centrífuga Río Grande Alto 1 B,Bomba,EST-001,2016-10-07,Media,Activo,Central,550513.49,921131.36
+ACT-1081,Sensor de nivel de boya Río Indio Bajo 2 D,Sensor de nivel,EST-021,2012-11-26,Alta,Activo,Central,546869.18,948603.66
+ACT-1082,Tablero eléctrico de fuerza Quebrada Seca 2 B,Tablero eléctrico,EST-023,2022-09-14,Media,Activo,Central,570665.96,946347.86
+ACT-1083,Tablero eléctrico de control Cerro Azul 3,Tablero eléctrico,EST-032,2016-02-04,Media,Activo,Central,585106.69,934083.07
+ACT-1084,Tubería de drenaje Río Hondo 1,Tubería,EST-006,2006-07-21,Media,Activo,Central,557996.67,938536.45
+ACT-1085,Generador diésel La Pintada 1,Generador,EST-007,2020-02-02,Media,Activo,Central,571063.3,933472.6
+ACT-1086,Válvula de alivio Los Higos 3,Válvula,EST-034,2018-07-28,Media,Activo,Central,559136.65,947523.74
+ACT-1087,Compuerta deslizante Río Chico 2 B,Compuerta,EST-015,2005-07-15,Media,Activo,Central,572502.0,922814.81
+ACT-1088,Compuerta deslizante El Caño 3 B,Compuerta,EST-029,2006-11-24,Alta,Activo,Central,547401.54,938382.04
+ACT-1089,Tubería de drenaje Río Hondo 2,Tubería,EST-018,2015-06-05,Media,Activo,Central,559624.45,938387.13
+ACT-1090,Tablero eléctrico de distribución El Embalse 3 B,Tablero eléctrico,EST-036,2012-04-12,Baja,Activo,Central,580926.8,948856.71
+ACT-1091,Válvula de retención Los Higos 1 B,Válvula,EST-010,2020-12-22,Media,Activo,Central,563882.14,949632.14
+ACT-1092,Generador portátil Los Higos 2,Generador,EST-022,2021-11-28,Media,Activo,Central,558480.76,950372.71
+ACT-1093,Pluviómetro totalizador Cerro Azul 2,Pluviómetro,EST-020,2022-02-13,Media,Activo,Central,580640.19,937895.29
+ACT-1094,Válvula de alivio Río Hondo 3 B,Válvula,EST-030,2019-07-28,Media,Activo,Central,558186.43,931786.76
+ACT-1095,Tubería de descarga Cerro Azul 1,Tubería,EST-008,2008-05-31,Media,Activo,Central,582937.44,938343.37
+ACT-1096,Compuerta de toma Quebrada Seca 1 B,Compuerta,EST-011,2005-06-04,Media,Activo,Central,571020.5,946871.69
+ACT-1097,Tubería de desvío El Embalse 2 C,Tubería,EST-024,2019-07-15,Media,Activo,Central,584924.57,948143.41
+ACT-1098,Pluviómetro automático El Embalse 2 B,Pluviómetro,EST-024,2013-07-05,Baja,Activo,Central,584712.58,948072.06
+ACT-1099,Pluviómetro totalizador Río Hondo 2 B,Pluviómetro,EST-018,2008-05-22,Media,Activo,Central,559373.71,938422.69
+ACT-1100,Pluviómetro digital Cerro Azul 1 B,Pluviómetro,EST-008,2021-10-06,Media,Activo,Central,582759.58,938180.94
+ACT-1101,Bomba centrífuga Río Indio Bajo 3 B,Bomba,EST-033,2023-02-26,Baja,Activo,Central,546266.83,949062.8
+ACT-1102,Pluviómetro totalizador Cerro Azul 1,Pluviómetro,EST-008,2011-09-11,Alta,Activo,Central,582479.86,938381.23
+ACT-1103,Válvula de mariposa Río Grande Alto 4,Válvula,EST-037,2019-08-20,Media,Activo,Central,551576.93,926800.28
+ACT-1104,Bomba centrífuga Río Grande Alto 3,Bomba,EST-025,2005-08-18,Baja,Activo,Central,549291.58,923967.43
+ACT-1105,Sensor de nivel de boya Quebrada Seca 2,Sensor de nivel,EST-023,2013-10-19,Media,Activo,Central,571090.38,946348.18
+ACT-1106,Válvula de retención Río Hondo 2,Válvula,EST-018,2007-03-18,Media,Activo,Central,559396.9,938105.64
+ACT-1107,Tablero eléctrico de control El Caño 2,Tablero eléctrico,EST-017,2012-04-21,Baja,Activo,Central,551657.68,937313.57
+ACT-1108,Tubería de aducción Río Indio Bajo 3 B,Tubería,EST-033,2008-06-25,Media,Activo,Central,546153.3,949257.5
+ACT-1109,Pluviómetro automático Río Chico 2,Pluviómetro,EST-015,2006-08-05,Media,Activo,Central,572367.77,922889.7
+ACT-1110,Sensor de nivel de boya Las Lajas 2,Sensor de nivel,EST-016,2019-05-15,Baja,Activo,Central,583812.54,925770.35
+ACT-1111,Sensor de nivel ultrasónico Río Grande Alto 1 B,Sensor de nivel,EST-001,2018-05-26,Baja,Activo,Central,550206.03,921474.1
+ACT-1112,Tubería de aducción Río Hondo 3 B,Tubería,EST-030,2022-04-11,Media,Activo,Central,558383.71,931850.36
+ACT-1113,Tubería de desvío Quebrada Seca 2,Tubería,EST-023,2007-11-21,Media,Activo,Central,570699.06,946314.78
+ACT-1114,Bomba centrífuga La Pintada 2,Bomba,EST-019,2014-02-12,Alta,Activo,Central,574162.85,931620.57
+ACT-1115,Compuerta radial Las Lajas 3 B,Compuerta,EST-028,2006-01-02,Media,Activo,Central,583849.63,922811.86
+ACT-1116,Sensor de nivel ultrasónico Río Grande Alto 3,Sensor de nivel,EST-025,2010-07-18,Alta,Activo,Central,548966.82,924166.16
+ACT-1117,Generador diésel Quebrada Honda 4 B,Generador,EST-038,2012-03-08,Media,Activo,Central,585302.66,934208.49
+ACT-1118,Compuerta de vertedero Las Lajas 2,Compuerta,EST-016,2009-01-16,Media,Activo,Central,583868.66,926025.18
+ACT-1119,Pluviómetro de balancín Las Lajas 3,Pluviómetro,EST-028,2010-05-17,Media,Activo,Central,583933.75,922392.81
+ACT-1120,Generador de respaldo Quebrada Seca 2,Generador,EST-023,2011-01-25,Baja,Activo,Central,570987.43,946476.9
+ACT-1121,Válvula de alivio Las Lajas 1,Válvula,EST-004,2024-05-05,Media,Activo,Central,581264.82,924739.13
+ACT-1122,Generador de respaldo Quebrada Honda 3 B,Generador,EST-026,2011-06-28,Baja,Activo,Central,563055.1,923774.21
+ACT-1123,Generador diésel Cerro Azul 1,Generador,EST-008,2011-09-29,Baja,Activo,Central,582696.18,938588.14
+ACT-1124,Tubería de descarga Quebrada Seca 3,Tubería,EST-035,2007-05-25,Media,Activo,Central,569507.69,947786.98
+ACT-1125,Sensor de nivel de presión Quebrada Honda 4 C,Sensor de nivel,EST-038,2017-07-23,Alta,Activo,Central,585249.23,934518.38
+ACT-1126,Compuerta de toma Las Lajas 4 C,Compuerta,EST-040,2006-11-08,Media,Activo,Central,579019.8,925064.39
+ACT-1127,Válvula de mariposa Las Lajas 1 B,Válvula,EST-004,2015-09-26,Media,Activo,Central,581218.84,924920.54
+ACT-1128,Bomba de achique Río Chico 4,Bomba,EST-039,2023-10-14,Media,Activo,Central,574019.49,920872.03
+ACT-1129,Válvula de compuerta Quebrada Honda 4,Válvula,EST-038,2005-07-10,Media,Activo,Central,585172.31,934400.14
+ACT-1130,Generador de respaldo Las Lajas 2,Generador,EST-016,2015-03-02,Media,Activo,Central,583968.05,926099.65
+ACT-1131,Tubería de drenaje La Pintada 3 B,Tubería,EST-031,2018-11-03,Baja,Activo,Central,572120.78,936831.58
+ACT-1132,Tubería de desvío Río Grande Alto 2,Tubería,EST-013,2020-05-31,Media,Activo,Central,549481.85,920544.82
+ACT-1133,Compuerta deslizante Río Chico 3,Compuerta,EST-027,2021-10-11,Media,Activo,Central,572753.42,921871.14
+ACT-1134,Sensor de nivel de presión Río Grande Alto 1,Sensor de nivel,EST-001,2012-08-04,Alta,Activo,Central,550385.9,921189.32
+ACT-1135,Tubería de descarga Río Chico 1 B,Tubería,EST-003,2020-12-31,Media,Activo,Central,572799.96,924593.83
+ACT-1136,Pluviómetro automático Río Chico 3,Pluviómetro,EST-027,2011-07-01,Baja,Activo,Central,572825.24,921876.42
+ACT-1137,Tubería de desvío Quebrada Honda 4,Tubería,EST-038,2007-10-21,Media,Activo,Central,585257.14,934261.04
+ACT-1138,Tablero eléctrico de distribución Río Indio Bajo 1 C,Tablero eléctrico,EST-009,2014-10-16,Media,Activo,Central,550569.2,950750.85
+ACT-1139,Bomba de achique Las Lajas 4,Bomba,EST-040,2020-05-10,Baja,Activo,Central,579238.85,925608.47
+ACT-1140,Tablero eléctrico de distribución Río Indio Bajo 3 B,Tablero eléctrico,EST-033,2012-02-27,Media,Activo,Central,546340.97,948862.62
+ACT-1141,Compuerta deslizante Quebrada Honda 3,Compuerta,EST-026,2009-12-13,Media,Activo,Central,562686.25,923893.32
+ACT-1142,Bomba dosificadora Río Hondo 2,Bomba,EST-018,2017-05-02,Baja,Activo,Central,559695.59,938206.68
+ACT-1143,Generador diésel El Caño 2 C,Generador,EST-017,2011-04-30,Media,Activo,Central,551389.86,937560.7
+ACT-1144,Tubería de aducción Quebrada Seca 3,Tubería,EST-035,2012-11-18,Alta,Activo,Central,569685.84,947542.37
+ACT-1145,Tubería de descarga Río Indio Bajo 1 B,Tubería,EST-009,2023-01-09,Alta,Activo,Central,550284.27,950452.36
+ACT-1146,Sensor de nivel de boya Quebrada Honda 1 B,Sensor de nivel,EST-002,2016-10-06,Media,Activo,Central,560198.23,923833.5
+ACT-1147,Bomba de achique Río Chico 4 B,Bomba,EST-039,2019-05-21,Alta,Activo,Central,574393.51,920660.15
+ACT-1148,Bomba centrífuga Río Indio Bajo 2,Bomba,EST-021,2006-03-06,Alta,Activo,Central,546941.78,948546.82
+ACT-1149,Sensor de nivel de boya Río Chico 2,Sensor de nivel,EST-015,2022-12-27,Media,Activo,Central,571925.55,922847.82
+ACT-1150,Pluviómetro digital El Caño 3,Pluviómetro,EST-029,2012-04-18,Media,Activo,Central,547219.14,938635.43
+ACT-1151,Bomba centrífuga Quebrada Honda 3,Bomba,EST-026,2013-12-28,Baja,Activo,Central,562469.8,923795.69
+ACT-1152,Generador portátil Las Lajas 1,Generador,EST-004,2018-01-12,Alta,Activo,Central,581111.98,924898.15
+ACT-1153,Sensor de nivel radar El Embalse 2,Sensor de nivel,EST-024,2019-01-12,Alta,Activo,Central,584295.38,948065.28
+ACT-1154,Tablero eléctrico de control Quebrada Honda 1,Tablero eléctrico,EST-002,2008-08-01,Media,Activo,Central,560342.31,923610.64
+ACT-1155,Válvula de mariposa La Pintada 1,Válvula,EST-007,2011-11-14,Baja,Activo,Central,571244.62,933730.85
+ACT-1156,Válvula de alivio Cerro Azul 3,Válvula,EST-032,2011-06-27,Baja,Activo,Central,584982.6,934035.31
+ACT-1157,Generador de respaldo Los Higos 1,Generador,EST-010,2011-01-17,Media,Activo,Central,563976.89,949926.64
+ACT-1158,Tablero eléctrico de control La Pintada 2,Tablero eléctrico,EST-019,2011-12-09,Media,Activo,Central,574220.25,931829.82
+ACT-1159,Válvula de retención Río Grande Alto 3,Válvula,EST-025,2024-09-02,Media,Activo,Central,549087.99,923804.84
+ACT-1160,Generador de respaldo Cerro Azul 1,Generador,EST-008,2022-01-18,Baja,Activo,Central,582502.8,938748.33
+ACT-1161,Tubería de desvío La Pintada 2,Tubería,EST-019,2021-10-18,Media,Activo,Central,574333.05,932082.1
+ACT-1162,Sensor de nivel ultrasónico El Caño 3,Sensor de nivel,EST-029,2019-12-05,Baja,Activo,Central,547149.73,938987.3
+ACT-1163,Tablero eléctrico de fuerza Río Grande Alto 3,Tablero eléctrico,EST-025,2018-11-24,Media,Activo,Central,549461.8,923725.42
+ACT-1164,Tablero eléctrico de fuerza Quebrada Seca 1 B,Tablero eléctrico,EST-011,2016-02-10,Media,Activo,Central,571595.47,946964.22
+ACT-1165,Bomba de achique Las Lajas 4 C,Bomba,EST-040,2005-01-23,Alta,Activo,Central,579366.17,925348.63
+ACT-1166,Válvula de mariposa Quebrada Honda 3 E,Válvula,EST-026,2022-11-13,Baja,Activo,Central,562424.55,923587.0
+ACT-1167,Pluviómetro totalizador El Embalse 2,Pluviómetro,EST-024,2020-11-16,Baja,Activo,Central,584834.08,947942.92
+ACT-1168,Sensor de nivel de boya Cerro Azul 3 B,Sensor de nivel,EST-032,2017-01-03,Media,Activo,Central,585051.15,934111.92
+ACT-1169,Válvula de retención Río Indio Bajo 2 B,Válvula,EST-021,2009-12-22,Baja,Activo,Central,546722.55,948630.52
+ACT-1170,Generador diésel Las Lajas 2,Generador,EST-016,2022-12-30,Media,Activo,Central,583735.27,925835.08
+ACT-1171,Compuerta deslizante Cerro Azul 2,Compuerta,EST-020,2015-01-04,Baja,Activo,Central,580762.24,937804.58
+ACT-1172,Sensor de nivel radar Río Chico 2,Sensor de nivel,EST-015,2017-09-23,Baja,Activo,Central,571924.73,922972.68
+ACT-1173,Pluviómetro digital Río Chico 1,Pluviómetro,EST-003,2016-08-15,Baja,Activo,Central,572708.43,924687.93
+ACT-1174,Generador de respaldo Cerro Azul 3 B,Generador,EST-032,2017-02-02,Media,Activo,Central,585166.21,933664.36
+ACT-1175,Sensor de nivel de boya La Pintada 1,Sensor de nivel,EST-007,2010-06-06,Media,Activo,Central,571170.26,933356.89
+ACT-1176,Generador diésel El Caño 2 B,Generador,EST-017,2011-08-10,Media,Activo,Central,552003.97,937300.14
+ACT-1177,Tablero eléctrico de control Quebrada Seca 3 B,Tablero eléctrico,EST-035,2016-06-08,Media,Activo,Central,569765.86,947498.2
+ACT-1178,Tablero eléctrico auxiliar Quebrada Seca 1,Tablero eléctrico,EST-011,2009-03-08,Media,Activo,Central,571123.52,946894.66
+ACT-1179,Tablero eléctrico de fuerza Quebrada Seca 2 C,Tablero eléctrico,EST-023,2022-06-27,Media,Activo,Central,570422.27,946212.98
+ACT-1180,Pluviómetro digital La Pintada 3,Pluviómetro,EST-031,2008-03-07,Media,Activo,Central,572335.67,936925.94
+ACT-1181,Válvula de retención El Caño 1,Válvula,EST-005,2017-11-28,Media,Activo,Central,548738.86,936615.29
+ACT-1182,Válvula de alivio Las Lajas 4 B,Válvula,EST-040,2009-12-24,Baja,Activo,Central,579086.93,925515.0
+ACT-1183,Tubería de desvío El Caño 1 B,Tubería,EST-005,2006-05-14,Media,Activo,Central,548514.01,936134.85
+ACT-1184,Sensor de nivel radar Río Hondo 1,Sensor de nivel,EST-006,2019-09-06,Media,Activo,Central,558149.17,938796.39
+ACT-1185,Generador portátil El Embalse 1,Generador,EST-012,2013-12-01,Media,Activo,Central,580135.86,948484.32
+ACT-1186,Tubería de aducción Río Chico 4,Tubería,EST-039,2012-06-04,Media,Activo,Central,574086.69,920617.04
+ACT-1187,Válvula de mariposa El Embalse 2,Válvula,EST-024,2011-04-18,Alta,Activo,Central,584666.37,948195.87
+ACT-1188,Generador portátil El Embalse 3 B,Generador,EST-036,2006-03-18,Baja,Activo,Central,581216.15,948693.5
+ACT-1189,Sensor de nivel de boya Río Indio Bajo 1,Sensor de nivel,EST-009,2020-10-15,Alta,Activo,Central,550278.25,950215.94
+ACT-1190,Sensor de nivel de boya Río Indio Bajo 2 C,Sensor de nivel,EST-021,2020-08-10,Media,Activo,Central,546752.71,948522.73
+ACT-1191,Válvula de retención Cerro Azul 2 B,Válvula,EST-020,2015-10-25,Baja,Activo,Central,580659.01,937912.89
+ACT-1192,Generador de respaldo Río Chico 2,Generador,EST-015,2012-01-15,Baja,Activo,Central,572065.1,923100.57
+ACT-1193,Tubería de drenaje El Caño 2 B,Tubería,EST-017,2021-09-24,Media,Activo,Central,551634.94,936980.73
+ACT-1194,Válvula de alivio Río Chico 4,Válvula,EST-039,2013-06-05,Media,Activo,Central,574123.99,920644.17
+ACT-1195,Pluviómetro automático Quebrada Honda 4,Pluviómetro,EST-038,2013-11-18,Media,Activo,Central,585290.8,934227.58
+ACT-1196,Pluviómetro totalizador Las Lajas 2 B,Pluviómetro,EST-016,2010-10-28,Media,Activo,Central,583905.62,926013.74
+ACT-1197,Compuerta de toma Quebrada Seca 1 C,Compuerta,EST-011,2007-06-16,Media,Activo,Central,571282.63,947048.27
+ACT-1198,Tubería de desvío Los Higos 1 C,Tubería,EST-010,2022-02-17,Baja,Activo,Central,563496.92,950093.38
+ACT-1199,Generador diésel La Pintada 3 C,Generador,EST-031,2017-06-28,Media,Activo,Central,572377.42,936565.2
+ACT-1200,Tubería de descarga Cerro Azul 3,Tubería,EST-032,2014-12-25,Media,Activo,Central,585225.18,934083.54
+ACT-1201,Válvula de alivio Río Hondo 3 C,Válvula,EST-030,2018-06-16,Media,Activo,Central,558136.74,931857.39
+ACT-1202,Tubería de descarga Quebrada Honda 4,Tubería,EST-038,2010-02-01,Baja,Activo,Central,585476.09,934158.34
+ACT-1203,Compuerta de toma Las Lajas 3,Compuerta,EST-028,2007-07-17,Baja,Activo,Central,584102.35,922692.82
+ACT-1204,Sensor de nivel radar Las Lajas 1 C,Sensor de nivel,EST-004,2012-07-29,Alta,Activo,Central,581159.23,924952.17
+ACT-1205,Bomba centrífuga Quebrada Seca 1,Bomba,EST-011,2020-02-16,Alta,Activo,Central,571218.45,947027.81
+ACT-1206,Tablero eléctrico de distribución Los Higos 2,Tablero eléctrico,EST-022,2021-01-05,Media,Activo,Central,558215.64,950256.37
+ACT-1207,Generador diésel Río Chico 4,Generador,EST-039,2007-09-27,Media,Activo,Central,574010.28,920446.07
+ACT-1208,Compuerta de vertedero El Embalse 1,Compuerta,EST-012,2024-10-01,Media,Activo,Central,580203.52,948350.25
+ACT-1209,Generador principal El Embalse 2,Generador,EST-024,2019-12-29,Alta,Activo,Central,584824.09,947942.97
+ACT-1210,Compuerta radial Río Chico 4,Compuerta,EST-039,2011-02-12,Media,Activo,Central,573961.99,920554.86
+ACT-1211,Válvula de alivio Quebrada Honda 2 B,Válvula,EST-014,2023-04-11,Baja,Activo,Central,559497.98,923609.1
+ACT-1212,Tubería de drenaje El Embalse 1,Tubería,EST-012,2018-09-30,Baja,Activo,Central,579807.88,948632.2
+ACT-1213,Tablero eléctrico de control Río Indio Bajo 1,Tablero eléctrico,EST-009,2023-05-04,Media,Activo,Central,550287.42,950434.23
+ACT-1214,Generador portátil Río Grande Alto 3,Generador,EST-025,2017-09-06,Baja,Activo,Central,549127.01,923903.78
+ACT-1215,Tubería de desvío Río Grande Alto 3,Tubería,EST-025,2011-12-26,Media,Activo,Central,548938.77,923795.13
+ACT-1216,Tubería de desvío Las Lajas 1 C,Tubería,EST-004,2009-01-12,Media,Activo,Central,581628.74,924962.99
+ACT-1217,Pluviómetro automático El Embalse 3 B,Pluviómetro,EST-036,2013-05-11,Media,Activo,Central,581022.98,948878.03
+ACT-1218,Pluviómetro totalizador Río Indio Bajo 2,Pluviómetro,EST-021,2020-07-04,Baja,Activo,Central,546569.28,948547.05
+ACT-1219,Tubería de desvío Quebrada Honda 3,Tubería,EST-026,2015-05-17,Baja,Activo,Central,562398.54,923778.91
+ACT-1220,Pluviómetro automático Río Hondo 2 B,Pluviómetro,EST-018,2020-07-16,Alta,Activo,Central,559415.7,938039.93
+ACT-1221,Sensor de nivel radar La Pintada 2 B,Sensor de nivel,EST-019,2011-07-12,Media,Activo,Central,574058.5,932082.82
+ACT-1222,Bomba sumergible Los Higos 1 B,Bomba,EST-010,2011-04-12,Alta,Activo,Central,563983.21,950116.19
+ACT-1223,Bomba sumergible Quebrada Seca 3,Bomba,EST-035,2021-10-11,Media,Activo,Central,569843.01,947471.61
+ACT-1224,Compuerta deslizante Río Indio Bajo 2 B,Compuerta,EST-021,2019-01-19,Baja,Activo,Central,547053.51,948623.84
+ACT-1225,Pluviómetro digital Las Lajas 1 B,Pluviómetro,EST-004,2016-12-05,Alta,Activo,Central,581287.16,924536.22
+ACT-1226,Generador principal Los Higos 3,Generador,EST-034,2017-04-15,Media,Activo,Central,558849.97,947283.94
+ACT-1227,Sensor de nivel radar El Caño 2,Sensor de nivel,EST-017,2022-12-22,Alta,Activo,Central,551658.18,937429.72
+ACT-1228,Sensor de nivel de boya Las Lajas 3,Sensor de nivel,EST-028,2022-06-27,Alta,Activo,Central,583917.07,922374.87
+ACT-1229,Sensor de nivel ultrasónico Quebrada Seca 3,Sensor de nivel,EST-035,2020-06-26,Media,Activo,Central,569475.39,947719.07
+ACT-1230,Bomba de achique Río Chico 2,Bomba,EST-015,2016-02-15,Media,Activo,Central,572260.84,922990.29
+ACT-1231,Generador diésel Quebrada Seca 2 B,Generador,EST-023,2016-11-23,Baja,Activo,Central,570790.53,946107.78
+ACT-1232,Generador diésel Quebrada Honda 4,Generador,EST-038,2014-07-24,Baja,Activo,Central,585170.04,934595.23
+ACT-1233,Tablero eléctrico de distribución Las Lajas 1,Tablero eléctrico,EST-004,2013-07-10,Baja,Activo,Central,581136.66,924657.31
+ACT-1234,Compuerta deslizante El Embalse 3,Compuerta,EST-036,2005-12-07,Media,Activo,Central,581398.25,949050.58
+ACT-1235,Válvula de mariposa Río Chico 2,Válvula,EST-015,2005-09-15,Media,Activo,Central,572116.27,923060.48
+ACT-1236,Tablero eléctrico de fuerza El Caño 2,Tablero eléctrico,EST-017,2010-10-24,Alta,Activo,Central,551868.68,937234.36
+ACT-1237,Válvula de mariposa Las Lajas 1,Válvula,EST-004,2012-06-02,Baja,Activo,Central,581149.3,925030.23
+ACT-1238,Sensor de nivel de presión Río Hondo 2 B,Sensor de nivel,EST-018,2012-10-14,Media,Activo,Central,559375.12,937796.16
+ACT-1239,Sensor de nivel radar Quebrada Honda 1,Sensor de nivel,EST-002,2016-03-11,Media,Activo,Central,560445.92,923695.98
+ACT-1240,Compuerta de toma Río Grande Alto 2 B,Compuerta,EST-013,2005-06-15,Media,Activo,Central,549020.07,920552.88
+ACT-1241,Tablero eléctrico auxiliar La Pintada 3 B,Tablero eléctrico,EST-031,2015-06-18,Media,Activo,Central,572434.0,937141.56
+ACT-1242,Compuerta radial Quebrada Seca 3,Compuerta,EST-035,2023-12-15,Media,Activo,Central,569643.5,948077.19
+ACT-1243,Compuerta radial El Embalse 1,Compuerta,EST-012,2020-09-03,Alta,Activo,Central,580185.77,948699.67
+ACT-1244,Válvula de alivio Río Hondo 1,Válvula,EST-006,2020-04-06,Media,Activo,Central,557972.69,938897.25
+ACT-1245,Generador principal El Caño 2,Generador,EST-017,2010-12-17,Baja,Activo,Central,551709.9,937244.13
+ACT-1246,Pluviómetro de balancín Río Indio Bajo 3 C,Pluviómetro,EST-033,2022-05-23,Media,Activo,Central,546439.43,949052.0
+ACT-1247,Válvula de retención Cerro Azul 1,Válvula,EST-008,2008-12-04,Alta,Activo,Central,582355.96,938358.24
+ACT-1248,Generador de respaldo Quebrada Honda 1,Generador,EST-002,2008-02-18,Media,Activo,Central,560317.78,923760.11
+ACT-1249,Tablero eléctrico de control La Pintada 1,Tablero eléctrico,EST-007,2006-10-16,Alta,Activo,Central,571155.01,933367.64
+ACT-1250,Compuerta de vertedero Río Indio Bajo 2,Compuerta,EST-021,2008-12-14,Baja,Activo,Central,546513.3,948661.15
+ACT-1251,Válvula de retención Río Chico 3,Válvula,EST-027,2017-03-21,Media,Activo,Central,572554.36,921940.99
+ACT-1252,Sensor de nivel de boya Río Grande Alto 1,Sensor de nivel,EST-001,2022-03-14,Baja,Activo,Central,550446.53,920967.37
+ACT-1253,Sensor de nivel de boya El Embalse 1,Sensor de nivel,EST-012,2008-05-10,Baja,Activo,Central,580268.05,948464.89
+ACT-1254,Sensor de nivel radar Río Grande Alto 1,Sensor de nivel,EST-001,2018-10-08,Media,Activo,Central,550082.55,921114.98
+ACT-1255,Pluviómetro de balancín Los Higos 1 B,Pluviómetro,EST-010,2011-05-02,Baja,Activo,Central,563624.87,949765.98
+ACT-1256,Válvula de mariposa Cerro Azul 3 C,Válvula,EST-032,2024-05-24,Media,Activo,Central,585205.9,934156.8
+ACT-1257,Válvula de compuerta Los Higos 1,Válvula,EST-010,2005-10-23,Media,Activo,Central,563813.44,949764.36
+ACT-1258,Generador diésel Quebrada Seca 1,Generador,EST-011,2013-10-14,Media,Activo,Central,571286.36,946984.55
+ACT-1259,Sensor de nivel de boya El Embalse 1 B,Sensor de nivel,EST-012,2007-01-31,Media,Activo,Central,580188.21,948691.72
+ACT-1260,Pluviómetro totalizador Río Chico 1,Pluviómetro,EST-003,2009-11-16,Media,Activo,Central,572427.13,925206.83
+ACT-1261,Bomba sumergible Los Higos 3,Bomba,EST-034,2007-06-11,Alta,Activo,Central,559215.44,947160.18
+ACT-1262,Compuerta radial Río Grande Alto 2,Compuerta,EST-013,2017-12-28,Alta,Activo,Central,549064.45,920972.07
+ACT-1263,Compuerta de toma La Pintada 1 B,Compuerta,EST-007,2022-08-01,Media,Activo,Central,571187.45,933643.97
+ACT-1264,Válvula de alivio La Pintada 2 B,Válvula,EST-019,2014-07-27,Baja,Activo,Central,574279.69,931782.86
+ACT-1265,Sensor de nivel de presión Las Lajas 4,Sensor de nivel,EST-040,2021-03-24,Baja,Activo,Central,579074.87,925582.02
+ACT-1266,Tubería de descarga Río Chico 2 B,Tubería,EST-015,2011-03-11,Media,Activo,Central,572494.05,923050.87
+ACT-1267,Tablero eléctrico de fuerza Río Chico 3 B,Tablero eléctrico,EST-027,2019-02-10,Alta,Activo,Central,572491.99,921459.33
+ACT-1268,Pluviómetro digital El Embalse 2,Pluviómetro,EST-024,2017-08-20,Media,Activo,Central,584857.6,948476.51
+ACT-1269,Sensor de nivel ultrasónico Río Grande Alto 1,Sensor de nivel,EST-001,2022-10-09,Media,Activo,Central,550363.77,921154.2
+ACT-1270,Bomba centrífuga Río Chico 1 B,Bomba,EST-003,2019-10-29,Baja,Activo,Central,572417.82,924918.97
+ACT-1271,Sensor de nivel de presión Quebrada Honda 1,Sensor de nivel,EST-002,2015-12-07,Media,Activo,Central,560620.2,923776.34
+ACT-1272,Generador portátil Río Chico 3 B,Generador,EST-027,2011-07-28,Baja,Activo,Central,572306.48,921530.1
+ACT-1273,Tubería de drenaje Los Higos 3,Tubería,EST-034,2021-01-23,Media,Activo,Central,558774.83,947496.08
+ACT-1274,Bomba centrífuga Quebrada Seca 3,Bomba,EST-035,2017-08-26,Media,Activo,Central,569587.34,947673.35
+ACT-1275,Generador diésel Quebrada Honda 1 B,Generador,EST-002,2010-11-06,Media,Activo,Central,560451.08,923602.17
+ACT-1276,Pluviómetro de balancín Quebrada Honda 3,Pluviómetro,EST-026,2023-04-12,Alta,Activo,Central,562652.12,923750.99
+ACT-1277,Bomba de achique Las Lajas 1,Bomba,EST-004,2024-02-28,Media,Activo,Central,581418.42,924652.7
+ACT-1278,Tablero eléctrico de distribución Río Hondo 1 B,Tablero eléctrico,EST-006,2019-12-17,Alta,Activo,Central,557870.37,938731.63
+ACT-1279,Compuerta deslizante La Pintada 3,Compuerta,EST-031,2006-01-19,Media,Activo,Central,572054.26,936797.59
+ACT-1280,Pluviómetro digital Río Chico 3 B,Pluviómetro,EST-027,2020-11-20,Baja,Activo,Central,572472.93,921689.1
+ACT-1281,Tablero eléctrico auxiliar Río Grande Alto 4 B,Tablero eléctrico,EST-037,2012-03-20,Media,Activo,Central,551546.01,926697.18
+ACT-1282,Válvula de alivio Quebrada Seca 1,Válvula,EST-011,2006-11-07,Media,Activo,Central,571590.16,946938.11
+ACT-1283,Generador principal Quebrada Honda 4 B,Generador,EST-038,2019-10-23,Baja,Activo,Central,584855.93,934336.06
+ACT-1284,Pluviómetro digital Río Grande Alto 2,Pluviómetro,EST-013,2011-03-04,Alta,Activo,Central,549165.93,920805.28
+ACT-1285,Bomba centrífuga Quebrada Seca 3 B,Bomba,EST-035,2008-02-17,Alta,Activo,Central,569527.64,947463.65
+ACT-1286,Generador principal Río Grande Alto 1,Generador,EST-001,2013-10-24,Media,Activo,Central,550396.61,921199.64
+ACT-1287,Tubería de drenaje Río Grande Alto 4,Tubería,EST-037,2007-03-20,Alta,Activo,Central,551787.02,926447.26
+ACT-1288,Tubería de drenaje Las Lajas 3,Tubería,EST-028,2016-06-06,Baja,Activo,Central,583903.86,922439.8
+ACT-1289,Compuerta de toma Las Lajas 4,Compuerta,EST-040,2010-01-01,Media,Activo,Central,579408.71,925268.93
+ACT-1290,Válvula de compuerta Las Lajas 2 B,Válvula,EST-016,2012-12-26,Alta,Activo,Central,583615.59,925773.54
+ACT-1291,Compuerta deslizante Cerro Azul 3,Compuerta,EST-032,2019-11-22,Alta,Activo,Central,585046.32,934016.01
+ACT-1292,Tubería de descarga Río Grande Alto 1,Tubería,EST-001,2012-08-07,Media,Activo,Central,550401.56,921309.9
+ACT-1293,Bomba dosificadora Río Chico 4 F,Bomba,EST-039,2012-06-04,Baja,Activo,Central,573818.85,920431.33
+ACT-1294,Válvula de alivio El Embalse 1 B,Válvula,EST-012,2024-04-28,Media,Activo,Central,580017.97,948430.13
+ACT-1295,Tablero eléctrico auxiliar El Embalse 3,Tablero eléctrico,EST-036,2020-03-09,Media,Activo,Central,580946.01,949114.2
+ACT-1296,Compuerta de vertedero Cerro Azul 3 C,Compuerta,EST-032,2010-11-09,Media,Activo,Central,585091.84,933975.52
+ACT-1297,Tablero eléctrico auxiliar Quebrada Honda 1 B,Tablero eléctrico,EST-002,2015-03-28,Baja,Activo,Central,560369.51,923619.12
+ACT-1298,Sensor de nivel de presión La Pintada 1,Sensor de nivel,EST-007,2020-06-16,Media,Activo,Central,571147.16,934063.52
+ACT-1299,Sensor de nivel de presión Las Lajas 3,Sensor de nivel,EST-028,2021-05-26,Media,Activo,Central,583993.2,922400.29
+ACT-1300,Compuerta deslizante Río Chico 4,Compuerta,EST-039,2015-02-10,Media,Activo,Central,573881.46,920508.55
+ACT-1301,Bomba sumergible Las Lajas 2,Bomba,EST-016,2024-06-01,Media,Activo,Central,583423.63,926126.3
+ACT-1302,Tubería de aducción La Pintada 1,Tubería,EST-007,2011-08-20,Baja,Activo,Central,571074.1,933728.35
+ACT-1303,Tablero eléctrico de control El Caño 3 D,Tablero eléctrico,EST-029,2006-03-24,Media,Activo,Central,546957.49,938876.35
+ACT-1304,Pluviómetro automático El Embalse 1,Pluviómetro,EST-012,2018-02-01,Media,Activo,Central,580273.78,948398.62
+ACT-1305,Válvula de compuerta Río Chico 2 B,Válvula,EST-015,2024-01-14,Media,Activo,Central,572126.6,923257.23
+ACT-1306,Compuerta radial Las Lajas 3,Compuerta,EST-028,2019-01-12,Media,Activo,Central,583907.44,922417.27
+ACT-1307,Tablero eléctrico de fuerza El Caño 1 B,Tablero eléctrico,EST-005,2007-01-21,Media,Activo,Central,548339.55,936089.93
+ACT-1308,Generador de respaldo Río Grande Alto 4 B,Generador,EST-037,2013-01-04,Media,Activo,Central,551726.6,926579.1
+ACT-1309,Válvula de mariposa Río Hondo 1 B,Válvula,EST-006,2016-09-19,Media,Activo,Central,558113.19,938526.6
+ACT-1310,Compuerta de vertedero Las Lajas 1 D,Compuerta,EST-004,2012-04-05,Baja,Activo,Central,581166.54,925191.46
+ACT-1311,Pluviómetro digital Los Higos 1,Pluviómetro,EST-010,2023-05-22,Baja,Activo,Central,563905.34,950252.22
+ACT-1312,Tubería de descarga Río Grande Alto 3,Tubería,EST-025,2012-08-30,Alta,Activo,Central,548934.36,923999.64
+ACT-1313,Válvula de mariposa Quebrada Seca 3 B,Válvula,EST-035,2024-04-22,Baja,Activo,Central,569807.2,947496.36
+ACT-1314,Tablero eléctrico de fuerza Río Indio Bajo 3,Tablero eléctrico,EST-033,2005-04-15,Media,Activo,Central,546579.59,948772.44
+ACT-1315,Generador principal Río Hondo 2,Generador,EST-018,2023-04-12,Media,Activo,Central,559360.99,937822.64
+ACT-1316,Tubería de aducción Río Indio Bajo 3,Tubería,EST-033,2019-04-14,Alta,Activo,Central,546452.49,949019.71
+ACT-1317,Pluviómetro automático Río Grande Alto 4 B,Pluviómetro,EST-037,2020-06-07,Media,Activo,Central,551646.23,927071.71
+ACT-1318,Bomba dosificadora Quebrada Honda 3,Bomba,EST-026,2022-01-21,Media,Activo,Central,562786.96,923671.57
+ACT-1319,Bomba dosificadora El Embalse 2 B,Bomba,EST-024,2012-11-12,Media,Activo,Central,584867.46,948207.12
+ACT-1320,Tubería de descarga Las Lajas 3,Tubería,EST-028,2010-09-26,Media,Activo,Central,583832.52,922419.25
+ACT-1321,Tablero eléctrico de fuerza Las Lajas 2,Tablero eléctrico,EST-016,2008-10-01,Baja,Activo,Central,583734.03,926277.18
+ACT-1322,Válvula de mariposa Cerro Azul 2 B,Válvula,EST-020,2005-06-18,Baja,Activo,Central,580577.99,937912.2
+ACT-1323,Generador principal Río Indio Bajo 1 B,Generador,EST-009,2015-03-28,Baja,Activo,Central,550459.74,950472.85
+ACT-1324,Tablero eléctrico de control Río Chico 3 B,Tablero eléctrico,EST-027,2022-08-01,Alta,Activo,Central,572462.46,921842.95
+ACT-1325,Válvula de retención Los Higos 1,Válvula,EST-010,2021-10-03,Media,Activo,Central,563873.34,950085.07
+ACT-1326,Válvula de mariposa Cerro Azul 1 C,Válvula,EST-008,2008-12-03,Media,Activo,Central,582952.34,938782.75
+ACT-1327,Válvula de alivio Río Hondo 1 B,Válvula,EST-006,2017-12-11,Baja,Activo,Central,557947.1,938808.14
+ACT-1328,Bomba centrífuga Las Lajas 3 B,Bomba,EST-028,2010-09-23,Alta,Activo,Central,584010.64,922687.74
+ACT-1329,Tablero eléctrico de control Río Chico 4,Tablero eléctrico,EST-039,2019-06-02,Media,Activo,Central,573938.7,920443.32
+ACT-1330,Tablero eléctrico de fuerza El Embalse 3 B,Tablero eléctrico,EST-036,2009-12-14,Media,Activo,Central,581401.64,948817.64
+ACT-1331,Sensor de nivel radar La Pintada 3,Sensor de nivel,EST-031,2007-03-11,Alta,Activo,Central,572233.38,936705.08
+ACT-1332,Tablero eléctrico de control Quebrada Seca 1,Tablero eléctrico,EST-011,2005-10-09,Media,Activo,Central,571203.1,947177.89
+ACT-1333,Sensor de nivel de boya Cerro Azul 3,Sensor de nivel,EST-032,2005-09-03,Baja,Activo,Central,585191.23,934142.51
+ACT-1334,Generador portátil Río Hondo 1,Generador,EST-006,2016-02-15,Alta,Activo,Central,558298.5,938652.57
+ACT-1335,Compuerta de vertedero Quebrada Honda 4,Compuerta,EST-038,2019-08-04,Alta,Activo,Central,584993.34,934549.92
+ACT-1336,Bomba centrífuga Quebrada Honda 2,Bomba,EST-014,2009-11-04,Baja,Activo,Central,559431.23,923702.25
+ACT-1337,Tablero eléctrico de control Los Higos 1,Tablero eléctrico,EST-010,2005-06-01,Alta,Activo,Central,563666.68,950019.21
+ACT-1338,Bomba de achique El Caño 1 B,Bomba,EST-005,2014-07-20,Alta,Activo,Central,548260.93,936196.64
+ACT-1339,Generador principal El Caño 2 B,Generador,EST-017,2016-01-06,Baja,Activo,Central,551704.81,937669.83
+ACT-1340,Generador de respaldo Las Lajas 1,Generador,EST-004,2021-12-22,Baja,Activo,Central,581227.04,924962.05
+ACT-1341,Válvula de alivio El Caño 3,Válvula,EST-029,2023-03-20,Media,Activo,Central,547163.02,938900.03
+ACT-1342,Generador principal Río Chico 3 B,Generador,EST-027,2012-02-01,Baja,Activo,Central,572631.02,921718.1
+ACT-1343,Válvula de compuerta Quebrada Seca 2 B,Válvula,EST-023,2007-06-01,Media,Activo,Central,570674.53,946256.23
+ACT-1344,Generador diésel Río Grande Alto 2 B,Generador,EST-013,2007-08-16,Media,Activo,Central,549440.97,920334.92
+ACT-1345,Tablero eléctrico de distribución Río Grande Alto 1,Tablero eléctrico,EST-001,2020-12-28,Alta,Activo,Central,550247.19,920992.5
+ACT-1346,Sensor de nivel de presión Río Grande Alto 2,Sensor de nivel,EST-013,2008-12-14,Alta,Activo,Central,549104.22,920641.19
+ACT-1347,Generador principal El Caño 3 B,Generador,EST-029,2021-08-26,Media,Activo,Central,547527.73,938539.91
+ACT-1348,Pluviómetro totalizador Río Grande Alto 2,Pluviómetro,EST-013,2024-12-06,Media,Activo,Central,549439.21,920467.89
+ACT-1349,Compuerta deslizante Río Hondo 3,Compuerta,EST-030,2018-10-19,Baja,Activo,Central,558089.35,932014.75
+ACT-1350,Compuerta de toma Río Chico 2 B,Compuerta,EST-015,2015-09-26,Media,Activo,Central,572117.16,922878.32
+ACT-1351,Compuerta de vertedero Las Lajas 1 C,Compuerta,EST-004,2015-11-22,Media,Activo,Central,581387.64,924978.22
+ACT-1352,Sensor de nivel radar Quebrada Seca 2,Sensor de nivel,EST-023,2008-03-06,Media,Activo,Central,570580.26,946195.3
+ACT-1353,Sensor de nivel ultrasónico La Pintada 2,Sensor de nivel,EST-019,2019-03-05,Alta,Activo,Central,574189.79,931806.7
+ACT-1354,Tablero eléctrico de control Cerro Azul 1,Tablero eléctrico,EST-008,2012-12-20,Media,Activo,Central,582725.03,938733.64
+ACT-1355,Generador de respaldo Quebrada Honda 2 B,Generador,EST-014,2008-04-07,Baja,Activo,Central,559500.19,923395.73
+ACT-1356,Compuerta de vertedero Las Lajas 1 B,Compuerta,EST-004,2022-07-24,Alta,Activo,Central,581124.22,924846.51
+ACT-1357,Compuerta de toma Río Hondo 1,Compuerta,EST-006,2016-05-15,Alta,Activo,Central,558160.96,938556.87
+ACT-1358,Sensor de nivel de presión Los Higos 2,Sensor de nivel,EST-022,2014-05-13,Media,Activo,Central,558180.43,950569.29
+ACT-1359,Generador principal Río Grande Alto 2,Generador,EST-013,2010-03-21,Media,Activo,Central,549273.93,920630.77
+ACT-1360,Sensor de nivel de boya El Embalse 3,Sensor de nivel,EST-036,2017-10-23,Baja,Activo,Central,581191.08,948878.62
+ACT-1361,Sensor de nivel de presión Quebrada Honda 2,Sensor de nivel,EST-014,2020-12-04,Alta,Activo,Central,558890.76,923446.11
+ACT-1362,Compuerta de toma Quebrada Honda 2 B,Compuerta,EST-014,2014-09-04,Baja,Activo,Central,559043.75,923362.22
+ACT-1363,Tablero eléctrico de distribución Las Lajas 3 B,Tablero eléctrico,EST-028,2010-08-03,Alta,Activo,Central,584158.06,922141.08
+ACT-1364,Tablero eléctrico de control Río Hondo 3 C,Tablero eléctrico,EST-030,2022-11-27,Baja,Activo,Central,558358.22,932133.9
+ACT-1365,Tablero eléctrico auxiliar Quebrada Honda 3,Tablero eléctrico,EST-026,2019-11-01,Media,Activo,Central,562579.78,923712.08
+ACT-1366,Sensor de nivel de boya Los Higos 1 B,Sensor de nivel,EST-010,2015-04-22,Baja,Activo,Central,563464.65,950130.92
+ACT-1367,Válvula de retención Cerro Azul 2 C,Válvula,EST-020,2015-08-10,Alta,Activo,Central,580491.63,937959.17
+ACT-1368,Compuerta de vertedero Río Hondo 2 B,Compuerta,EST-018,2016-05-30,Media,Activo,Central,559273.32,938326.34
+ACT-1369,Sensor de nivel radar Río Hondo 1 B,Sensor de nivel,EST-006,2012-11-04,Baja,Activo,Central,557921.13,938984.43
+ACT-1370,Generador portátil Río Grande Alto 4 B,Generador,EST-037,2007-01-26,Baja,Activo,Central,551645.1,926841.15
+ACT-1371,Generador portátil Los Higos 3 B,Generador,EST-034,2012-03-19,Media,Activo,Central,558837.38,946907.31
+ACT-1372,Generador diésel Río Grande Alto 4,Generador,EST-037,2024-03-15,Media,Activo,Central,551665.03,926932.86
+ACT-1373,Generador principal Río Indio Bajo 2 D,Generador,EST-021,2015-07-17,Baja,Activo,Central,546791.37,948627.32
+ACT-1374,Pluviómetro totalizador Río Chico 2 C,Pluviómetro,EST-015,2008-12-26,Baja,Activo,Central,572166.85,923269.05
+ACT-1375,Generador diésel Los Higos 3 C,Generador,EST-034,2013-11-04,Media,Activo,Central,558983.27,947535.35
+ACT-1376,Generador portátil Río Chico 3 C,Generador,EST-027,2014-08-29,Baja,Activo,Central,572441.13,921859.24
+ACT-1377,Válvula de mariposa Cerro Azul 3 B,Válvula,EST-032,2006-06-06,Media,Activo,Central,585318.19,933917.29
+ACT-1378,Bomba de achique Río Grande Alto 3,Bomba,EST-025,2008-07-03,Media,Activo,Central,549173.01,924059.74
+ACT-1379,Sensor de nivel de boya Río Chico 4 B,Sensor de nivel,EST-039,2024-04-02,Baja,Activo,Central,574062.93,920871.54
+ACT-1380,Bomba de achique Quebrada Honda 4,Bomba,EST-038,2022-08-23,Baja,Activo,Central,585049.63,934107.66
+ACT-1381,Tablero eléctrico de distribución Río Hondo 2 B,Tablero eléctrico,EST-018,2019-11-19,Baja,Activo,Central,559471.8,938223.46
+ACT-1382,Tablero eléctrico de distribución La Pintada 1 C,Tablero eléctrico,EST-007,2021-09-20,Media,Activo,Central,570918.18,933593.31
+ACT-1383,Compuerta de toma La Pintada 1,Compuerta,EST-007,2023-11-20,Media,Activo,Central,571341.87,933850.61
+ACT-1384,Compuerta radial La Pintada 3 B,Compuerta,EST-031,2019-07-09,Alta,Activo,Central,572364.24,936865.97
+ACT-1385,Compuerta de toma Río Grande Alto 1 B,Compuerta,EST-001,2007-09-30,Media,Activo,Central,550346.34,921030.93
+ACT-1386,Pluviómetro de balancín Río Chico 3,Pluviómetro,EST-027,2020-11-11,Baja,Activo,Central,572538.88,921792.71
+ACT-1387,Tablero eléctrico de control El Caño 1,Tablero eléctrico,EST-005,2008-08-15,Baja,Activo,Central,548620.15,936611.43
+ACT-1388,Generador principal Río Indio Bajo 3,Generador,EST-033,2006-11-11,Baja,Activo,Central,546090.98,949366.86
+ACT-1389,Sensor de nivel de boya Río Hondo 2,Sensor de nivel,EST-018,2011-11-19,Media,Activo,Central,559538.1,938123.21
+ACT-1390,Tubería de descarga Río Indio Bajo 2,Tubería,EST-021,2009-11-05,Media,Activo,Central,546902.65,948541.97
+ACT-1391,Tubería de drenaje La Pintada 2 B,Tubería,EST-019,2007-06-26,Alta,Activo,Central,574304.75,931895.73
+ACT-1392,Válvula de compuerta Quebrada Honda 2,Válvula,EST-014,2021-07-27,Media,Activo,Central,559407.97,923434.85
+ACT-1393,Tubería de aducción Cerro Azul 2,Tubería,EST-020,2020-06-03,Baja,Activo,Central,580641.39,937894.81
+ACT-1394,Bomba dosificadora Quebrada Seca 1,Bomba,EST-011,2016-11-16,Baja,Activo,Central,571056.95,946871.37
+ACT-1395,Pluviómetro de balancín El Embalse 2 B,Pluviómetro,EST-024,2009-01-09,Alta,Activo,Central,584489.95,948165.71
+ACT-1396,Bomba sumergible El Embalse 2,Bomba,EST-024,2005-01-21,Alta,Activo,Central,584689.22,948248.06
+ACT-1397,Tablero eléctrico de control Río Hondo 1,Tablero eléctrico,EST-006,2007-02-16,Media,Activo,Central,558117.95,938545.34
+ACT-1398,Válvula de mariposa La Pintada 1 B,Válvula,EST-007,2008-04-22,Media,Activo,Central,571240.01,933948.44
+ACT-1399,Bomba sumergible Río Chico 1,Bomba,EST-003,2007-01-25,Baja,Activo,Central,572385.58,924822.22
+ACT-1400,Pluviómetro automático Quebrada Honda 1,Pluviómetro,EST-002,2008-12-17,Baja,Activo,Central,560313.9,923592.75
+ACT-1401,Sensor de nivel ultrasónico Río Grande Alto 4 B,Sensor de nivel,EST-037,2023-01-20,Media,Activo,Central,551580.5,926430.67
+ACT-1402,Tablero eléctrico de fuerza El Embalse 3 D,Tablero eléctrico,EST-036,2020-12-10,Baja,Activo,Central,581318.13,948919.93
+ACT-1403,Pluviómetro totalizador Río Indio Bajo 3,Pluviómetro,EST-033,2006-03-27,Media,Activo,Central,546526.49,948983.12
+ACT-1404,Tubería de aducción Cerro Azul 1,Tubería,EST-008,2010-02-06,Media,Activo,Central,582938.12,938640.51
+ACT-1405,Tablero eléctrico de distribución Cerro Azul 2,Tablero eléctrico,EST-020,2006-01-25,Baja,Activo,Central,580443.49,938150.68
+ACT-1406,Compuerta deslizante La Pintada 1,Compuerta,EST-007,2022-10-16,Baja,Activo,Central,571301.8,933618.54
+ACT-1407,Tubería de desvío Las Lajas 4,Tubería,EST-040,2015-12-18,Media,Activo,Central,579134.22,925274.54
+ACT-1408,Compuerta radial Río Chico 1,Compuerta,EST-003,2022-10-19,Alta,Activo,Central,572652.07,924967.05
+ACT-1409,Tubería de aducción Río Grande Alto 3,Tubería,EST-025,2023-07-13,Alta,Activo,Central,548927.34,924036.27
+ACT-1410,Válvula de mariposa Quebrada Honda 1,Válvula,EST-002,2011-12-12,Media,Activo,Central,560600.8,923832.71
+ACT-1411,Sensor de nivel de boya Quebrada Seca 2 C,Sensor de nivel,EST-023,2020-09-19,Baja,Activo,Central,570697.93,946222.27
+ACT-1412,Bomba de achique Río Chico 1 B,Bomba,EST-003,2017-05-23,Media,Activo,Central,572713.3,924719.65
+ACT-1413,Tubería de desvío Río Indio Bajo 1,Tubería,EST-009,2015-11-28,Alta,Activo,Central,550254.41,950694.9
+ACT-1414,Pluviómetro automático Las Lajas 3 D,Pluviómetro,EST-028,2006-09-07,Media,Activo,Central,584122.52,922454.45
+ACT-1415,Válvula de alivio Cerro Azul 2,Válvula,EST-020,2022-04-05,Baja,Activo,Central,580633.46,938233.84
+ACT-1416,Bomba dosificadora Quebrada Honda 1,Bomba,EST-002,2008-06-10,Alta,Activo,Central,560294.95,923759.37
+ACT-1417,Compuerta radial Las Lajas 4,Compuerta,EST-040,2020-05-25,Media,Activo,Central,579167.08,925451.96
+ACT-1418,Tubería de desvío Río Chico 2,Tubería,EST-015,2008-08-24,Media,Activo,Central,572099.39,923060.99
+ACT-1419,Tablero eléctrico de distribución Quebrada Honda 4,Tablero eléctrico,EST-038,2018-07-25,Media,Activo,Central,585403.46,934394.09
+ACT-1420,Tablero eléctrico de control Los Higos 3 B,Tablero eléctrico,EST-034,2014-10-03,Baja,Activo,Central,558891.33,947165.3
+ACT-1421,Generador portátil Cerro Azul 3,Generador,EST-032,2016-12-08,Media,Activo,Central,585300.02,934145.45
+ACT-1422,Tablero eléctrico auxiliar Las Lajas 4 D,Tablero eléctrico,EST-040,2023-01-19,Alta,Activo,Central,579567.01,925086.19
+ACT-1423,Tablero eléctrico de fuerza El Caño 1,Tablero eléctrico,EST-005,2022-07-23,Media,Activo,Central,548457.66,936310.1
+ACT-1424,Tubería de aducción Río Indio Bajo 1 B,Tubería,EST-009,2022-04-19,Baja,Activo,Central,550627.72,950539.73
+ACT-1425,Generador portátil Río Chico 3,Generador,EST-027,2010-12-19,Media,Activo,Central,572437.1,921692.05
+ACT-1426,Sensor de nivel ultrasónico El Embalse 2 B,Sensor de nivel,EST-024,2010-03-21,Baja,Activo,Central,584747.64,948006.97
+ACT-1427,Generador diésel Los Higos 2,Generador,EST-022,2016-01-23,Alta,Activo,Central,558654.97,950403.68
+ACT-1428,Pluviómetro totalizador Río Hondo 2,Pluviómetro,EST-018,2024-03-21,Media,Activo,Central,559409.62,938070.73
+ACT-1429,Generador principal Río Indio Bajo 2,Generador,EST-021,2020-01-11,Media,Activo,Central,546596.41,948461.91
+ACT-1430,Pluviómetro de balancín El Caño 1,Pluviómetro,EST-005,2012-07-19,Media,Activo,Central,548244.1,936330.92
+ACT-1431,Válvula de retención Las Lajas 4,Válvula,EST-040,2021-05-02,Media,Activo,Central,579286.48,925450.6
+ACT-1432,Tubería de drenaje Río Hondo 1 B,Tubería,EST-006,2018-08-02,Baja,Activo,Central,558190.36,938738.6
+ACT-1433,Generador portátil Los Higos 3 C,Generador,EST-034,2015-03-31,Media,Activo,Central,558984.91,947153.15
+ACT-1434,Válvula de retención Río Grande Alto 1 B,Válvula,EST-001,2012-09-22,Media,Activo,Central,550458.69,920999.05
+ACT-1435,Sensor de nivel de presión Quebrada Honda 1 C,Sensor de nivel,EST-002,2023-05-02,Media,Activo,Central,560307.76,923681.58
+ACT-1436,Sensor de nivel ultrasónico Río Grande Alto 2,Sensor de nivel,EST-013,2006-05-22,Baja,Activo,Central,548937.76,920915.35
+ACT-1437,Compuerta de vertedero Río Grande Alto 4 C,Compuerta,EST-037,2016-12-06,Media,Activo,Central,551732.07,926892.21
+ACT-1438,Tubería de aducción Río Chico 2 C,Tubería,EST-015,2005-01-30,Media,Activo,Central,571927.87,923241.63
+ACT-1439,Generador principal Río Grande Alto 3,Generador,EST-025,2010-09-11,Alta,Activo,Central,549039.68,923703.79
+ACT-1440,Tubería de aducción Quebrada Honda 1,Tubería,EST-002,2005-02-22,Alta,Activo,Central,560200.35,923788.48
+ACT-1441,Bomba dosificadora Río Grande Alto 2,Bomba,EST-013,2022-08-09,Baja,Activo,Central,549434.94,920453.99
+ACT-1442,Pluviómetro totalizador Río Hondo 3,Pluviómetro,EST-030,2007-11-04,Media,Activo,Central,558246.29,932239.79
+ACT-1443,Sensor de nivel ultrasónico Río Hondo 2 B,Sensor de nivel,EST-018,2022-06-09,Alta,Activo,Central,559537.74,937777.28
+ACT-1444,Bomba de achique Los Higos 1,Bomba,EST-010,2011-09-18,Media,Activo,Central,564016.18,950072.96
+ACT-1445,Compuerta deslizante Río Chico 2,Compuerta,EST-015,2022-11-21,Media,Activo,Central,572180.28,923008.0
+ACT-1446,Generador de respaldo Las Lajas 2 D,Generador,EST-016,2009-02-23,Baja,Activo,Central,583991.37,925909.97
+ACT-1447,Tubería de desvío Los Higos 1 B,Tubería,EST-010,2009-06-29,Media,Activo,Central,563971.38,949798.79
+ACT-1448,Generador principal Quebrada Honda 4,Generador,EST-038,2018-02-17,Media,Activo,Central,585022.16,934448.14
+ACT-1449,Generador principal Las Lajas 4 B,Generador,EST-040,2006-01-11,Media,Activo,Central,579193.36,925397.87
+ACT-1450,Válvula de retención El Caño 2,Válvula,EST-017,2020-04-21,Baja,Activo,Central,551886.12,937148.03
+ACT-1451,Tubería de drenaje La Pintada 2,Tubería,EST-019,2012-07-09,Baja,Activo,Central,574386.77,932002.74
+ACT-1452,Bomba dosificadora Las Lajas 2 B,Bomba,EST-016,2020-11-18,Media,Activo,Central,583513.51,926260.85
+ACT-1453,Tubería de descarga El Caño 1,Tubería,EST-005,2024-07-27,Media,Activo,Central,548458.34,936383.04
+ACT-1454,Compuerta radial Quebrada Honda 3,Compuerta,EST-026,2016-12-09,Baja,Activo,Central,562854.75,923707.09
+ACT-1455,Generador portátil Las Lajas 3 B,Generador,EST-028,2005-07-07,Media,Activo,Central,584028.92,922576.32
+ACT-1456,Válvula de mariposa Quebrada Honda 2,Válvula,EST-014,2016-08-26,Media,Activo,Central,559296.41,923308.8
+ACT-1457,Compuerta radial Quebrada Seca 1 B,Compuerta,EST-011,2009-04-26,Baja,Activo,Central,571146.48,946771.68
+ACT-1458,Generador principal Las Lajas 2,Generador,EST-016,2011-11-13,Media,Activo,Central,583690.03,926096.78
+ACT-1459,Pluviómetro digital Río Hondo 3,Pluviómetro,EST-030,2009-01-26,Baja,Activo,Central,558242.64,931590.93
+ACT-1460,Válvula de retención La Pintada 1,Válvula,EST-007,2013-05-02,Baja,Activo,Central,570936.06,933726.53
+ACT-1461,Tubería de aducción Las Lajas 4,Tubería,EST-040,2011-12-07,Media,Activo,Central,579133.98,925346.37
+ACT-1462,Tubería de aducción Río Grande Alto 3 C,Tubería,EST-025,2021-09-24,Media,Activo,Central,549215.09,923720.16
+ACT-1463,Generador portátil Río Hondo 3 B,Generador,EST-030,2013-01-29,Baja,Activo,Central,558111.01,932150.41
+ACT-1464,Generador diésel Los Higos 3 B,Generador,EST-034,2007-05-04,Media,Activo,Central,559164.86,947315.93
+ACT-1465,Válvula de retención Río Indio Bajo 2,Válvula,EST-021,2015-11-15,Media,Activo,Central,546677.0,948399.53
+ACT-1466,Tubería de drenaje Quebrada Honda 3 B,Tubería,EST-026,2013-10-22,Baja,Activo,Central,562654.83,923403.14
+ACT-1467,Generador portátil Río Indio Bajo 3 C,Generador,EST-033,2009-03-01,Media,Activo,Central,546646.9,949182.59
+ACT-1468,Válvula de retención Quebrada Honda 3 C,Válvula,EST-026,2011-03-02,Baja,Activo,Central,562666.25,923806.91
+ACT-1469,Compuerta radial Río Indio Bajo 1,Compuerta,EST-009,2007-06-04,Media,Activo,Central,550077.84,950720.11
+ACT-1470,Bomba sumergible Río Indio Bajo 1 B,Bomba,EST-009,2022-03-03,Baja,Activo,Central,550408.38,950555.42
+ACT-1471,Tubería de aducción Quebrada Honda 2,Tubería,EST-014,2009-01-24,Media,Activo,Central,559207.21,923411.44
+ACT-1472,Generador de respaldo Los Higos 3,Generador,EST-034,2023-01-22,Media,Activo,Central,558977.96,947127.67
+ACT-1473,Generador principal Río Chico 4 B,Generador,EST-039,2020-11-22,Baja,Activo,Central,573783.87,920778.78
+ACT-1474,Generador principal Cerro Azul 3,Generador,EST-032,2008-12-17,Media,Activo,Central,584957.08,934212.11
+ACT-1475,Sensor de nivel ultrasónico Río Chico 2,Sensor de nivel,EST-015,2023-03-25,Media,Activo,Central,571884.95,922984.96
+ACT-1476,Generador portátil La Pintada 2,Generador,EST-019,2017-07-29,Media,Activo,Central,574173.55,931840.03
+ACT-1477,Bomba de achique El Caño 1 C,Bomba,EST-005,2010-04-18,Media,Activo,Central,548104.86,936248.05
+ACT-1478,Sensor de nivel de boya Río Hondo 1,Sensor de nivel,EST-006,2011-02-02,Alta,Activo,Central,558163.32,938666.16
+ACT-1479,Tubería de aducción Quebrada Seca 1,Tubería,EST-011,2023-12-06,Baja,Activo,Central,571442.18,946925.42
+ACT-1480,Tubería de aducción Quebrada Honda 2 D,Tubería,EST-014,2016-08-10,Media,Activo,Central,559036.31,923292.5
+ACT-1481,Válvula de mariposa Cerro Azul 2,Válvula,EST-020,2010-03-05,Baja,Activo,Central,580643.48,937823.62
+ACT-1482,Sensor de nivel de presión Cerro Azul 1 C,Sensor de nivel,EST-008,2021-06-09,Baja,Activo,Central,582562.06,938206.21
+ACT-1483,Generador diésel La Pintada 3 B,Generador,EST-031,2007-06-20,Media,Activo,Central,572468.67,936786.54
+ACT-1484,Sensor de nivel ultrasónico Río Grande Alto 3 B,Sensor de nivel,EST-025,2013-11-14,Baja,Activo,Central,549169.93,924040.76
+ACT-1485,Sensor de nivel de boya El Embalse 3 C,Sensor de nivel,EST-036,2023-02-09,Media,Activo,Central,581169.27,948889.99
+ACT-1486,Sensor de nivel de boya Las Lajas 2 B,Sensor de nivel,EST-016,2020-02-22,Alta,Activo,Central,583829.21,926128.92
+ACT-1487,Válvula de mariposa La Pintada 2 B,Válvula,EST-019,2007-10-02,Baja,Activo,Central,574503.67,931876.36
+ACT-1488,Tubería de desvío Quebrada Seca 1 B,Tubería,EST-011,2006-03-01,Media,Activo,Central,571018.25,946900.15
+ACT-1489,Válvula de mariposa Las Lajas 2 C,Válvula,EST-016,2012-06-10,Media,Activo,Central,583593.21,926270.12
+ACT-1490,Tablero eléctrico auxiliar Los Higos 3 C,Tablero eléctrico,EST-034,2022-07-09,Media,Activo,Central,559244.35,947300.89
+ACT-1491,Tubería de aducción El Embalse 3,Tubería,EST-036,2020-11-09,Media,Activo,Central,580871.57,948695.99
+ACT-1492,Válvula de compuerta Cerro Azul 2,Válvula,EST-020,2020-11-29,Baja,Activo,Central,580456.22,937904.77
+ACT-1493,Compuerta deslizante Quebrada Seca 3,Compuerta,EST-035,2021-02-05,Media,Activo,Central,569728.11,947504.88
+ACT-1494,Pluviómetro de balancín Cerro Azul 3 B,Pluviómetro,EST-032,2006-10-02,Media,Activo,Central,585362.62,933766.32
+ACT-1495,Tablero eléctrico de control Los Higos 2,Tablero eléctrico,EST-022,2005-05-16,Media,Activo,Central,558201.56,950487.95
+ACT-1496,Sensor de nivel ultrasónico El Embalse 2,Sensor de nivel,EST-024,2011-12-28,Media,Activo,Central,585007.72,948274.66
+ACT-1497,Válvula de mariposa Quebrada Seca 1,Válvula,EST-011,2019-02-01,Baja,Activo,Central,571225.77,947076.47
+ACT-1498,Generador de respaldo Río Grande Alto 3 B,Generador,EST-025,2018-08-19,Baja,Activo,Central,548744.22,924040.52
+ACT-1499,Pluviómetro digital Las Lajas 3,Pluviómetro,EST-028,2013-06-01,Baja,Activo,Central,583834.17,922247.4
+ACT-1500,Válvula de retención Río Grande Alto 3 B,Válvula,EST-025,2015-12-18,Baja,Activo,Central,549406.83,923792.26

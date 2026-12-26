@@ -1,0 +1,41 @@
+estacion_id,nombre,tipo,elevacion_m,activa,x,y
+EST-001,Estación Río Grande Alto 1,Hidrométrica,423.2,1,550332.82,921146.22
+EST-002,Estación Quebrada Honda 1,Meteorológica,315.4,1,560266.22,923797.87
+EST-003,Estación Río Chico 1,Pluviométrica,186.4,1,572671.77,924930.99
+EST-004,Estación Las Lajas 1,Hidrométrica,346.5,1,581295.18,924835.08
+EST-005,Estación El Caño 1,Meteorológica,778.8,1,548425.98,936391.64
+EST-006,Estación Río Hondo 1,Pluviométrica,588.1,1,558082.01,938671.22
+EST-007,Estación La Pintada 1,Hidrométrica,486.6,1,571144.31,933721.48
+EST-008,Estación Cerro Azul 1,Meteorológica,189.0,1,582662.14,938547.09
+EST-009,Estación Río Indio Bajo 1,Pluviométrica,432.4,1,550326.04,950434.7
+EST-010,Estación Los Higos 1,Hidrométrica,96.5,1,563767.42,949998.71
+EST-011,Estación Quebrada Seca 1,Meteorológica,271.3,1,571211.27,946949.16
+EST-012,Estación El Embalse 1,Pluviométrica,793.8,1,580186.07,948564.95
+EST-013,Estación Río Grande Alto 2,Hidrométrica,516.4,1,549211.47,920634.5
+EST-014,Estación Quebrada Honda 2,Meteorológica,689.1,1,559246.62,923402.88
+EST-015,Estación Río Chico 2,Pluviométrica,631.4,1,572211.34,922994.53
+EST-016,Estación Las Lajas 2,Hidrométrica,413.3,1,583764.04,926022.92
+EST-017,Estación El Caño 2,Meteorológica,70.6,1,551727.44,937353.16
+EST-018,Estación Río Hondo 2,Pluviométrica,622.0,1,559425.06,938122.15
+EST-019,Estación La Pintada 2,Hidrométrica,233.4,1,574301.16,931944.01
+EST-020,Estación Cerro Azul 2,Meteorológica,441.3,1,580629.37,937935.66
+EST-021,Estación Río Indio Bajo 2,Pluviométrica,725.7,1,546727.69,948504.31
+EST-022,Estación Los Higos 2,Hidrométrica,300.7,1,558448.43,950333.52
+EST-023,Estación Quebrada Seca 2,Meteorológica,603.8,1,570721.38,946261.86
+EST-024,Estación El Embalse 2,Pluviométrica,814.7,1,584675.07,948148.26
+EST-025,Estación Río Grande Alto 3,Hidrométrica,42.4,1,549103.97,923884.31
+EST-026,Estación Quebrada Honda 3,Meteorológica,622.7,1,562724.74,923753.82
+EST-027,Estación Río Chico 3,Pluviométrica,421.5,1,572474.3,921727.61
+EST-028,Estación Las Lajas 3,Hidrométrica,782.1,1,583973.75,922460.64
+EST-029,Estación El Caño 3,Meteorológica,513.3,1,547192.94,938600.86
+EST-030,Estación Río Hondo 3,Pluviométrica,362.6,0,558162.46,931949.9
+EST-031,Estación La Pintada 3,Hidrométrica,461.4,1,572295.01,936858.14
+EST-032,Estación Cerro Azul 3,Meteorológica,144.1,1,585154.0,934056.33
+EST-033,Estación Río Indio Bajo 3,Pluviométrica,761.5,1,546321.15,949049.58
+EST-034,Estación Los Higos 3,Hidrométrica,696.6,1,559028.69,947243.52
+EST-035,Estación Quebrada Seca 3,Meteorológica,763.4,1,569596.25,947721.06
+EST-036,Estación El Embalse 3,Pluviométrica,771.7,1,581123.35,948847.57
+EST-037,Estación Río Grande Alto 4,Hidrométrica,341.6,1,551646.89,926789.72
+EST-038,Estación Quebrada Honda 4,Meteorológica,339.6,1,585200.08,934352.29
+EST-039,Estación Río Chico 4,Pluviométrica,107.5,1,574044.96,920505.68
+EST-040,Estación Las Lajas 4,Hidrométrica,207.3,1,579283.11,925352.88

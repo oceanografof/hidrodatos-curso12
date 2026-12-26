@@ -1,0 +1,2303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventario region="Oeste" sistema="SIGMA-Oeste v3.2" exportado="2026-11-30">
+  <activo>
+    <codigo>BOM-6133</codigo>
+    <nombre>PLUVIOMETRO TOTALIZADOR RIO HONDO 3</nombre>
+    <tipo>PLUV.</tipo>
+    <fecha_instalacion>02/03/2011</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.431635</latitud>
+    <longitud>-80.472065</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6028</codigo>
+    <nombre>SENSOR DE NIVEL DE PRESION RIO GRANDE ALTO 1 NUEVA</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>2022-08</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.330226</latitud>
+    <longitud>-80.544980</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5076</codigo>
+    <nombre>BOMBA SUMERGIBLE RIO GRANDE ALTO 4 (REG. OESTE)</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>24/07/2013</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.381193</latitud>
+    <longitud>-80.532506</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6083</codigo>
+    <nombre>TUBERIA DE DESCARGA QUEBRADA HONDA 3 NUEVA</nombre>
+    <tipo>TUB. ACERO</tipo>
+    <fecha_instalacion>27/06/2019</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.359246</latitud>
+    <longitud>-80.431541</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0016</codigo>
+    <nombre>VÁLVULA DE ALIVIO QUEBRADA HONDA 2</nombre>
+    <tipo>VALV.</tipo>
+    <fecha_instalacion>11/02/2006</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.350367</latitud>
+    <longitud>-80.460257</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5073</codigo>
+    <nombre>COMPUERTA VERTEDERO R. GRANDE ALTO 4 C OESTE</nombre>
+    <tipo>COMPTA</tipo>
+    <fecha_instalacion>06/12/2016</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.384960</latitud>
+    <longitud>-80.530192</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6054</codigo>
+    <nombre>SENSOR DE NIVEL RADAR QUEBRADA HONDA 3</nombre>
+    <tipo/>
+    <fecha_instalacion>10/07/2017</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.357518</latitud>
+    <longitud>-80.429824</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1275</codigo>
+    <nombre>GENERADOR DIÉSEL QUEBRADA HONDA 1 B</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>06/11/2010</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.355072</latitud>
+    <longitud>-80.451045</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6040</codigo>
+    <nombre>TUBERIA DE DESCARGA QUEBRADA HONDA 2</nombre>
+    <tipo>TUB. ACERO</tipo>
+    <fecha_instalacion>07/09/2024</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.353683</latitud>
+    <longitud>-80.462467</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6134</codigo>
+    <nombre>COMPUERTA RADIAL RIO GRANDE ALTO 4</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>22/05/2019</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.384992</latitud>
+    <longitud>-80.529571</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6130</codigo>
+    <nombre>PLUVIOMETRO DE BALANCIN QUEBRADA HONDA 3</nombre>
+    <tipo>PLUV.</tipo>
+    <fecha_instalacion>05/07/2014</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.355849</latitud>
+    <longitud>-80.429916</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5070</codigo>
+    <nombre>VALVULA MARIPOSA QUEBRADA HONDA 3</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>2007-11-03</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.353899</latitud>
+    <longitud>-80.429603</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6113</codigo>
+    <nombre>VALVULA DE RETENCION QUEBRADA HONDA 2 OESTE</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>09/04/2019</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.353851</latitud>
+    <longitud>-80.459418</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6056</codigo>
+    <nombre>VALVULA DE ALIVIO EL CANO 2 OESTE</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>2012-02</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.478429</latitud>
+    <longitud>-80.530323</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6095</codigo>
+    <nombre>BOMBA SUMERGIBLE LOS HIGOS 1</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>2022-04-22</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.593245</latitud>
+    <longitud>-80.423516</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5086</codigo>
+    <nombre>BOMBA DOSIFICADORA RIO GRANDE ALTO 4 B OESTE</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>2009-11-25</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.384056</latitud>
+    <longitud>-80.531272</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1459</codigo>
+    <nombre>PLUVIOMETRO DIGITAL RIO HONDO 3</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>26/01/2009</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.427462</latitud>
+    <longitud>-80.471123</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6104</codigo>
+    <nombre>BOMBA SUMERGIBLE EL CANO 2 OESTE</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>2007-05-01</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.478784</latitud>
+    <longitud>-80.530036</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6043</codigo>
+    <nombre>TABLERO ELECTRICO DE FUERZA RIO GRANDE ALTO 3 II</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>09/08/2005</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.356616</latitud>
+    <longitud>-80.552412</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6073</codigo>
+    <nombre>TABLERO ELECTRICO DE CONTROL EL CANO 3</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>23/08/2022</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.491250</latitud>
+    <longitud>-80.570541</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1122</codigo>
+    <nombre>GENERADOR DE RESPALDO QUEBRADA HONDA 3 B</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>2011-06-28</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.356750</latitud>
+    <longitud>-80.427276</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5051</codigo>
+    <nombre>BOMBA DOSIFICADORA R. INDIO BAJO 2</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>20/09/2005</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.580357</latitud>
+    <longitud>-80.576966</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0454</codigo>
+    <nombre>BOMBA DE ACHIQUE EL CAÑO 1</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>03/03/2005</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.471228</latitud>
+    <longitud>-80.559664</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5057</codigo>
+    <nombre>GENERADOR DIESEL R. GRANDE ALTO 1</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>2006-06-04</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.333047</latitud>
+    <longitud>-80.542349</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5084</codigo>
+    <nombre>VALVULA DE COMPUERTA LOS HIGOS 1 B (REG. OESTE)</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>17/01/2015</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.594816</latitud>
+    <longitud>-80.420694</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1401</codigo>
+    <nombre>SENSOR DE NIVEL ULTRASONICO RIO GRANDE ALTO 4 B</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>2023-01</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.380778</latitud>
+    <longitud>-80.531556</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5082</codigo>
+    <nombre>COMPUERTA DE TOMA QUEBRADA HONDA 2 B (REG. OESTE)</nombre>
+    <tipo>COMPTA</tipo>
+    <fecha_instalacion>2014-09-04</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.352692</latitud>
+    <longitud>-80.463568</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6115</codigo>
+    <nombre>BOMBA CENTRIFUGA RIO GRANDE ALTO 2 NUEVA</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>19/01/2015</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.328525</latitud>
+    <longitud>-80.554725</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1015</codigo>
+    <nombre>TABLERO ELÉCTRICO DE CONTROL RÍO GRANDE ALTO 2</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>05/07/2014</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.328285</latitud>
+    <longitud>-80.551919</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6123</codigo>
+    <nombre>BOMBA DE ACHIQUE LOS HIGOS 3</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>2024-03-26</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.567973</latitud>
+    <longitud>-80.461396</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6061</codigo>
+    <nombre>TUBERIA DE ADUCCION RIO GRANDE ALTO 4 OESTE</nombre>
+    <tipo>TUB. ACERO</tipo>
+    <fecha_instalacion>28/08/2010</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.382873</latitud>
+    <longitud>-80.529881</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1381</codigo>
+    <nombre>TABLERO ELÉCTRICO DE DISTRIBUCIÓN RÍO HONDO 2 B</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>19/11/2019</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.487273</latitud>
+    <longitud>-80.459806</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6045</codigo>
+    <nombre>PLUVIOMETRO DIGITAL LOS HIGOS 3 OESTE</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>24/02/2004</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.570635</latitud>
+    <longitud>-80.463231</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6101</codigo>
+    <nombre>GENERADOR DIESEL RIO HONDO 3 NUEVA</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>2023-02</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.431582</latitud>
+    <longitud>-80.473364</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6116</codigo>
+    <nombre>SENSOR DE NIVEL DE BOYA RIO INDIO BAJO 2</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>2008-03-15</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.582574</latitud>
+    <longitud>-80.573998</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5080</codigo>
+    <nombre>SENSOR DE NIVEL RADAR QUEBRADA HONDA 1 (REG. OESTE)</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>2016-03</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.355951</latitud>
+    <longitud>-80.450640</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6002</codigo>
+    <nombre>COMPUERTA DESLIZANTE LOS HIGOS 3</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>01/07/2014</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.567171</latitud>
+    <longitud>-80.466396</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6095</codigo>
+    <nombre>BOMBA SUMERGIBLE LOS HIGOS 1</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>2022-04-22</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.593245</latitud>
+    <longitud>-80.423516</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6053</codigo>
+    <nombre>VALVULA DE COMPUERTA LOS HIGOS 1</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>09/10/2024</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.594864</latitud>
+    <longitud>-80.419525</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0812</codigo>
+    <nombre>BOMBA CENTRIFUGA LOS HIGOS 3</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>27/08/2008</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.571074</latitud>
+    <longitud>-80.465150</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6127</codigo>
+    <nombre>VALVULA DE ALIVIO RIO HONDO 2</nombre>
+    <tipo>VALV.</tipo>
+    <fecha_instalacion>28/05/2017</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.488120</latitud>
+    <longitud>-80.458231</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1141</codigo>
+    <nombre>COMPUERTA DESLIZANTE QUEBRADA HONDA 3</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>13/12/2009</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.357942</latitud>
+    <longitud>-80.430836</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5069</codigo>
+    <nombre>SENSOR NIVEL PRESION RIO HONDO 1</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>2009-08</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.492080</latitud>
+    <longitud>-80.470079</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0747</codigo>
+    <nombre>GENERADOR PRINCIPAL RIO GRANDE ALTO 3 B</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>2019-11-24</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.357590</latitud>
+    <longitud>-80.552908</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5085</codigo>
+    <nombre>SENSOR DE NIVEL RADAR RIO HONDO 1 (REG. OESTE)</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>2019-09</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.492399</latitud>
+    <longitud>-80.471879</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5067</codigo>
+    <nombre>TABLERO ELECTRICO CONTROL RIO GRANDE ALTO 4 B</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>18/12/2011</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.380594</latitud>
+    <longitud>-80.530278</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6093</codigo>
+    <nombre>GENERADOR PORTATIL RIO HONDO 3 OESTE</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>2021-09</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.431109</latitud>
+    <longitud>-80.471600</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0275</codigo>
+    <nombre>TABLERO ELECTRICO DE DISTRIBUCION RIO INDIO BAJO 3</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>01/12/2015</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.583344</latitud>
+    <longitud>-80.580079</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5087</codigo>
+    <nombre>TABLERO ELECTRICO DE CONTROL RIO GRANDE ALTO 3 (REG. OESTE)</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>2017-05-02</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.359273</latitud>
+    <longitud>-80.552229</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6017</codigo>
+    <nombre>GENERADOR DE RESPALDO RIO HONDO 2 OESTE</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>2019-04-10</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.484430</latitud>
+    <longitud>-80.459468</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6109</codigo>
+    <nombre>TABLERO ELECTRICO DE CONTROL LOS HIGOS 1</nombre>
+    <tipo/>
+    <fecha_instalacion>2006-07-20</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.593511</latitud>
+    <longitud>-80.419852</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6059</codigo>
+    <nombre>PLUVIOMETRO DIGITAL RIO GRANDE ALTO 4 II</nombre>
+    <tipo>PLUV.</tipo>
+    <fecha_instalacion>05/02/2007</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.381423</latitud>
+    <longitud>-80.531168</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1148</codigo>
+    <nombre>BOMBA CENTRÍFUGA RÍO INDIO BAJO 2</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>2006-03-06</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.580938</latitud>
+    <longitud>-80.573367</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5071</codigo>
+    <nombre>BOMBA -SUMERGIBLE LOS HIGOS 1</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>28/07/2018</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.590851</latitud>
+    <longitud>-80.419493</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0856</codigo>
+    <nombre>COMPUERTA RADIAL RIO INDIO BAJO 2</nombre>
+    <tipo>COMPTA</tipo>
+    <fecha_instalacion>2016-02-14</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.577988</latitud>
+    <longitud>-80.575395</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6037</codigo>
+    <nombre>TABLERO ELECTRICO DE FUERZA QUEBRADA HONDA 2 OESTE</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>25/01/2018</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.354198</latitud>
+    <longitud>-80.462660</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1218</codigo>
+    <nombre>PLUVIÓMETRO TOTALIZADOR RÍO INDIO BAJO 2</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>2020-07</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.580842</latitud>
+    <longitud>-80.576589</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5079</codigo>
+    <nombre>VALVULA RETENCION R. INDIO BAJO 2 OESTE</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>2015-11-15</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.579711</latitud>
+    <longitud>-80.575772</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6023</codigo>
+    <nombre>SENSOR DE NIVEL ULTRASONICO QUEBRADA HONDA 1</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>25/10/2024</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.356441</latitud>
+    <longitud>-80.453784</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0116</codigo>
+    <nombre>COMPUERTA DESLIZANTE QUEBRADA HONDA 2</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>05/02/2021</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.352819</latitud>
+    <longitud>-80.461774</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6096</codigo>
+    <nombre>PLUVIOMETRO DIGITAL RIO GRANDE ALTO 3</nombre>
+    <tipo>PLUV.</tipo>
+    <fecha_instalacion>25/09/2016</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.357044</latitud>
+    <longitud>-80.554854</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6025</codigo>
+    <nombre>VALVULA DE RETENCION EL CANO 3 OESTE</nombre>
+    <tipo>VALV.</tipo>
+    <fecha_instalacion>2024-04-20</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.491377</latitud>
+    <longitud>-80.568368</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0273</codigo>
+    <nombre>TUBERIA DE ADUCCION RIO HONDO 2</nombre>
+    <tipo>TUB. ACERO</tipo>
+    <fecha_instalacion>26/12/2020</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.486493</latitud>
+    <longitud>-80.457626</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6013</codigo>
+    <nombre>TABLERO ELECTRICO DE DISTRIBUCION EL CANO 3 II</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>2004-01-08</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.490383</latitud>
+    <longitud>-80.570939</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6094</codigo>
+    <nombre>VALVULA DE COMPUERTA RIO GRANDE ALTO 1</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>2016-09</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.333172</latitud>
+    <longitud>-80.540791</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6129</codigo>
+    <nombre>TUBERIA DE ADUCCION RIO GRANDE ALTO 2 II</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>18/05/2020</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.329107</latitud>
+    <longitud>-80.553375</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5055</codigo>
+    <nombre>TABLERO ELECTRICO DE CONTROL R. HONDO 1 B</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>17/01/2008</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.494289</latitud>
+    <longitud>-80.474074</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5089</codigo>
+    <nombre>TUBERIA DE ADUCCION LOS HIGOS 2 OESTE</nombre>
+    <tipo>TUB. ACERO</tipo>
+    <fecha_instalacion>06/05/2010</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.594756</latitud>
+    <longitud>-80.468505</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6124</codigo>
+    <nombre>GENERADOR DIESEL EL CANO 3</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>09/05/2014</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.490655</latitud>
+    <longitud>-80.571317</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6021</codigo>
+    <nombre>GENERADOR PRINCIPAL LOS HIGOS 3</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>14/03/2015</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.570364</latitud>
+    <longitud>-80.463080</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6031</codigo>
+    <nombre>GENERADOR PRINCIPAL QUEBRADA HONDA 1</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>14/10/2024</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.356265</latitud>
+    <longitud>-80.452162</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0471</codigo>
+    <nombre>BOMBA CENTRIFUGA RIO GRANDE ALTO 3 B</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>2015-08-30</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.356509</latitud>
+    <longitud>-80.554880</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0529</codigo>
+    <nombre>SENSOR DE NIVEL RADAR QUEBRADA HONDA 3 C</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>13/10/2014</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.355192</latitud>
+    <longitud>-80.428895</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6048</codigo>
+    <nombre>VALVULA DE RETENCION RIO HONDO 1 NUEVA</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>18/04/2025</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.491095</latitud>
+    <longitud>-80.471008</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6016</codigo>
+    <nombre>VALVULA DE COMPUERTA LOS HIGOS 2</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>24/02/2010</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.594400</latitud>
+    <longitud>-80.466292</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6068</codigo>
+    <nombre>PLUVIOMETRO DIGITAL RIO GRANDE ALTO 2</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>2020-06-24</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.329855</latitud>
+    <longitud>-80.555647</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6119</codigo>
+    <nombre>VALVULA DE RETENCION RIO GRANDE ALTO 1</nombre>
+    <tipo>VALV.</tipo>
+    <fecha_instalacion>2014-08-24</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.334697</latitud>
+    <longitud>-80.544318</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6067</codigo>
+    <nombre>SENSOR DE NIVEL RADAR RIO GRANDE ALTO 2 II</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>09/03/2019</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.327833</latitud>
+    <longitud>-80.550663</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6107</codigo>
+    <nombre>GENERADOR PORTATIL RIO INDIO BAJO 1 II</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>2003-06-16</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.596482</latitud>
+    <longitud>-80.542724</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5063</codigo>
+    <nombre>GENERADOR DE RESPALDO R. GRANDE ALTO 1</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>12/03/2018</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.333970</latitud>
+    <longitud>-80.542705</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6046</codigo>
+    <nombre>VALVULA DE MARIPOSA QUEBRADA HONDA 2 NUEVA</nombre>
+    <tipo>VALV.</tipo>
+    <fecha_instalacion>2023-02</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.354516</latitud>
+    <longitud>-80.460655</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5058</codigo>
+    <nombre>GENERADOR DIESEL R. INDIO BAJO 2</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>2011-11</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.582874</latitud>
+    <longitud>-80.572684</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5059</codigo>
+    <nombre>VALVULA COMPUERTA LOS HIGOS 1</nombre>
+    <tipo>VALV.</tipo>
+    <fecha_instalacion>23/10/2005</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.591513</latitud>
+    <longitud>-80.420044</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0583</codigo>
+    <nombre>COMPUERTA RADIAL RÍO INDIO BAJO 3 B</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>01/10/2012</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.585614</latitud>
+    <longitud>-80.579650</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5083</codigo>
+    <nombre>TUBERIA DE DESVIO EL CANO 3 - OESTE</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>28/04/2022</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.492337</latitud>
+    <longitud>-80.572801</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6110</codigo>
+    <nombre>SENSOR DE NIVEL RADAR RIO GRANDE ALTO 3 NUEVA</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>15/04/2008</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.358888</latitud>
+    <longitud>-80.554138</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6047</codigo>
+    <nombre>TABLERO ELECTRICO AUXILIAR RIO HONDO 3 OESTE</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>2020-11-17</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.430522</latitud>
+    <longitud>-80.470868</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6012</codigo>
+    <nombre>VALVULA DE COMPUERTA QUEBRADA HONDA 2 II</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>2021-07-19</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.350709</latitud>
+    <longitud>-80.464368</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6072</codigo>
+    <nombre>PLUVIOMETRO DE BALANCIN RIO GRANDE ALTO 3</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>17/05/2013</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.357924</latitud>
+    <longitud>-80.554820</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5090</codigo>
+    <nombre>GENERADOR PORTATIL RIO HONDO 1 OESTE</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>15/02/2016</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.491194</latitud>
+    <longitud>-80.469237</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6006</codigo>
+    <nombre>SENSOR DE NIVEL DE PRESION RIO HONDO 2 NUEVA</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>01/09/2024</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.486249</latitud>
+    <longitud>-80.460222</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6005</codigo>
+    <nombre>TUBERIA DE DRENAJE RIO GRANDE ALTO 2</nombre>
+    <tipo>TUB. ACERO</tipo>
+    <fecha_instalacion>2023-03-01</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.331355</latitud>
+    <longitud>-80.552131</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6080</codigo>
+    <nombre>PLUVIOMETRO TOTALIZADOR LOS HIGOS 1</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>27/08/2011</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.594187</latitud>
+    <longitud>-80.422836</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6039</codigo>
+    <nombre>GENERADOR DE RESPALDO QUEBRADA HONDA 3 NUEVA</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>27/03/2012</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.355718</latitud>
+    <longitud>-80.427780</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6131</codigo>
+    <nombre>VALVULA DE MARIPOSA RIO HONDO 3 II</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>2024-06-15</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.430725</latitud>
+    <longitud>-80.473277</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6087</codigo>
+    <nombre>PLUVIOMETRO DIGITAL RIO INDIO BAJO 2</nombre>
+    <tipo/>
+    <fecha_instalacion>02/10/2006</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.582882</latitud>
+    <longitud>-80.574235</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0706</codigo>
+    <nombre>SENSOR DE NIVEL ULTRASÓNICO RÍO GRANDE ALTO 1 C</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>2011-10-01</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.334924</latitud>
+    <longitud>-80.543196</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6058</codigo>
+    <nombre>BOMBA DOSIFICADORA EL CANO 1 NUEVA</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>2022-09</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.470715</latitud>
+    <longitud>-80.559135</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5065</codigo>
+    <nombre>PLUVIOMETRO BALANCIN EL CANO 3 B</nombre>
+    <tipo>PLUV.</tipo>
+    <fecha_instalacion>04/10/2011</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.488031</latitud>
+    <longitud>-80.571755</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0725</codigo>
+    <nombre>COMPUERTA DE VERTEDERO RIO HONDO 2 C</nombre>
+    <tipo>COMPTA</tipo>
+    <fecha_instalacion>2005-10-24</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.486802</latitud>
+    <longitud>-80.461114</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1037</codigo>
+    <nombre>SENSOR DE NIVEL RADAR QUEBRADA HONDA 3 B</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>23/06/2006</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.357378</latitud>
+    <longitud>-80.428678</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0674</codigo>
+    <nombre>TABLERO ELÉCTRICO AUXILIAR EL CAÑO 3</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>2018-10-18</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.488891</latitud>
+    <longitud>-80.571713</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5062</codigo>
+    <nombre>GENERADOR -PORTATIL EL CANO 1</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>27/09/2007</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.468675</latitud>
+    <longitud>-80.561263</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0713</codigo>
+    <nombre>VALVULA DE COMPUERTA RIO HONDO 3 C</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>11/12/2018</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.430984</latitud>
+    <longitud>-80.474867</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0873</codigo>
+    <nombre>SENSOR DE NIVEL DE BOYA QUEBRADA HONDA 3 C</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>2016-12</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.354777</latitud>
+    <longitud>-80.433568</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5054</codigo>
+    <nombre>TUBERIA DESCARGA RIO INDIO BAJO 1</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>2006-04-02</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.598692</latitud>
+    <longitud>-80.541856</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0594</codigo>
+    <nombre>COMPUERTA DESLIZANTE RÍO GRANDE ALTO 3</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>2008-04-28</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.355724</latitud>
+    <longitud>-80.555274</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6064</codigo>
+    <nombre>VALVULA DE COMPUERTA EL CANO 2 II</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>2020-02-01</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.480207</latitud>
+    <longitud>-80.530316</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0972</codigo>
+    <nombre>VÁLVULA DE MARIPOSA QUEBRADA HONDA 3 C</nombre>
+    <tipo>VALV.</tipo>
+    <fecha_instalacion>2023-10</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.357248</latitud>
+    <longitud>-80.428335</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6100</codigo>
+    <nombre>COMPUERTA DESLIZANTE RIO GRANDE ALTO 1</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>2025-08-23</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.330854</latitud>
+    <longitud>-80.541549</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6088</codigo>
+    <nombre>TABLERO ELECTRICO AUXILIAR EL CANO 3</nombre>
+    <tipo/>
+    <fecha_instalacion>04/07/2020</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.490170</latitud>
+    <longitud>-80.571546</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1317</codigo>
+    <nombre>PLUVIÓMETRO AUTOMÁTICO RÍO GRANDE ALTO 4 B</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>07/06/2020</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.386704</latitud>
+    <longitud>-80.531005</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6008</codigo>
+    <nombre>GENERADOR DE RESPALDO RIO HONDO 1</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>18/11/2019</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.492647</latitud>
+    <longitud>-80.471891</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6032</codigo>
+    <nombre>BOMBA SUMERGIBLE LOS HIGOS 3 OESTE</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>2003-09-16</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.567233</latitud>
+    <longitud>-80.462087</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6070</codigo>
+    <nombre>VALVULA DE RETENCION LOS HIGOS 3</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>12/06/2023</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.571535</latitud>
+    <longitud>-80.461987</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6057</codigo>
+    <nombre>SENSOR DE NIVEL DE PRESION EL CANO 3 II</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>2010-10-23</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.488706</latitud>
+    <longitud>-80.572096</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6106</codigo>
+    <nombre>VALVULA DE RETENCION RIO GRANDE ALTO 2 OESTE</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>2010-07-04</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.330294</latitud>
+    <longitud>-80.553689</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6050</codigo>
+    <nombre>GENERADOR DE RESPALDO RIO GRANDE ALTO 4 OESTE</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>10/08/2018</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.381539</latitud>
+    <longitud>-80.528876</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5074</codigo>
+    <nombre>VALVULA RETENCION R. GRANDE ALTO 2 OESTE</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>07/06/2022</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.327903</latitud>
+    <longitud>-80.552922</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5056</codigo>
+    <nombre>BOMBA ACHIQUE LOS HIGOS 2</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>2018-03-09</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.597298</latitud>
+    <longitud>-80.468507</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6036</codigo>
+    <nombre>COMPUERTA RADIAL RIO INDIO BAJO 2 NUEVA</nombre>
+    <tipo>COMPTA</tipo>
+    <fecha_instalacion>2006-01</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.582381</latitud>
+    <longitud>-80.575706</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0999</codigo>
+    <nombre>TABLERO ELECTRICO AUXILIAR RIO GRANDE ALTO 1</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>27/02/2012</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.330799</latitud>
+    <longitud>-80.542046</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6126</codigo>
+    <nombre>VALVULA DE RETENCION RIO INDIO BAJO 2 OESTE</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>01/07/2024</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.583136</latitud>
+    <longitud>-80.574934</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6102</codigo>
+    <nombre>TABLERO ELECTRICO DE DISTRIBUCION RIO GRANDE ALTO 4 NUEVA</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>24/11/2016</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.381498</latitud>
+    <longitud>-80.530119</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6085</codigo>
+    <nombre>COMPUERTA DE TOMA QUEBRADA HONDA 2</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>17/01/2013</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.353680</latitud>
+    <longitud>-80.462023</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6015</codigo>
+    <nombre>TABLERO ELECTRICO DE CONTROL QUEBRADA HONDA 3 OESTE</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>21/08/2008</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.355662</latitud>
+    <longitud>-80.432036</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6074</codigo>
+    <nombre>SENSOR DE NIVEL ULTRASONICO RIO HONDO 1 II</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>2025-08</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.490157</latitud>
+    <longitud>-80.472592</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6044</codigo>
+    <nombre>SENSOR DE NIVEL DE BOYA EL CANO 2 II</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>18/09/2023</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.478893</latitud>
+    <longitud>-80.530166</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6075</codigo>
+    <nombre>BOMBA CENTRIFUGA QUEBRADA HONDA 2 OESTE</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>2014-12</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.350799</latitud>
+    <longitud>-80.461958</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5050</codigo>
+    <nombre>COMPUERTA TOMA LOS HIGOS 3 B</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>2007-02-12</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.570372</latitud>
+    <longitud>-80.461236</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6099</codigo>
+    <nombre>SENSOR DE NIVEL RADAR EL CANO 3 II</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>2007-08</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.490857</latitud>
+    <longitud>-80.574266</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6120</codigo>
+    <nombre>SENSOR DE NIVEL DE BOYA EL CANO 3 II</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>2006-03-16</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.490797</latitud>
+    <longitud>-80.573283</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6108</codigo>
+    <nombre>PLUVIOMETRO TOTALIZADOR QUEBRADA HONDA 2 II</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>2006-04-04</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.354254</latitud>
+    <longitud>-80.461678</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6065</codigo>
+    <nombre>GENERADOR DIESEL LOS HIGOS 2 II</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>25/07/2010</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.596180</latitud>
+    <longitud>-80.468840</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0561</codigo>
+    <nombre>VALVULA DE MARIPOSA EL CANO 1</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>2023-12-14</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.470594</latitud>
+    <longitud>-80.562920</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6029</codigo>
+    <nombre>COMPUERTA DE TOMA LOS HIGOS 3 II</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>2006-01-02</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.566966</latitud>
+    <longitud>-80.462458</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6081</codigo>
+    <nombre>TABLERO ELECTRICO DE CONTROL QUEBRADA HONDA 1</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>26/09/2003</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.358175</latitud>
+    <longitud>-80.449422</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0917</codigo>
+    <nombre>VALVULA DE COMPUERTA RIO GRANDE ALTO 2</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>2006-02</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.326885</latitud>
+    <longitud>-80.555614</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5081</codigo>
+    <nombre>TABLERO ELECTRICO AUXILIAR LOS HIGOS 1 (REG. OESTE)</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>01/02/2020</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.593705</latitud>
+    <longitud>-80.420090</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6033</codigo>
+    <nombre>TABLERO ELECTRICO DE DISTRIBUCION RIO INDIO BAJO 1 NUEVA</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>25/01/2011</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.597393</latitud>
+    <longitud>-80.542002</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0194</codigo>
+    <nombre>PLUVIOMETRO DIGITAL RIO INDIO BAJO 2</nombre>
+    <tipo>PLUV.</tipo>
+    <fecha_instalacion>2019-04-16</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.579822</latitud>
+    <longitud>-80.577842</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6003</codigo>
+    <nombre>BOMBA SUMERGIBLE RIO GRANDE ALTO 4 NUEVA</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>2006-09-03</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.385232</latitud>
+    <longitud>-80.528846</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0219</codigo>
+    <nombre>VÁLVULA DE ALIVIO LOS HIGOS 2</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>23/01/2017</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.596538</latitud>
+    <longitud>-80.470709</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5066</codigo>
+    <nombre>BOMBA -SUMERGIBLE LOS HIGOS 2</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>01/07/2008</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.596760</latitud>
+    <longitud>-80.465325</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5088</codigo>
+    <nombre>SENSOR DE NIVEL DE BOYA QUEBRADA HONDA 1 (REG. OESTE)</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>14/03/2011</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.359652</latitud>
+    <longitud>-80.454649</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6004</codigo>
+    <nombre>GENERADOR PORTATIL QUEBRADA HONDA 1 OESTE</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>24/08/2017</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.355654</latitud>
+    <longitud>-80.451707</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6026</codigo>
+    <nombre>GENERADOR PRINCIPAL LOS HIGOS 2 OESTE</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>17/08/2019</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.596875</latitud>
+    <longitud>-80.468487</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6091</codigo>
+    <nombre>BOMBA SUMERGIBLE LOS HIGOS 1</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>23/08/2024</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.595756</latitud>
+    <longitud>-80.420158</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5089</codigo>
+    <nombre>TUBERIA DE ADUCCION LOS HIGOS 2 OESTE</nombre>
+    <tipo>TUB. ACERO</tipo>
+    <fecha_instalacion>06/05/2010</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.594756</latitud>
+    <longitud>-80.468505</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5053</codigo>
+    <nombre>TABLERO ELECTRICO DE CONTROL R. HONDO 3 B</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>2023-09-28</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.430887</latitud>
+    <longitud>-80.471613</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6117</codigo>
+    <nombre>TABLERO ELECTRICO DE DISTRIBUCION RIO GRANDE ALTO 4 OESTE</nombre>
+    <tipo/>
+    <fecha_instalacion>19/05/2009</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.384081</latitud>
+    <longitud>-80.530600</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5072</codigo>
+    <nombre>TUBERIA DE DESCARGA RIO INDIO BAJO 2 (REG. OESTE)</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>05/11/2009</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.580761</latitud>
+    <longitud>-80.573688</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0669</codigo>
+    <nombre>SENSOR DE NIVEL DE PRESION RIO HONDO 2</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>20/04/2018</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.486044</latitud>
+    <longitud>-80.459613</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0923</codigo>
+    <nombre>TUBERIA DE DESVIO LOS HIGOS 3</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>2011-01</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.570278</latitud>
+    <longitud>-80.463259</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6122</codigo>
+    <nombre>BOMBA SUMERGIBLE RIO GRANDE ALTO 2</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>23/10/2014</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.328355</latitud>
+    <longitud>-80.552231</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6022</codigo>
+    <nombre>TABLERO ELECTRICO DE CONTROL LOS HIGOS 1</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>21/09/2021</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.596224</latitud>
+    <longitud>-80.418090</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6111</codigo>
+    <nombre>TUBERIA DE DRENAJE RIO INDIO BAJO 1 II</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>16/12/2011</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.595158</latitud>
+    <longitud>-80.542583</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6062</codigo>
+    <nombre>VALVULA DE RETENCION EL CANO 1</nombre>
+    <tipo>VALV.</tipo>
+    <fecha_instalacion>2013-03-18</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.469715</latitud>
+    <longitud>-80.558531</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6041</codigo>
+    <nombre>BOMBA CENTRIFUGA RIO HONDO 1 NUEVA</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>23/01/2010</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.492538</latitud>
+    <longitud>-80.471988</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0379</codigo>
+    <nombre>COMPUERTA DE TOMA RIO INDIO BAJO 3</nombre>
+    <tipo>COMPTA</tipo>
+    <fecha_instalacion>2009-07-09</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.584656</latitud>
+    <longitud>-80.581908</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0270</codigo>
+    <nombre>TABLERO ELECTRICO AUXILIAR QUEBRADA HONDA 1</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>2016-05-28</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.356856</latitud>
+    <longitud>-80.451608</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6030</codigo>
+    <nombre>SENSOR DE NIVEL RADAR RIO GRANDE ALTO 2</nombre>
+    <tipo/>
+    <fecha_instalacion>2020-06-01</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.329226</latitud>
+    <longitud>-80.555109</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1495</codigo>
+    <nombre>TABLERO ELÉCTRICO DE CONTROL LOS HIGOS 2</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>2005-05</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.598192</latitud>
+    <longitud>-80.471085</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1286</codigo>
+    <nombre>GENERADOR PRINCIPAL RIO GRANDE ALTO 1</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>24/10/2013</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.333572</latitud>
+    <longitud>-80.542294</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6076</codigo>
+    <nombre>SENSOR DE NIVEL DE BOYA RIO INDIO BAJO 1 NUEVA</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>2013-01-13</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.598046</latitud>
+    <longitud>-80.543377</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6105</codigo>
+    <nombre>GENERADOR DIESEL RIO INDIO BAJO 3</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>04/09/2013</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.585194</latitud>
+    <longitud>-80.580162</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6011</codigo>
+    <nombre>TUBERIA DE DRENAJE EL CANO 3</nombre>
+    <tipo>TUB. ACERO</tipo>
+    <fecha_instalacion>2023-02-25</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.489357</latitud>
+    <longitud>-80.572661</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1423</codigo>
+    <nombre>TABLERO ELÉCTRICO DE FUERZA EL CAÑO 1</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>2022-07</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.470427</latitud>
+    <longitud>-80.559847</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6034</codigo>
+    <nombre>TABLERO ELECTRICO DE FUERZA RIO INDIO BAJO 3 II</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>2023-11-22</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.584290</latitud>
+    <longitud>-80.578895</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1366</codigo>
+    <nombre>SENSOR DE NIVEL DE BOYA LOS HIGOS 1 B</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>2015-04-22</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.595202</latitud>
+    <longitud>-80.423180</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6112</codigo>
+    <nombre>GENERADOR PORTATIL EL CANO 3 NUEVA</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>2007-05-08</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.490905</latitud>
+    <longitud>-80.572197</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6092</codigo>
+    <nombre>GENERADOR PRINCIPAL LOS HIGOS 1</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>07/02/2003</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.594947</latitud>
+    <longitud>-80.419529</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6052</codigo>
+    <nombre>COMPUERTA DESLIZANTE RIO HONDO 3 OESTE</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>2007-02-24</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.427840</latitud>
+    <longitud>-80.471095</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5064</codigo>
+    <nombre>BOMBA CENTRIFUGA QDA. HONDA 3</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>2013-12</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.357149</latitud>
+    <longitud>-80.432879</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6009</codigo>
+    <nombre>COMPUERTA DESLIZANTE EL CANO 2 II</nombre>
+    <tipo>COMPTA</tipo>
+    <fecha_instalacion>2005-12-25</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.481001</latitud>
+    <longitud>-80.527566</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6010</codigo>
+    <nombre>VALVULA DE ALIVIO RIO GRANDE ALTO 2</nombre>
+    <tipo>VALV.</tipo>
+    <fecha_instalacion>08/11/2009</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.325078</latitud>
+    <longitud>-80.552944</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6007</codigo>
+    <nombre>PLUVIOMETRO AUTOMATICO RIO GRANDE ALTO 2 OESTE</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>2025-07-17</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.328053</latitud>
+    <longitud>-80.549681</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5077</codigo>
+    <nombre>COMPUERTA DESLIZANTE R. INDIO BAJO 1 C OESTE</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>03/09/2009</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.597290</latitud>
+    <longitud>-80.542618</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6084</codigo>
+    <nombre>VALVULA DE ALIVIO RIO HONDO 1</nombre>
+    <tipo/>
+    <fecha_instalacion>15/01/2024</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.491150</latitud>
+    <longitud>-80.471954</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5078</codigo>
+    <nombre>TUBERIA DE DESCARGA EL CANO 2 (REG. OESTE)</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>13/03/2011</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.480961</latitud>
+    <longitud>-80.531082</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6042</codigo>
+    <nombre>TABLERO ELECTRICO DE CONTROL LOS HIGOS 1</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>26/06/2007</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.592585</latitud>
+    <longitud>-80.420032</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6132</codigo>
+    <nombre>GENERADOR DE RESPALDO QUEBRADA HONDA 3</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>2005-05</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.356286</latitud>
+    <longitud>-80.429596</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6118</codigo>
+    <nombre>PLUVIOMETRO AUTOMATICO RIO GRANDE ALTO 4 II</nombre>
+    <tipo>PLUV.</tipo>
+    <fecha_instalacion>23/04/2015</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.384377</latitud>
+    <longitud>-80.530569</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6097</codigo>
+    <nombre>GENERADOR DE RESPALDO EL CANO 3 NUEVA</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>2004-05-22</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.493867</latitud>
+    <longitud>-80.569647</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5075</codigo>
+    <nombre>COMPUERTA VERTEDERO QUEBRADA HONDA 1 B OESTE</nombre>
+    <tipo>COMPTA</tipo>
+    <fecha_instalacion>02/07/2006</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.356444</latitud>
+    <longitud>-80.454367</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6066</codigo>
+    <nombre>TUBERIA DE DESVIO RIO HONDO 1 NUEVA</nombre>
+    <tipo>TUB. ACERO</tipo>
+    <fecha_instalacion>2004-02</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.494998</latitud>
+    <longitud>-80.471586</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0574</codigo>
+    <nombre>GENERADOR PRINCIPAL RÍO HONDO 1 C</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>17/06/2015</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.493630</latitud>
+    <longitud>-80.472906</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0025</codigo>
+    <nombre>BOMBA SUMERGIBLE QUEBRADA HONDA 1 C</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>21/08/2015</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.357887</latitud>
+    <longitud>-80.451674</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6063</codigo>
+    <nombre>BOMBA CENTRIFUGA EL CANO 3 OESTE</nombre>
+    <tipo/>
+    <fecha_instalacion>27/05/2008</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.493769</latitud>
+    <longitud>-80.570254</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6086</codigo>
+    <nombre>SENSOR DE NIVEL DE BOYA EL CANO 3 OESTE</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>14/01/2023</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.491840</latitud>
+    <longitud>-80.570867</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1389</codigo>
+    <nombre>SENSOR DE NIVEL DE BOYA RIO HONDO 2</nombre>
+    <tipo>SENSOR NIV.</tipo>
+    <fecha_instalacion>2011-11-19</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.486447</latitud>
+    <longitud>-80.459100</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6077</codigo>
+    <nombre>BOMBA CENTRIFUGA RIO HONDO 1 NUEVA</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>2004-02</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.491515</latitud>
+    <longitud>-80.469274</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0191</codigo>
+    <nombre>GENERADOR DE RESPALDO EL CANO 1 B</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>12/09/2014</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.472646</latitud>
+    <longitud>-80.557857</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6103</codigo>
+    <nombre>GENERADOR DIESEL RIO GRANDE ALTO 4 II</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>03/11/2012</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.384384</latitud>
+    <longitud>-80.534356</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5091</codigo>
+    <nombre>BOMBA SUMERGIBLE RIO INDIO BAJO 1 B OESTE</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>2022-03</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.599611</latitud>
+    <longitud>-80.542350</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6082</codigo>
+    <nombre>TUBERIA DE DRENAJE EL CANO 2 OESTE</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>2009-10</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.482991</latitud>
+    <longitud>-80.530252</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0502</codigo>
+    <nombre>COMPUERTA DE VERTEDERO RÍO GRANDE ALTO 4</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>2011-02-23</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.384017</latitud>
+    <longitud>-80.533936</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1111</codigo>
+    <nombre>SENSOR DE NIVEL ULTRASÓNICO RÍO GRANDE ALTO 1 B</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>2018-05-26</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.335858</latitud>
+    <longitud>-80.544148</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6125</codigo>
+    <nombre>PLUVIOMETRO AUTOMATICO RIO GRANDE ALTO 3</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>03/07/2018</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.358244</latitud>
+    <longitud>-80.554673</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6090</codigo>
+    <nombre>GENERADOR PORTATIL RIO INDIO BAJO 3</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>2025-03</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.583137</latitud>
+    <longitud>-80.578256</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6098</codigo>
+    <nombre>COMPUERTA RADIAL LOS HIGOS 1 NUEVA</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>2007-10-14</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.590977</latitud>
+    <longitud>-80.420198</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6079</codigo>
+    <nombre>BOMBA SUMERGIBLE RIO INDIO BAJO 3 OESTE</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>12/01/2012</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.585029</latitud>
+    <longitud>-80.578745</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6001</codigo>
+    <nombre>TUBERIA DE DESCARGA LOS HIGOS 1</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>2011-09-28</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.594257</latitud>
+    <longitud>-80.420144</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6038</codigo>
+    <nombre>TUBERIA DE DRENAJE RIO INDIO BAJO 1</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>2003-05</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.597675</latitud>
+    <longitud>-80.542822</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-1375</codigo>
+    <nombre>GENERADOR DIESEL LOS HIGOS 3 C</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>2013-11</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.571590</latitud>
+    <longitud>-80.463888</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6051</codigo>
+    <nombre>TABLERO ELECTRICO DE CONTROL RIO HONDO 3 OESTE</nombre>
+    <tipo>TAB-EL</tipo>
+    <fecha_instalacion>2013-11-09</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.429691</latitud>
+    <longitud>-80.472403</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0111</codigo>
+    <nombre>BOMBA DE ACHIQUE EL CAÑO 1 E</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>2020-02-08</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.471944</latitud>
+    <longitud>-80.559497</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6071</codigo>
+    <nombre>SENSOR DE NIVEL DE BOYA EL CANO 3</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>26/12/2021</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.491188</latitud>
+    <longitud>-80.572853</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6020</codigo>
+    <nombre>COMPUERTA DE TOMA EL CANO 3 II</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>2018-05</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.489776</latitud>
+    <longitud>-80.571165</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5052</codigo>
+    <nombre>BOMBA ACHIQUE LOS HIGOS 1</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>18/09/2011</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.594521</latitud>
+    <longitud>-80.418427</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5061</codigo>
+    <nombre>TUBERIA DESCARGA RIO GRANDE ALTO 1</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>2012-08-07</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.334247</latitud>
+    <longitud>-80.542253</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6049</codigo>
+    <nombre>PLUVIOMETRO DIGITAL RIO HONDO 2</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>2018-06-24</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.483902</latitud>
+    <longitud>-80.458782</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5060</codigo>
+    <nombre>VALVULA -DE ALIVIO RIO HONDO 3</nombre>
+    <tipo>VLV</tipo>
+    <fecha_instalacion>2010-04-03</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.428891</latitud>
+    <longitud>-80.473196</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6024</codigo>
+    <nombre>TABLERO ELECTRICO DE DISTRIBUCION RIO GRANDE ALTO 2</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>07/03/2010</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.330528</latitud>
+    <longitud>-80.552166</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6121</codigo>
+    <nombre>VALVULA DE COMPUERTA RIO HONDO 1 OESTE</nombre>
+    <tipo>VALV.</tipo>
+    <fecha_instalacion>2015-05-23</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.490775</latitud>
+    <longitud>-80.470462</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6089</codigo>
+    <nombre>TUBERIA DE ADUCCION LOS HIGOS 3</nombre>
+    <tipo>TUB</tipo>
+    <fecha_instalacion>2025-03-10</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.565587</latitud>
+    <longitud>-80.463718</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6069</codigo>
+    <nombre>GENERADOR PRINCIPAL RIO GRANDE ALTO 3</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>10/02/2025</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.357238</latitud>
+    <longitud>-80.552488</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6018</codigo>
+    <nombre>BOMBA CENTRIFUGA LOS HIGOS 1</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>08/10/2013</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.596086</latitud>
+    <longitud>-80.418547</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6078</codigo>
+    <nombre>BOMBA DOSIFICADORA QUEBRADA HONDA 2 OESTE</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>24/09/2022</fecha_instalacion>
+    <estado>Activo</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.352620</latitud>
+    <longitud>-80.462788</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6128</codigo>
+    <nombre>PLUVIOMETRO DE BALANCIN RIO INDIO BAJO 1 NUEVA</nombre>
+    <tipo>PLUV.</tipo>
+    <fecha_instalacion>17/09/2013</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.600050</latitud>
+    <longitud>-80.544367</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6027</codigo>
+    <nombre>PLUVIOMETRO DE BALANCIN RIO INDIO BAJO 2 NUEVA</nombre>
+    <tipo>PLUV.</tipo>
+    <fecha_instalacion>07/07/2015</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.579098</latitud>
+    <longitud>-80.574353</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6060</codigo>
+    <nombre>TABLERO ELECTRICO AUXILIAR EL CANO 3</nombre>
+    <tipo>TAB. ELEC.</tipo>
+    <fecha_instalacion>27/06/2018</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.492241</latitud>
+    <longitud>-80.571313</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-5068</codigo>
+    <nombre>GENERADOR PORTATIL R. INDIO BAJO 2</nombre>
+    <tipo>GEN. DIESEL</tipo>
+    <fecha_instalacion>23/07/2008</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.577999</latitud>
+    <longitud>-80.573175</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6055</codigo>
+    <nombre>COMPUERTA RADIAL QUEBRADA HONDA 1 OESTE</nombre>
+    <tipo>COMP. RADIAL</tipo>
+    <fecha_instalacion>2024-05-11</fecha_instalacion>
+    <estado>Inactivo</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.356162</latitud>
+    <longitud>-80.453422</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6014</codigo>
+    <nombre>SENSOR DE NIVEL DE BOYA RIO HONDO 1</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>02/11/2016</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>1</prioridad>
+    <latitud>8.490908</latitud>
+    <longitud>-80.474220</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6019</codigo>
+    <nombre>PLUVIOMETRO DE BALANCIN LOS HIGOS 2 OESTE</nombre>
+    <tipo>PLUVIOM.</tipo>
+    <fecha_instalacion>18/01/2022</fecha_instalacion>
+    <estado>FUERA DE SERVICIO</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.596552</latitud>
+    <longitud>-80.468838</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0574</codigo>
+    <nombre>GENERADOR PRINCIPAL RÍO HONDO 1 C</nombre>
+    <tipo>GEN</tipo>
+    <fecha_instalacion>17/06/2015</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.493630</latitud>
+    <longitud>-80.472906</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6114</codigo>
+    <nombre>BOMBA CENTRIFUGA LOS HIGOS 3 OESTE</nombre>
+    <tipo>B-CEN</tipo>
+    <fecha_instalacion>2009-11</fecha_instalacion>
+    <estado>activo</estado>
+    <prioridad>3</prioridad>
+    <latitud>8.570426</latitud>
+    <longitud>-80.463314</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-6035</codigo>
+    <nombre>BOMBA DE ACHIQUE RIO GRANDE ALTO 3 II</nombre>
+    <tipo>BOMBA CENTRIF.</tipo>
+    <fecha_instalacion>2012-12</fecha_instalacion>
+    <estado>ACT</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.361187</latitud>
+    <longitud>-80.555039</longitud>
+  </activo>
+  <activo>
+    <codigo>BOM-0706</codigo>
+    <nombre>SENSOR DE NIVEL ULTRASÓNICO RÍO GRANDE ALTO 1 C</nombre>
+    <tipo>SENS-NIV</tipo>
+    <fecha_instalacion>2011-10-01</fecha_instalacion>
+    <estado>1</estado>
+    <prioridad>2</prioridad>
+    <latitud>8.334924</latitud>
+    <longitud>-80.543196</longitud>
+  </activo>
+</inventario>

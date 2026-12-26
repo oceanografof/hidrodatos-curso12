@@ -1,0 +1,93 @@
+openapi: 3.0.3
+info:
+  title: API HidroDatos
+  version: "1.0"
+  description: >
+    Lluvia diaria por subcuenca y estaciones del maestro de HidroDatos.
+    Fechas en hora local de Panamá (America/Panama). Coordenadas en WGS84 (lon, lat).
+  contact: {name: Equipo de datos HidroDatos, email: datos@hidrodatos.example}
+servers: [{url: https://datos.hidrodatos.example/api}]
+components:
+  securitySchemes:
+    claveApi: {type: apiKey, in: header, name: X-API-Key}
+  parameters:
+    desde: {name: desde, in: query, required: true, schema: {type: string, format: date, example: "2026-10-18"}}
+    hasta: {name: hasta, in: query, required: true, schema: {type: string, format: date, example: "2026-10-31"}}
+  schemas:
+    LluviaDiaria:
+      type: object
+      required: [fecha, lluvia_acumulada_mm, n_estaciones, completitud_pct]
+      properties:
+        fecha: {type: string, format: date, example: "2026-10-18"}
+        lluvia_acumulada_mm: {type: number, format: float, minimum: 0, example: 10.5, description: Promedio de la lluvia diaria de las estaciones de la subcuenca}
+        n_estaciones: {type: integer, example: 3}
+        completitud_pct: {type: number, example: 100.0, description: "% de lecturas no nulas del día"}
+    Estacion:
+      type: object
+      properties:
+        id_maestro: {type: string, example: ME-000014}
+        codigo_oficial: {type: string, example: EST-014}
+        nombre: {type: string, example: ESTACIÓN QUEBRADA HONDA 2}
+        subtipo: {type: string, enum: [Hidrométrica, Meteorológica, Pluviométrica]}
+        elevacion_m: {type: number, example: 689.1}
+        activa: {type: boolean}
+        id_subcuenca: {type: string, example: SC-02}
+        codigo_s4: {type: string, nullable: true, example: PAN-HM-014}
+        lon: {type: number, example: -80.461318}
+        lat: {type: number, example: 8.353364}
+    Error:
+      type: object
+      properties:
+        error:
+          type: object
+          properties:
+            codigo: {type: integer, example: 404}
+            mensaje: {type: string, example: Sin datos para la subcuenca SC-99}
+  responses:
+    "400": {description: Parámetros inválidos o fechas fuera de rango, content: {application/json: {schema: {$ref: "#/components/schemas/Error"}}}}
+    "401": {description: Falta el encabezado X-API-Key, content: {application/json: {schema: {$ref: "#/components/schemas/Error"}}}}
+    "403": {description: Clave de API inválida, content: {application/json: {schema: {$ref: "#/components/schemas/Error"}}}}
+    "429":
+      description: Demasiadas solicitudes (60 por minuto por consumidor)
+      headers: {Retry-After: {schema: {type: integer}, description: Segundos de espera antes de reintentar}}
+      content: {application/json: {schema: {$ref: "#/components/schemas/Error"}}}
+security: [{claveApi: []}]
+paths:
+  /subcuencas/{id}/lluvia:
+    get:
+      summary: Lluvia acumulada diaria de una subcuenca
+      parameters:
+        - {name: id, in: path, required: true, schema: {type: string, example: SC-03}}
+        - $ref: "#/components/parameters/desde"
+        - $ref: "#/components/parameters/hasta"
+      responses:
+        "200":
+          description: Serie diaria (una fila por día)
+          content: {application/json: {schema: {type: array, items: {$ref: "#/components/schemas/LluviaDiaria"}}}}
+        "400": {$ref: "#/components/responses/400"}
+        "401": {$ref: "#/components/responses/401"}
+        "403": {$ref: "#/components/responses/403"}
+        "404": {description: Subcuenca sin datos, content: {application/json: {schema: {$ref: "#/components/schemas/Error"}}}}
+        "429": {$ref: "#/components/responses/429"}
+  /estaciones:
+    get:
+      summary: Estaciones del maestro (filtro opcional por subcuenca)
+      parameters:
+        - {name: subcuenca, in: query, required: false, schema: {type: string, example: SC-03}}
+      responses:
+        "200":
+          description: Lista de estaciones
+          content: {application/json: {schema: {type: array, items: {$ref: "#/components/schemas/Estacion"}}}}
+        "401": {$ref: "#/components/responses/401"}
+        "403": {$ref: "#/components/responses/403"}
+        "429": {$ref: "#/components/responses/429"}
+  /estaciones/{id}:
+    get:
+      summary: Una estación por id maestro (ME-######), código oficial (EST-###) o código de la red externa (PAN-HM-###)
+      parameters:
+        - {name: id, in: path, required: true, schema: {type: string, example: EST-014}}
+      responses:
+        "200": {description: Estación, content: {application/json: {schema: {$ref: "#/components/schemas/Estacion"}}}}
+        "401": {$ref: "#/components/responses/401"}
+        "404": {description: La estación no existe, content: {application/json: {schema: {$ref: "#/components/schemas/Error"}}}}
+        "429": {$ref: "#/components/responses/429"}
